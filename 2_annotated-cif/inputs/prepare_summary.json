@@ -1,0 +1,88 @@
+{
+  "P12": {
+    "selected": [
+      "60E11",
+      "ADI-98218",
+      "ADI-98226",
+      "caplacizumab",
+      "h-NbBCII10",
+      "ozoralizumab",
+      "vobarilizumab"
+    ],
+    "passed": [],
+    "skipped": [
+      {
+        "framework": "60E11",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/60E11/CD3__60E11__P12.cif"
+      },
+      {
+        "framework": "ADI-98218",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218/CD3__ADI-98218__P12.cif"
+      },
+      {
+        "framework": "ADI-98226",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98226/CD3__ADI-98226__P12.cif"
+      },
+      {
+        "framework": "caplacizumab",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/caplacizumab/CD3__caplacizumab__P12.cif"
+      },
+      {
+        "framework": "h-NbBCII10",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/h-NbBCII10/CD3__h-NbBCII10__P12.cif"
+      },
+      {
+        "framework": "ozoralizumab",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ozoralizumab/CD3__ozoralizumab__P12.cif"
+      },
+      {
+        "framework": "vobarilizumab",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/vobarilizumab/CD3__vobarilizumab__P12.cif"
+      }
+    ],
+    "ok": false
+  },
+  "P123": {
+    "selected": [
+      "60E11",
+      "ADI-98218",
+      "ADI-98226",
+      "caplacizumab",
+      "h-NbBCII10",
+      "ozoralizumab",
+      "vobarilizumab"
+    ],
+    "passed": [],
+    "skipped": [
+      {
+        "framework": "60E11",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/60E11/CD3__60E11__P123.cif"
+      },
+      {
+        "framework": "ADI-98218",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98218/CD3__ADI-98218__P123.cif"
+      },
+      {
+        "framework": "ADI-98226",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98226/CD3__ADI-98226__P123.cif"
+      },
+      {
+        "framework": "caplacizumab",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/caplacizumab/CD3__caplacizumab__P123.cif"
+      },
+      {
+        "framework": "h-NbBCII10",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/h-NbBCII10/CD3__h-NbBCII10__P123.cif"
+      },
+      {
+        "framework": "ozoralizumab",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/ozoralizumab/CD3__ozoralizumab__P123.cif"
+      },
+      {
+        "framework": "vobarilizumab",
+        "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/vobarilizumab/CD3__vobarilizumab__P123.cif"
+      }
+    ],
+    "ok": false
+  }
+}
