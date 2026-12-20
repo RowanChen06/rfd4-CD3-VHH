@@ -1,0 +1,198 @@
+{
+  "spec": {
+    "description": "Fixed CD3 delta/epsilon ectodomain; redesign all three VHH CDRs on four supplied frameworks.",
+    "target_bounds_auth": {
+      "D": [
+        22,
+        105
+      ],
+      "E": [
+        23,
+        126
+      ]
+    },
+    "patches": {
+      "P1": {
+        "chain": "E",
+        "auth_range": [
+          50,
+          58
+        ],
+        "sequence": "PQYPGSEIL"
+      },
+      "P2": {
+        "chain": "E",
+        "auth_range": [
+          76,
+          84
+        ],
+        "sequence": "GSDEDHLSL"
+      },
+      "P3": {
+        "chain": "E",
+        "auth_range": [
+          100,
+          105
+        ],
+        "sequence": "PRGSKP"
+      }
+    },
+    "hotspot_atoms_auth": {
+      "P1": [
+        [
+          "E",
+          56,
+          "GLU",
+          "OE2"
+        ]
+      ],
+      "P2": [
+        [
+          "E",
+          79,
+          "GLU",
+          "OE1"
+        ]
+      ],
+      "P3": [
+        [
+          "E",
+          101,
+          "ARG",
+          "NH2"
+        ]
+      ]
+    },
+    "hotspot_selection_note": "One solvent-exposed atom per patch is an initial computational guide, not an experimentally established energetic hotspot. Patch-wide contacts must be evaluated after generation.",
+    "groups": {
+      "P12": [
+        "P1",
+        "P2"
+      ],
+      "P123": [
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    "frameworks": [
+      "VHH_caplacizumab",
+      "VHH_ozoralizumab",
+      "VHH_vobarilizumab",
+      "h-NbBCII10"
+    ],
+    "template_target_preference": "pmvk_3CH4",
+    "target_geometry": "all_atoms_absolute",
+    "target_sequence": "fixed",
+    "framework_geometry": "preserve_template_backbone_internal_coordinates",
+    "framework_sequence": "preserve_template",
+    "cdr_lengths": "preserve_collapsed_template_ranges",
+    "random_hotspot_resampling": true,
+    "hotspot_resampling_scope": "P12 runtime only; P123 fixed",
+    "generation_entrypoint": "../generate/run_cd3_vhh.sh"
+  },
+  "source_antigen": "/home/usr001/CD3-VHH/2_annotated-cif/CD3_ecto_D22-105_E23-126.cif",
+  "source_antigen_sha256": "10478f395a9668ea0dd80fa0c7f7db7b8a48b15bb610b7c87b1a5592b587d583",
+  "source_assembly": "1",
+  "source_vhh_directory": "/home/usr001/CD3-VHH/VHH",
+  "vhh_source_enforced": true,
+  "frameworks_selected": [
+    "60E11",
+    "ADI-98218",
+    "ADI-98226",
+    "caplacizumab",
+    "h-NbBCII10",
+    "ozoralizumab",
+    "vobarilizumab"
+  ],
+  "parse_presets": {
+    "antigen": "DISTILLATION",
+    "frameworks": "ANNOTATED_CIF"
+  },
+  "versions": {
+    "rfd4-proteina": "0.0.3",
+    "atomworks": "3.0.4",
+    "biotite": "1.6.0",
+    "torch": "2.14.1+cu132"
+  },
+  "hotspot_details": {
+    "P1": [
+      {
+        "chain": "E",
+        "auth_res_id": 56,
+        "model_res_id": 34,
+        "residue": "GLU",
+        "atom": "OE2",
+        "atom_sasa_A2": 22.484853744506836,
+        "coord_A": [
+          24.494152069091797,
+          -1.7602410316467285,
+          -1.073449969291687
+        ]
+      }
+    ],
+    "P2": [
+      {
+        "chain": "E",
+        "auth_res_id": 79,
+        "model_res_id": 57,
+        "residue": "GLU",
+        "atom": "OE1",
+        "atom_sasa_A2": 45.177955627441406,
+        "coord_A": [
+          12.577176094055176,
+          3.095966100692749,
+          -2.395608901977539
+        ]
+      }
+    ],
+    "P3": [
+      {
+        "chain": "E",
+        "auth_res_id": 101,
+        "model_res_id": 79,
+        "residue": "ARG",
+        "atom": "NH2",
+        "atom_sasa_A2": 60.60710525512695,
+        "coord_A": [
+          29.68170166015625,
+          -2.6657590866088867,
+          -1.264070987701416
+        ]
+      }
+    ]
+  },
+  "inputs": [],
+  "skipped": [
+    {
+      "framework": "60E11",
+      "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/60E11/CD3__60E11__P12.cif"
+    },
+    {
+      "framework": "ADI-98218",
+      "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218/CD3__ADI-98218__P12.cif"
+    },
+    {
+      "framework": "ADI-98226",
+      "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98226/CD3__ADI-98226__P12.cif"
+    },
+    {
+      "framework": "caplacizumab",
+      "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/caplacizumab/CD3__caplacizumab__P12.cif"
+    },
+    {
+      "framework": "h-NbBCII10",
+      "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/h-NbBCII10/CD3__h-NbBCII10__P12.cif"
+    },
+    {
+      "framework": "ozoralizumab",
+      "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ozoralizumab/CD3__ozoralizumab__P12.cif"
+    },
+    {
+      "framework": "vobarilizumab",
+      "reason": "FileExistsError: 输出已存在且未指定 --overwrite：/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/vobarilizumab/CD3__vobarilizumab__P12.cif"
+    }
+  ],
+  "generation_performed": false,
+  "pipeline_validation_scope": "One fixed-seed length realization per input; no GPU generation."
+}

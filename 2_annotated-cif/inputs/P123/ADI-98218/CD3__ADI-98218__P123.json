@@ -1,0 +1,77 @@
+{
+  "resource_filename": "CD3__ADI-98218__P123.cif",
+  "resource_sha256": "d44506c2e1be917717c7ab7be818328254460d88c21d3328e9a39caf6412edf4",
+  "source": {
+    "path": "/home/usr001/CD3-VHH/VHH/ADI-98218/ADI-98218_sample_0.cif",
+    "sha256": "0024897e510a4e4aa71c0797962b5f16b8c45d85f838196a32ee1733388e0904",
+    "selection_reason": "字母序首个结构完整样例",
+    "converted_from": null,
+    "parse_preset": "ANNOTATED_CIF",
+    "assembly": "1",
+    "path_kind": "complex_sample",
+    "vhh_chain": "B1",
+    "cdr_numbering_method": "anchor"
+  },
+  "fixed_target_chains": [
+    "D",
+    "E"
+  ],
+  "framework_ranges": [
+    {
+      "sentinel_res_id": 25,
+      "min": 8,
+      "max": 8
+    },
+    {
+      "sentinel_res_id": 43,
+      "min": 10,
+      "max": 10
+    },
+    {
+      "sentinel_res_id": 79,
+      "min": 12,
+      "max": 12
+    }
+  ],
+  "hotspot_atoms": 3,
+  "parse_presets": {
+    "antigen": "DISTILLATION",
+    "framework": "ANNOTATED_CIF"
+  },
+  "versions": {
+    "rfd4-proteina": "0.0.3",
+    "atomworks": "3.0.4",
+    "biotite": "1.6.0",
+    "torch": "2.14.1+cu132"
+  },
+  "pre_save_validation": "passed",
+  "post_reload_validation": "passed",
+  "exported_entity_sequence_references": "passed",
+  "atom_identity_bonds_charge_segments_conditions_roundtrip": "passed",
+  "check_annotated_cif": {
+    "script": "/home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/skills/rfd4-proteina-annotated-cif/scripts/check_annotated_cif.sh",
+    "returncode": 0,
+    "errors": 0,
+    "warnings": 3,
+    "notes": 0
+  },
+  "regression_compare": {
+    "status": "absent",
+    "old_file": null,
+    "detail": "旧实现输出不存在，跳过回归对比"
+  },
+  "framework_sequences": {
+    "framework_sequence": "EVQLLESGGGLVQPGGSLRLSCAAVMGWYRQAPGKQREFVSGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYSWGQGTLVTVSS",
+    "cdr_sequences": [
+      "SGSISSTT",
+      "GITRSGRINY",
+      "CAAWNYGSSAPS"
+    ]
+  },
+  "default_cdr_lengths": [
+    8,
+    10,
+    12
+  ],
+  "reference_alignment_ca_rmsd_A": 0.8678944706916809
+}

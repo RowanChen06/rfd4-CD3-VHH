@@ -1,0 +1,67 @@
+{
+  "resource_filename": "CD3__vobarilizumab__P12.cif",
+  "resource_sha256": "0fdbe44faad31975ba5f43675ec884949396c1059cc8af3ffda8d8774b45d3d5",
+  "source": {
+    "path": "/home/usr001/CD3-VHH/VHH/vobarilizumab/mzb1_7AAH__VHH_vobarilizumab_cdr123.cif.zst",
+    "sha256": "27775002a2294fe2e5f71e9eaf780edc120d950c70ed075d7920702803390af0",
+    "selection_reason": "官方 annotated 模板",
+    "converted_from": null,
+    "parse_preset": "ANNOTATED_CIF",
+    "assembly": "1",
+    "path_kind": "annotated_template"
+  },
+  "fixed_target_chains": [
+    "D",
+    "E"
+  ],
+  "framework_ranges": [
+    {
+      "sentinel_res_id": 23,
+      "min": 13,
+      "max": 13
+    },
+    {
+      "sentinel_res_id": 38,
+      "min": 9,
+      "max": 10
+    },
+    {
+      "sentinel_res_id": 76,
+      "min": 12,
+      "max": 21
+    }
+  ],
+  "hotspot_atoms": 2,
+  "parse_presets": {
+    "antigen": "DISTILLATION",
+    "framework": "ANNOTATED_CIF"
+  },
+  "versions": {
+    "rfd4-proteina": "0.0.3",
+    "atomworks": "3.0.4",
+    "biotite": "1.6.0",
+    "torch": "2.14.1+cu132"
+  },
+  "pre_save_validation": "passed",
+  "post_reload_validation": "passed",
+  "exported_entity_sequence_references": "passed",
+  "atom_identity_bonds_charge_segments_conditions_roundtrip": "passed",
+  "check_annotated_cif": {
+    "script": "/home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/skills/rfd4-proteina-annotated-cif/scripts/check_annotated_cif.sh",
+    "returncode": 0,
+    "errors": 0,
+    "warnings": 3,
+    "notes": 0
+  },
+  "regression_compare": {
+    "status": "equivalent",
+    "old_file": "/home/usr001/CD3-VHH/CD3_VHH_8_inputs/inputs/CD3__VHH_vobarilizumab__P12.cif",
+    "detail": "原子身份/坐标/条件注解/键图一致（仅文件级时间戳除外）"
+  },
+  "framework_sequences": {
+    "framework_sequence": "EVQLVESGGGLVQPGGSLRLSCWYRQAPGKGRELVAYADSVKGRFTISRDNAKNTLYLQMNSLRPEDTAVYYCWGQGTLVTVS",
+    "cdr_sequences": null
+  },
+  "default_cdr_lengths": null,
+  "reference_alignment_ca_rmsd_A": null
+}
