@@ -4,9 +4,10 @@
 **RFD4-Proteina** 从头设计 **VHH 单域抗体**（只重设计 CDR1–3，框架与靶点保持不动），再用 **AlphaFold3 双 oracle**
 （on-target 重折叠 + apo 重折叠）筛选，最后对通过者做 **partial diffusion** 局部精修与重打分。
 
-> 源目录 `/data1/cyx/CD3-VHH` 共约 **24 GB / 6.3 万个文件**。受 GitHub 仓库体积限制，本仓库收录 **2,094 个文件（约 216 MB）**：
-> 全部代码、配置、文档与报告、输入结构、各阶段汇总与评估指标表，以及 15 个通过设计的结构文件。
-> 未纳入的大型原始产出见文末「仓库范围与未纳入数据」。
+> 源目录 `/data1/cyx/CD3-VHH` 共约 **24 GB / 6.3 万个文件**。本仓库收录其中约 **15 GB**（40,619 个文件 + 12,021 个相对软链接）：
+> 全部代码、配置、文档、报告与输入结构，`3_small_generate_eval_p6000`、`4_expend_generate_p6000`、
+> `5_evaluation_aggregation_p6000` 三个目录的完整生成/重折叠结构，以及 `highlights/` 中的通过设计子集。
+> Git 压缩后 `.git` 约 **1.2 GiB**；未纳入的旧阶段原始产出（约 9 GB）见文末「仓库范围与未纳入数据」。
 
 ## 关键结果速览
 
@@ -58,11 +59,11 @@ CD3-VHH/
 ├── generate/                          热点采样辅助脚本
 ├── 3_small_generate_eval/             阶段 3 pilot（旧服务器）：脚本、日志、汇总（不含生成结构）
 ├── 3_small_generate_eval_490/         阶段 3 另一轮 490 设计初筛（0 通过；仅日志与候选）
-├── 3_small_generate_eval_p6000/       阶段 3 PRO 6000 初筛：590 份 resolved config、汇总（不含生成结构）
+├── 3_small_generate_eval_p6000/       阶段 3 PRO 6000 初筛：完整生成结构、AF3 重折叠、590 份 resolved config、汇总
 ├── 4_expend_generate/                 阶段 4 扩产（旧服务器）：脚本与验证报告
-├── 4_expend_generate_p6000/           阶段 4 PRO 6000 扩产（3000 设计）：脚本、汇总、归档摘要
+├── 4_expend_generate_p6000/           阶段 4 PRO 6000 扩产（3000 设计）：完整生成/重折叠结构、脚本、汇总
 ├── 5_evaluation_aggregation/          阶段 5 评估（旧服务器，500 设计）：脚本、报告、聚类
-├── 5_evaluation_aggregation_p6000/    阶段 5 评估（PRO 6000，3000 设计）：脚本、报告、聚类、清单
+├── 5_evaluation_aggregation_p6000/    阶段 5 评估（PRO 6000，3000 设计）：完整评估样本、重折叠结构、聚类链、报告、清单
 ├── 6_refine_eval/                     阶段 6 partial diffusion 精修：脚本、报告、评估指标（不含结构输出）
 ├── reports/                           全流程复盘、作业手册、汇报、序列/框架审计与 5 张统计图
 ├── canvases/                          阶段 5/6 可视化画布
@@ -84,32 +85,53 @@ CD3-VHH/
 
 ## 仓库范围与未纳入数据
 
-源目录总计约 **24 GB**，本仓库只纳入约 **216 MB**。以下大型内容未纳入（`.gitignore` 已列出对应路径）：
+源目录总计约 **24 GB / 6.3 万个文件**；本仓库现收录约 **15 GB**（40,619 个常规文件 + 12,021 个软链接；
+Git 压缩后 `.git` 约 **1.2 GiB**）。三个 `*_p6000` 目录（`3_small_generate_eval_p6000`、
+`4_expend_generate_p6000`、`5_evaluation_aggregation_p6000`）已**完整纳入**，包括：
+
+- 阶段 3/4 的生成结构、AF3 `af3_ppi` / `af3_apo` 重折叠结构、置信度 JSON；
+- 阶段 5 的 3000 个设计评估样本（含 FoldSeek chain CIF）、`evaluation_metrics`、`hydra` 配置与 `smoke` / `_probes`；
+- 输入软链接农场（`inputs/`）、`reports/modes/mode_chains/pool/`、`_logs/aborted_flat_layout/` 等共 12,021 个软链接。
+
+以下旧阶段的大型内容仍未纳入（`.gitignore` 已列出对应路径），合计约 **9 GB**：
 
 | 位置 | 内容 | 体积 |
 |---|---|---:|
 | `0_campaign_ledger/artifacts/` | 内容寻址工件库（输入/配置/结构副本） | 546 MB |
 | `1_environment/{cache,msa_cache,smoke}/` | MSA/编译缓存与 smoke 输出 | ~1.7 GB |
-| `3_small_generate_eval/{P12,P123,_h200_results_20261202_archive}/` | 生成结构 | 350 MB |
-| `3_small_generate_eval_490/{P12,P123}/` | 生成结构 | 1.2 GB |
-| `3_small_generate_eval_p6000/{P12,P123}/` | 生成结构 | 3.0 GB |
-| `4_expend_generate/{scale,_archive,_probes}/` | 生成结构与探针 | 1.3 GB |
-| `4_expend_generate_p6000/{P12,P123}/` | 生成结构 | 7.2 GB |
-| `5_evaluation_aggregation/{inputs,evaluation,smoke,inputs_smoke}/` | AF3 输入与重折叠结构 | 1.8 GB |
-| `5_evaluation_aggregation_p6000/{evaluation,smoke,_probes}/` | 重折叠结构 | 4.5 GB |
+| `3_small_generate_eval/{P12,P123,_h200_results_20261202_archive}/` | 旧服务器生成结构 | 350 MB |
+| `3_small_generate_eval_490/{P12,P123}/` | 490 设计初筛生成结构 | 1.2 GB |
+| `4_expend_generate/{scale,_archive,_probes}/` | 旧服务器生成结构与探针 | 1.3 GB |
+| `5_evaluation_aggregation/{inputs,evaluation,smoke,inputs_smoke}/` | 旧服务器 AF3 输入与重折叠结构 | 1.8 GB |
 | `6_refine_eval/{refine_inputs,refine_output,eval_inputs,eval_output/evaluation_samples,smoke}/` | 精修输入/输出与重折叠结构 | 2.1 GB |
-| 其余 | 约 1.2 万个绝对路径软链接、空日志、缓存、备份文件 | — |
 
 说明：
 
-- **通过设计结构已部分收录**：[`highlights/`](highlights/) 含 3 个 pilot 通过设计 + 12 个 p6000 阶段 5 passer 的
-  `generated.cif`、`af3_ppi_refolded.cif`、`apo_af3_apo_refolded.cif` 与置信度 JSON（共 36 MB）。
+- **软链接处理**：源目录中 12,021 个指向 `/data1/cyx/CD3-VHH/...` 的绝对软链接已全部改写为相对链接；
+  克隆到 Linux 后可直接解析，GitHub 网页上则显示为链接目标文本。目标全部位于本项目内。
+- **运行时杂项**：`__pycache__/`、`*.pyc`、`*.pid`、`*.lock`（含 `4_expend_generate_p6000/.expand.lock`）、`.DS_Store`
+  未纳入；空日志与空文件（如 `*.failed`、`_logs/config/*.log`）已按原结构保留。
+- **精选结构**：[`highlights/`](highlights/) 仍是 3 个 pilot + 12 个 p6000 阶段 5 passer 的精选子集（36 MB），
+  便于快速浏览；完整数据在对应阶段目录中。
 - **账本 `campaign.sqlite` 已收录**，但 `artifacts/sha256/` 未纳入，因此 DB 中的 artifact 记录无法在本仓库内直接解析；
   事件流、配置快照、判据、报告与导出仍在。
-- **全量数据**保留在项目服务器 `/data1/cyx/CD3-VHH`；如需公开完整数据（约 24 GB），建议通过 Zenodo 或机构存储发布，
-  并在本仓库补充 DOI 与数据清单。
+- **未纳入的旧阶段原始数据**（约 9 GB）仍保留在项目服务器 `/data1/cyx/CD3-VHH`；如需一并公开可继续增量提交。
 - 脚本与报告中仍保留旧服务器 `/home/usr001/CD3-VHH` 或本机 `/data1/cyx/CD3-VHH` 的绝对路径；
   `*_p6000` 脚本已改为从脚本位置推导项目根，旧目录保持原样以便追溯。
+
+## 克隆与数据规模
+
+完整克隆包含约 15 GB 工作树（`.git` 约 1.2 GiB），首次克隆需要一定时间与磁盘。若只需要代码、报告与汇总表，
+推荐使用部分克隆 + 稀疏检出：
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/RowanChen06/rfd4-CD3-VHH.git
+cd rfd4-CD3-VHH
+git sparse-checkout set reports 0_campaign_ledger highlights \
+  5_evaluation_aggregation_p6000/reports 5_evaluation_aggregation_p6000/clusters
+```
+
+需要完整结构数据时，在仓库内执行 `git sparse-checkout disable` 或直接完整克隆即可。
 
 ## 复现与环境
 
