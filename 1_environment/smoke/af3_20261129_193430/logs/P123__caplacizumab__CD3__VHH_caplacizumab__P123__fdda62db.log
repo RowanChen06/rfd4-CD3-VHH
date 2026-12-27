@@ -1,0 +1,12 @@
+
+===== attempt 1 @ 2026-11-29 19:34:32  GPU0 =====
+CMD: /home/usr001/tools/rfd4proteina003/install/venv/bin/rfd4-evaluate inputs=/home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/work/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db/input 'metrics_tags=[antibody]' verbose=false out_dir=/home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/results/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db hydra.run.dir=/home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/results/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db/hydra msa_dir=/home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/work/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db/msa metrics/refolding_oracles=af3 '~metrics/pre_oracle_filters' delete_failing_pre_oracle=false 'metrics.refolding_oracles.oracle_ppi.template_query="~is_chain_of_interest & is_protein"' 'metrics.refolding_metrics.refolded_target_aligned_binder_rmsd.align_mask="~is_chain_of_interest & is_protein"'
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[2026-11-29 19:34:45,184][rfproteina.evaluate][WARNING] - [rank: 0] No task_csv provided; all structures will be assigned task='all'
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+

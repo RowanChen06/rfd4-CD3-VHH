@@ -1,0 +1,88 @@
+================================================================================================
+CD3-VHH 抗体重折叠评分报告（oracle = AF3 / af3_ppi，禁止 OF3）
+================================================================================================
+开始时间   : 2026-11-29 19:34:30
+结束时间   : 2026-11-29 19:36:38
+总耗时     : 2m08s
+输出根目录 : /home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430
+运行标识   : 20261129_193430
+
+---------------- 协议与 oracle 审计 ----------------
+oracle     : AF3 (oracle_ppi.oracle_name=af3_ppi；Hydra: metrics/refolding_oracles=af3)
+OF3 禁用   : 已强制校验 AF3_MODEL_DIR 不含 of3_ported_weights.provenance.json
+AF3_IMAGE  : /home/usr001/tools/rfd4proteina003/install/data_path/openfold3/runtime/of3_af3_refolding_env-cuda13.sif
+AF3_MODEL_DIR: /home/usr001/tools/models/alphafold3-main/af3.bin  (权重家族=AF3-native)
+AF3_JAX_CACHE_DIR: /home/usr001/CD3-VHH/1_environment/cache/af3_jax
+rfd4-evaluate: /home/usr001/tools/rfd4proteina003/install/venv/bin/rfd4-evaluate
+metrics_tags: [antibody]
+pre-oracle : 关闭（~metrics/pre_oracle_filters, delete_failing_pre_oracle=false）
+template_query: ~is_chain_of_interest & is_protein
+target align_mask: ~is_chain_of_interest & is_protein
+额外 override: <无>
+pass 判据  : oracle_ppi.min_ipae_coi <= 2 Å  AND  refolded_target_aligned_binder_rmsd.rmsd <= 2 Å  (文档第 6 节双阈值)
+GPU 白名单 : 0   每卡并发: 1   重试: 0 次 / 基础间隔 60.0s   单任务超时: 1800.0s
+MSA 注入   : http://172.30.11.14:10001  并发 4  缓存 /home/usr001/CD3-VHH/1_environment/msa_cache  排队上限 不限
+MSA 统计   : 命中 3 / 新取 0 / 链 3
+
+---------------- 候选筛选 ----------------
+候选 runs 根: /home/usr001/CD3-VHH/runs
+输入模式   : single (.cif)
+候选清单   : /home/usr001/CD3-VHH/evaluate/eval_af3_full/work/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db/input/CD3__VHH_caplacizumab__P123_generated.cif
+清单记录 1   去重 0   无效 0
+计划评分候选: 1（--limit 1）
+
+---------------- 评估统计（三态，分母不外剔除） ----------------
+候选总数 1   评分完成 1   计算失败 0   指标缺失 0   通过 0   未通过 1   续跑跳过 0
+可判定候选 1：pass 率 0.0%  （分母 = 两项指标均有值的候选）
+全口径 pass 率 0.0%  （分母 = 本轮实际评分候选 1；指标缺失与计算失败不当 0、不剔除）
+成功任务耗时: 平均 2m06s   最短 2m06s   最长 2m06s   GPU 累计 2m06s
+
+---------------- 分 run / 框架 ----------------
+run                          框架                    n    完成    失败    缺失    通过    未过   pass率
+------------------------------------------------------------------------------------------------
+P123                         caplacizumab          1     1     0     0     0     1    0.0%
+
+---------------- 关键指标分布 ----------------
+指标                                     n      mean       sd    median      p10      p90      min      max
+------------------------------------------------------------------------------------------------
+min_ipae_coi                           1    19.295    0.000    19.295   19.295   19.295   19.295   19.295 Å
+target_aligned_binder_rmsd             1    59.338    0.000    59.338   59.338   59.338   59.338   59.338 Å
+pTM                                    1    55.000    0.000    55.000   55.000   55.000   55.000   55.000 
+ipTM                                   1    43.000    0.000    43.000   43.000   43.000   43.000   43.000 
+pLDDT_COI                              1    83.870    0.000    83.870   83.870   83.870   83.870   83.870 
+ipTM_COI                               1     9.000    0.000     9.000    9.000    9.000    9.000    9.000 
+scRMSD                                 1    20.878    0.000    20.878   20.878   20.878   20.878   20.878 
+
+---------------- 分框架 pass 率（双阈值） ----------------
+框架                        候选     可判定    通过    pass率     指标缺失     计算失败
+------------------------------------------------------------------------------------------------
+caplacizumab               1       1     0     0.0%        0        0
+
+---------------- 候选明细（含三态） ----------------
+sample                                         框架           状态              minIPAE  tgtRMSD    pTM   ipTM   pLDDT
+------------------------------------------------------------------------------------------------
+CD3__VHH_caplacizumab__P123                    caplacizumab fail             19.295   59.338   55.0   43.0   83.87
+
+---------------- 计算失败明细 (0) ----------------
+（无）
+
+---------------- 指标缺失明细（indeterminate，未当 0、未剔除） (0) ----------------
+（无）
+
+---------------- 未通过明细（fail，已算出值但超阈） (1) ----------------
+- CD3__VHH_caplacizumab__P123 | oracle_ppi.min_ipae_coi=19.295 > 2 ; refolded_target_aligned_binder_rmsd.rmsd=59.338 > 2
+  路径: /home/usr001/CD3-VHH/runs/P123/caplacizumab/inference_samples/CD3__VHH_caplacizumab__P123/CD3__VHH_caplacizumab__P123_generated.cif
+  日志: /home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/logs/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db.log
+  指标: /home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/results/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db/evaluation_metrics/per_example_metrics.csv
+
+---------------- 无效输入项 (0) ----------------
+（无）
+
+---------------- 与原生 antibody.pass 一致性校验 (0) ----------------
+所有 all_metrics_present=1 的候选：重算双阈值与原生 antibody.pass 完全一致
+
+---------------- 后续衔接（文档第 7 节） ----------------
+1. 通过候选按序列/结构簇与表位接触模式去重，每簇保留代表后进入扩大生成或局部优化。
+2. 计算失败与指标缺失候选单独归档标记，不得从统计中删除，也不得解释为已证实不结合。
+3. 归档时保留 report.csv / metrics_all.csv 与各候选 evaluation_samples 下的重折叠结构。
+================================================================================================

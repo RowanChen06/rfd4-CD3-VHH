@@ -1,0 +1,4 @@
+gemm {
+  algorithm: 7
+  autotune_workspace_size: 33554432
+}

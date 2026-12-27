@@ -1,0 +1,11 @@
+- inputs=/home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/work/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db/input
+- metrics_tags=[antibody]
+- verbose=false
+- out_dir=/home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/results/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db
+- msa_dir=/home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/work/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db/msa
+- metrics/refolding_oracles=af3
+- ~metrics/pre_oracle_filters
+- delete_failing_pre_oracle=false
+- metrics.refolding_oracles.oracle_ppi.template_query="~is_chain_of_interest & is_protein"
+- metrics.refolding_metrics.refolded_target_aligned_binder_rmsd.align_mask="~is_chain_of_interest
+  & is_protein"

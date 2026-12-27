@@ -1,0 +1,21 @@
+[2026-11-29 19:34:30] [INFO] ========================================================================================
+[2026-11-29 19:34:30] [INFO] CD3-VHH 抗体重折叠评分 | oracle=AF3 (af3_ppi) | 禁止 OF3
+[2026-11-29 19:34:30] [INFO] pass 判据: oracle_ppi.min_ipae_coi <= 2 AND refolded_target_aligned_binder_rmsd.rmsd <= 2
+[2026-11-29 19:34:30] [INFO] 输出根目录: /home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430
+[2026-11-29 19:34:30] [INFO] 单文件候选: /home/usr001/CD3-VHH/evaluate/eval_af3_full/work/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db/input/CD3__VHH_caplacizumab__P123_generated.cif
+[2026-11-29 19:34:30] [INFO] 候选解析: 输入 1  去重 0  无效 0  过滤 0  计划评分 1
+[2026-11-29 19:34:30] [INFO] 已 source 环境脚本: /home/usr001/CD3-VHH/1_environment/env.sh
+[2026-11-29 19:34:30] [INFO] rfd4-evaluate: /home/usr001/tools/rfd4proteina003/install/venv/bin/rfd4-evaluate
+[2026-11-29 19:34:30] [INFO] PROJECT_ROOT: /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main
+[2026-11-29 19:34:30] [INFO] oracle 审计: oracle=AF3 (af3_ppi) | 权重家族=AF3-native
+[2026-11-29 19:34:30] [INFO] AF3_IMAGE: /home/usr001/tools/rfd4proteina003/install/data_path/openfold3/runtime/of3_af3_refolding_env-cuda13.sif
+[2026-11-29 19:34:30] [INFO] AF3_MODEL_DIR: /home/usr001/tools/models/alphafold3-main/af3.bin  (af3.bin 1.07 GiB)
+[2026-11-29 19:34:30] [INFO] AF3_JAX_CACHE_DIR: /home/usr001/CD3-VHH/1_environment/cache/af3_jax
+[2026-11-29 19:34:31] [INFO] GPU0: NVIDIA H200 NVL  显存 0/143771 MB  利用率 0%
+[2026-11-29 19:34:31] [INFO] MSA 服务健康: http://172.30.11.14:10001 {'ok': True, 'service': 'msa-search'}
+[2026-11-29 19:34:31] [INFO] MSA 队列: queued=0 running=None max_concurrent=4 已完成=2972 出错=25
+[2026-11-29 19:34:31] [INFO] [1/1 100.0%] GPU0 ▶ /home/usr001/CD3-VHH/runs/P123/caplacizumab/inference_samples/CD3__VHH_caplacizumab__P123/CD3__VHH_caplacizumab__P123_generated.cif | GPU0=busy(0s)
+[2026-11-29 19:34:32] [INFO] MSA 就绪 3 链 / 0s: P123/caplacizumab/CD3__VHH_caplacizumab__P123
+[2026-11-29 19:36:38] [INFO] [1/1 100.0%] GPU0 ✘ 2m06s CD3__VHH_caplacizumab__P123 [fail] msa=3 | ok=1 fail=0 | GPU0=idle,0MB | ETA 0s
+[2026-11-29 19:36:38] [INFO] 报告已写出: /home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/report.txt | /home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/report.csv | /home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/metrics_all.csv | /home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/report.json
+[2026-11-29 19:36:38] [INFO] 全部结束: 候选 1 | 通过 0 | 指标缺失 0 | 计算失败 0 | 跳过 0 | 耗时 2m08s

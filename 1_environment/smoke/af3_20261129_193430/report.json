@@ -1,0 +1,188 @@
+{
+  "run_id": "20261129_193430",
+  "protocol": {
+    "oracle": "AF3",
+    "oracle_name": "af3_ppi",
+    "runs_root": "/home/usr001/CD3-VHH/runs",
+    "msa_cache_dir": "/home/usr001/CD3-VHH/1_environment/msa_cache",
+    "hydra_oracle_group": "metrics/refolding_oracles=af3",
+    "metrics_tags": [
+      "antibody"
+    ],
+    "pre_oracle_disabled": true,
+    "delete_failing_pre_oracle": false,
+    "template_query": "~is_chain_of_interest & is_protein",
+    "target_align_mask": "~is_chain_of_interest & is_protein",
+    "pass_thresholds": {
+      "oracle_ppi.min_ipae_coi": 2.0,
+      "refolded_target_aligned_binder_rmsd.rmsd": 2.0
+    },
+    "af3_env": {
+      "AF3_IMAGE": "/home/usr001/tools/rfd4proteina003/install/data_path/openfold3/runtime/of3_af3_refolding_env-cuda13.sif",
+      "AF3_MODEL_DIR": "/home/usr001/tools/models/alphafold3-main/af3.bin",
+      "AF3_JAX_CACHE_DIR": "/home/usr001/CD3-VHH/1_environment/cache/af3_jax"
+    }
+  },
+  "started": "2026-11-29 19:34:30",
+  "finished": "2026-11-29 19:36:38",
+  "selection": {
+    "input_mode": "single (.cif)",
+    "candidates_path": "/home/usr001/CD3-VHH/evaluate/eval_af3_full/work/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db/input/CD3__VHH_caplacizumab__P123_generated.cif",
+    "select": null,
+    "input_records": 1,
+    "duplicates": 0,
+    "invalid": 0,
+    "filtered_by_run_framework": 0,
+    "run_filter": null,
+    "framework_filter": null,
+    "limit": 1,
+    "scheduled": 1,
+    "resume_skipped": 0
+  },
+  "stats": {
+    "candidates": 1,
+    "ok": 1,
+    "compute_failed": 0,
+    "indeterminate": 0,
+    "pass": 0,
+    "fail": 1,
+    "skipped": 0,
+    "invalid_inputs": 0,
+    "pass_rate_judged": 0.0,
+    "pass_rate_all": 0.0
+  },
+  "groups": [
+    {
+      "run": "P123",
+      "framework": "caplacizumab",
+      "n": 1,
+      "ok": 1,
+      "compute_failed": 0,
+      "indeterminate": 0,
+      "pass": 0,
+      "fail": 1,
+      "pass_rate": 0.0,
+      "ipae": {
+        "n": 1,
+        "mean": 19.295,
+        "sd": 0.0,
+        "median": 19.295,
+        "p10": 19.295,
+        "p90": 19.295,
+        "min": 19.295,
+        "max": 19.295
+      },
+      "rmsd": {
+        "n": 1,
+        "mean": 59.3379,
+        "sd": 0.0,
+        "median": 59.3379,
+        "p10": 59.3379,
+        "p90": 59.3379,
+        "min": 59.3379,
+        "max": 59.3379
+      }
+    }
+  ],
+  "distributions": {
+    "min_ipae_coi": {
+      "n": 1,
+      "mean": 19.295,
+      "sd": 0.0,
+      "median": 19.295,
+      "p10": 19.295,
+      "p90": 19.295,
+      "min": 19.295,
+      "max": 19.295
+    },
+    "target_aligned_binder_rmsd": {
+      "n": 1,
+      "mean": 59.3379,
+      "sd": 0.0,
+      "median": 59.3379,
+      "p10": 59.3379,
+      "p90": 59.3379,
+      "min": 59.3379,
+      "max": 59.3379
+    },
+    "pTM": {
+      "n": 1,
+      "mean": 55.0,
+      "sd": 0.0,
+      "median": 55.0,
+      "p10": 55.0,
+      "p90": 55.0,
+      "min": 55.0,
+      "max": 55.0
+    },
+    "ipTM": {
+      "n": 1,
+      "mean": 43.0,
+      "sd": 0.0,
+      "median": 43.0,
+      "p10": 43.0,
+      "p90": 43.0,
+      "min": 43.0,
+      "max": 43.0
+    },
+    "pLDDT_COI": {
+      "n": 1,
+      "mean": 83.87,
+      "sd": 0.0,
+      "median": 83.87,
+      "p10": 83.87,
+      "p90": 83.87,
+      "min": 83.87,
+      "max": 83.87
+    },
+    "ipTM_COI": {
+      "n": 1,
+      "mean": 9.0,
+      "sd": 0.0,
+      "median": 9.0,
+      "p10": 9.0,
+      "p90": 9.0,
+      "min": 9.0,
+      "max": 9.0
+    },
+    "scRMSD": {
+      "n": 1,
+      "mean": 20.8784,
+      "sd": 0.0,
+      "median": 20.8784,
+      "p10": 20.8784,
+      "p90": 20.8784,
+      "min": 20.8784,
+      "max": 20.8784
+    }
+  },
+  "tasks": [
+    {
+      "task_id": "P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db",
+      "src": "/home/usr001/CD3-VHH/runs/P123/caplacizumab/inference_samples/CD3__VHH_caplacizumab__P123/CD3__VHH_caplacizumab__P123_generated.cif",
+      "run": "P123",
+      "framework": "caplacizumab",
+      "sample": "CD3__VHH_caplacizumab__P123",
+      "status": "ok",
+      "pass_state": "fail",
+      "attempts": 1,
+      "gpu": 0,
+      "duration_s": 126.8,
+      "min_ipae_coi": 19.295,
+      "target_aligned_binder_rmsd": 59.3379,
+      "native_pass": 0.0,
+      "native_all_present": 1.0,
+      "missing": [],
+      "failed_items": [
+        "oracle_ppi.min_ipae_coi=19.295 > 2",
+        "refolded_target_aligned_binder_rmsd.rmsd=59.338 > 2"
+      ],
+      "error": null,
+      "metrics_csv": "/home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/results/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db/evaluation_metrics/per_example_metrics.csv",
+      "log": "/home/usr001/CD3-VHH/1_environment/smoke/af3_20261129_193430/logs/P123__caplacizumab__CD3__VHH_caplacizumab__P123__fdda62db.log",
+      "msa_chains": 3,
+      "msa_seconds": 0.0
+    }
+  ],
+  "invalid_inputs": []
+}

@@ -1,0 +1,6 @@
+- inputs=data/benchmarks/monomer
+- subset_to_examples=monomer-short
+- num_replicates=1
+- out_dir=/home/usr001/CD3-VHH/1_environment/smoke/gen_20261129_193804
+- ~metrics
+- compile_lengths=null
