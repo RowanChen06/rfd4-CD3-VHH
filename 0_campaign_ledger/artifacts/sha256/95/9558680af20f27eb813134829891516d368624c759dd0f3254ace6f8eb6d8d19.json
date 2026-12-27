@@ -1,0 +1,134 @@
+{
+  "campaign_id": "campaign_cd3vhh_vhh_v1",
+  "name": "CD3-VHH RFD4-Proteina VHH design campaign",
+  "objective": "在固定 CD3δ/ε 胞外域表位（P1/P2 ± P3）上重设计 VHH 的 CDR1/CDR2/CDR3，以 AF3 重折叠 oracle 的官方 antibody 判据为主闸门，最大化每 GPU-hour 的唯一通过设计数。",
+  "target": {
+    "complex": "CD3δ/CD3ε 胞外域 (D22-105 / E23-126) + VHH",
+    "epitope_patches": {
+      "P1": "E 50-58 (GLU56:OE2)",
+      "P2": "E 76-84 (GLU79:OE1)",
+      "P3": "E 100-105 (ARG101:NH2)"
+    },
+    "framework_panel": [
+      "60E11",
+      "ADI-98218",
+      "ADI-98226",
+      "caplacizumab",
+      "h-NbBCII10",
+      "ozoralizumab",
+      "vobarilizumab"
+    ],
+    "hotspot_strategies": {
+      "P12": "固定 P1(E56)/P2(E79)，每个候选在 P3 区(E100-105)重采样 1 个热点",
+      "P123": "固定 P1/P2/P3(E101)，不做热点重采样"
+    }
+  },
+  "gates": {
+    "primary": {
+      "criteria_set_id": "cd3vhh-antibody-v1",
+      "definition": "oracle_ppi.min_ipae_coi <= 2.0 且 refolded_target_aligned_binder_rmsd.rmsd <= 2.0（官方 antibody 判据，见项目流程文档 §6）"
+    },
+    "secondary": {
+      "criteria_set_id": "cd3vhh-ppi-v1",
+      "definition": "oracle_ppi.ptm_coi >= 80 且 oracle_ppi.min_ipae_coi <= 1.5 且 refolded_target_backbone_aligned_binder_rmsd.rmsd <= 2.5（官方 ppi 判据，更严，作为对照记录）"
+    },
+    "ranking_only": [
+      "contact_molecular_surface.contact_ms",
+      "antibody_contacts.cdr_contact_fraction",
+      "hotspot_obedience.hotspot_obedience",
+      "sequence_adherence.n_violations"
+    ]
+  },
+  "uniqueness": {
+    "status": "FROZEN",
+    "unique_set_id": "unique_v1",
+    "definition_path": "config/unique_v1.json",
+    "frozen_at": "2026-11-29T23:55:00+08:00",
+    "note": "唯一性定义为 VHH 序列层（L0 精确重复 + L1 全局比对 identity>=0.95 单连接）；结构聚类留待 unique_v2。执行状态 NOT_YET_COMPUTED，评估完成前不得声称 unique passers。"
+  },
+  "compute": {
+    "scheduler": "local workstation, 4 张物理 GPU（0-3），每 worker 绑定 1 张卡",
+    "pilot_budget": "14 个 arm x 1 replicate（pilot 规定量，非最优分配）",
+    "scale_budget": {
+      "generation": {
+        "arms": [
+          "P12/ADI-98218"
+        ],
+        "designs": 500,
+        "batches": 5,
+        "replicates_per_batch": 100,
+        "gpus": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gpu_hours_cap": 6.0,
+        "wall_clock_hours_cap": 4.0,
+        "basis": "旧 100 个 4 卡 403 s ≈ 0.45 GPU-h；~metrics 预计更低，6 GPU-h 留重试余量"
+      },
+      "evaluation": {
+        "designs": 500,
+        "gpu_hours_cap": 16.0,
+        "note": "独立 evaluate wave，不在本生成计划内启动"
+      }
+    },
+    "stop_condition": "完成 5 批共 500 个设计；或 generation 累计 >=6.0 GPU-h；任一批 verify/reconcile 失败即暂停，修复前不追加下一批；连续 2 批 CIF 完整率 <100% 即停止"
+  },
+  "stages": {
+    "initialization": {
+      "status": "COMPLETE",
+      "scope": "注册 14 个 annotated CIF 输入、14 份 resolved config、14 个 planned run 与项目级文档"
+    },
+    "discover": {
+      "status": "COMPLETE",
+      "scope": "pilot 产物全量摄取：14 个设计、28 次 AF3 oracle 评估、28 个预测结构/置信度、全部指标与通过/拒绝证据"
+    },
+    "compare_and_scale": {
+      "status": "COMPLETE",
+      "scope": "P12/ADI-98218 规模化生成：5 批 ×100（~metrics、4 卡官方分片、全局 rep0..499），逐批 canonicalize/验收并增量入账；result: 500 设计 / 4000 指标观测 / reconcile PASS / 2.17 GPU-h"
+    },
+    "refine": {
+      "status": "PREPARED_NOT_LAUNCHED",
+      "scope": "父本追溯工具与协议已就绪（campaign_query.py refine-parents + docs/03）；partial diffusion 未提交，唯一性未冻结"
+    }
+  },
+  "open_items": [
+    "AF3 评估 wave 未启动：evaluate-passers 未执行，不得声称通过数或 unique passers",
+    "unique_v1 L0（序列 sha256）已计算：474 唯一序列 / 500，20 组重复覆盖 46 个设计；L1 identity>=0.95 簇需 AF3 评估后按 unique_v1 契约计算",
+    "unique_v1 的 reports/unique_v1_clusters.tsv 尚未生成（评估阶段产物）",
+    "CD3_VHH_8_inputs/design_spec.json 仅覆盖 4 个框架；7 框架输入的实际作者脚本为 2_annotated-cif/prepare_inputs.py",
+    "legacy 目录 runs/ 与 evaluate/ 属于 4 框架旧 pilot，不在本账本范围内（见 README 范围声明）"
+  ],
+  "scope_exclusions": [
+    "runs/：8 输入（4 框架）旧 pilot 生成产物，输入已被 2_annotated-cif 取代",
+    "evaluate/：上述旧 pilot 的 AF3 独立评分批次",
+    "VHH/：框架源结构只读目录（已作为输入谱系记录在 sidecar JSON 中）"
+  ],
+  "results": {
+    "scale_P12_ADI-98218": {
+      "completed_at": "2026-11-30T00:52:00+08:00",
+      "designs": 500,
+      "batches": 5,
+      "batch_size": 25,
+      "metrics_mode": "none",
+      "gpu_hours": 2.1733,
+      "gpu_hours_cap": 6.0,
+      "per_batch_elapsed_seconds": [
+        387,
+        392,
+        391,
+        387,
+        399
+      ],
+      "unique_l0_sequences": 474,
+      "l0_duplicate_groups": 20,
+      "l0_designs_in_duplicate_groups": 46,
+      "manifest": "4_expend_generate/scale/scale_manifest.tsv",
+      "l0_table": "0_campaign_ledger/reports/unique_v1_l0_sequences.tsv",
+      "report": "0_campaign_ledger/reports/scale_report.md",
+      "reconcile": "PASS",
+      "evaluate_passers": "NOT_RUN"
+    }
+  }
+}

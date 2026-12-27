@@ -1,0 +1,2 @@
+group	framework	expected	generated	missing	extra	empty	bad_cif	csv_rows	audit_unique	exit_code	status
+P12	ADI-98218	100	100	0	0	0	0	100	100	0	OK
