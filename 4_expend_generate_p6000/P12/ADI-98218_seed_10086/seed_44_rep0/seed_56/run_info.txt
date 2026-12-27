@@ -1,0 +1,20 @@
+group=P12
+framework=ADI-98218_seed_10086
+candidate_slug=seed_44_rep0__seed_56
+input=/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218_seed_10086/CD3__ADI-98218_seed_10086__P12.cif
+input_sha256=a102e117a8ad423f9825c6517e69f8ccd04c477a191b7ce805470cfcdbcb977a
+source_candidates=/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P12/ADI-98218_seed_10086/seed_44/inference_samples/CD3__ADI-98218_seed_10086__P12_rep0/CD3__ADI-98218_seed_10086__P12_rep0_generated.cif
+ckpt_bundle=/data1/lxg/RFD4-Proteina/checkpoint
+num_replicates=200
+batch_size=8
+seed=56
+njobs=1
+physical_gpus=3
+job_seeds=56 
+rep_offset=0
+chain_of_interest=H_1
+wave=
+metrics_mode=af3
+metrics_tags=[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]
+sampler_sha256=2d99661fe82b976aaf9792c79d4e8e2e4e65af1f3a3baf1c863e111af2fcbba2
+command_job0=rfd4-generate inputs=/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218_seed_10086/CD3__ADI-98218_seed_10086__P12.cif num_replicates=200 out_dir=/data1/cyx/CD3-VHH/4_expend_generate_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/seed_56 batch_size=8 seed=56 hf_ckpt_path=/data1/lxg/RFD4-Proteina/checkpoint recycle_strategy=high/front_loaded ++generation.dataset.sampling_transforms=\[\{_target_:cd3_hotspot_sampling.ResampleP3Hotspot\,min_atom_sasa:1.0\,min_distance:5.0\}\] prevalidate_inputs=true compile_lengths=null num_workers=0 hardware.ngpus_per_node_=1 hardware.nnodes_=1 skip_existing=true compress_outputs=false metrics=all_metrics metrics/refolding_oracles=af3 metrics/inline_metrics=all_inline_metrics metrics_tags=\[design\,hotspot_conditioning\,3d_coordinate_conditioning\,internal_coordinate_conditioning\,interchain_interactions\,cms\,antibody\,ppi_refolding\,apo_refolding\] \~metrics/pre_oracle_filters delete_failing_pre_oracle=false hydra.run.dir=/data1/cyx/CD3-VHH/4_expend_generate_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/seed_56/hydra 
