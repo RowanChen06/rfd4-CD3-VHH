@@ -4,11 +4,11 @@
 **RFD4-Proteina** 从头设计 **VHH 单域抗体**（只重设计 CDR1–3，框架与靶点保持不动），再用 **AlphaFold3 双 oracle**
 （on-target 重折叠 + apo 重折叠）筛选，最后对通过者做 **partial diffusion** 局部精修与重打分。
 
-> 源目录 `/data1/cyx/CD3-VHH` 共约 **24 GB / 6.3 万个文件**。本仓库收录其中约 **15.6 GB**（40,516 个文件 + 12,196 个相对软链接）：
-> 全部代码、配置、文档、报告与输入结构，`3_small_generate_eval_p6000`、`4_expend_generate_p6000`、
-> `5_evaluation_aggregation_p6000`、`6_refine_eval_p6000` 四个目录的完整生成/重折叠/精修结构，
-> 以及 `highlights/` 中的通过设计子集。
-> Git 压缩后 `.git` 约 **1.2 GiB**；未纳入的旧阶段原始产出（约 9 GB）见文末「仓库范围与未纳入数据」。
+> 源目录 `/data1/cyx/CD3-VHH` 共约 **25 GB / 7.6 万个文件**（63,913 个常规文件 + 12,196 个软链接）。本仓库收录其中约 **18 GB**（44,184 个文件 + 12,196 个相对软链接）：
+> 全部代码、配置、文档、报告与输入结构；`0_campaign_ledger`、`1_environment`、`2_annotated-cif`、
+> `3_small_generate_eval_p6000`、`4_expend_generate_p6000`、`5_evaluation_aggregation_p6000`、`6_refine_eval_p6000`、`VHH`
+> 八个目录已完整纳入，以及 `highlights/` 中的通过设计子集。
+> Git 压缩后 `.git` 约 **1.7 GiB**；未纳入的旧阶段原始产出（约 7 GB）见文末「仓库范围与未纳入数据」。
 
 ## 关键结果速览
 
@@ -60,8 +60,8 @@
 
 ```
 CD3-VHH/
-├── 0_campaign_ledger/                 阶段 0：SQLite 账本、配置、判据、导出与报告（不含 artifacts/）
-├── 1_environment/                     环境入口 env.sh / env_p6000.sh 与 preflight 日志
+├── 0_campaign_ledger/                 阶段 0：SQLite 账本、配置、判据、导出与报告（含 artifacts/ 工件库）
+├── 1_environment/                     环境入口 env.sh / env_p6000.sh、preflight 日志与 cache/msa_cache/smoke 输出
 ├── 2_annotated-cif/                   输入构建脚本、带注解 CIF、P12/P123 输入
 ├── VHH/                               7 个 VHH 框架来源与 10 个 seed 样本结构（29 个 CIF/ZST）
 ├── generate/                          热点采样辅助脚本
@@ -90,27 +90,30 @@ CD3-VHH/
 
 ## 仓库范围与未纳入数据
 
-源目录总计约 **24 GB / 6.3 万个文件**；本仓库现收录约 **15.6 GB**（40,516 个常规文件 + 12,196 个软链接；
-Git 压缩后 `.git` 约 **1.2 GiB**）。四个 `*_p6000` 目录（`3_small_generate_eval_p6000`、
-`4_expend_generate_p6000`、`5_evaluation_aggregation_p6000`、`6_refine_eval_p6000`）已**完整纳入**，包括：
+源目录总计约 **25 GB / 7.6 万个文件**（63,913 个常规文件 + 12,196 个软链接）；本仓库现收录约 **18 GB**
+（44,184 个常规文件 + 12,196 个软链接；Git 压缩后 `.git` 约 **1.7 GiB**）。以下 8 个目录已**完整纳入**：
+`0_campaign_ledger`、`1_environment`、`2_annotated-cif`、`3_small_generate_eval_p6000`、`4_expend_generate_p6000`、
+`5_evaluation_aggregation_p6000`、`6_refine_eval_p6000`、`VHH`，包括：
 
+- 阶段 0 的 SQLite 账本、配置、判据、报告与完整 `artifacts/sha256/` 内容寻址工件库（741 个文件，约 544 MB）；
+- 阶段 1 的环境入口、preflight 日志，以及 `cache/`、`msa_cache/`、`smoke/` 输出（约 1.74 GB）；
+- 阶段 2 的输入构建脚本与带注解 CIF；
 - 阶段 3/4 的生成结构、AF3 `af3_ppi` / `af3_apo` 重折叠结构、置信度 JSON；
 - 阶段 5 的 3000 个设计评估样本（含 FoldSeek chain CIF）、`evaluation_metrics`、`hydra` 配置与 `smoke` / `_probes`；
 - 阶段 6 的 2 个 arm × 36 子代精修结构、AF3 重折叠、`evaluation_metrics`、`reports`、`scripts`、`config`、`_logs`，
   以及 `refine_inputs/`、`eval_inputs/` 软链接；
+- `VHH/` 的 7 个框架来源与 10 个 seed 样本结构；
 - 输入/评估软链接农场（`5_evaluation_aggregation_p6000/inputs/`、`6_refine_eval_p6000/**/refine_inputs/` 与 `eval_inputs/`）、
   `reports/modes/mode_chains/pool/`、`_logs/aborted_flat_layout/` 等共 12,196 个软链接。
 
-以下旧阶段内容未纳入本仓库（`.gitignore` 已列出对应路径），合计约 **9 GB**：
+以下旧阶段内容未纳入本仓库（`.gitignore` 已列出对应路径），合计约 **7 GB**：
 
 | 位置 | 内容 | 体积 |
 |---|---|---:|
-| `0_campaign_ledger/artifacts/` | 内容寻址工件库（输入/配置/结构副本） | 546 MB |
-| `1_environment/{cache,msa_cache,smoke}/` | MSA/编译缓存与 smoke 输出 | ~1.7 GB |
-| `3_small_generate_eval/` | 旧服务器阶段 3 全部内容（脚本/日志/生成结构，按要求不公开） | ~350 MB |
-| `3_small_generate_eval_490/{P12,P123}/` | 490 设计初筛生成结构 | 1.2 GB |
-| `4_expend_generate/` | 旧服务器阶段 4 全部内容（脚本/日志/生成结构，按要求不公开） | ~1.3 GB |
-| `5_evaluation_aggregation/` | 旧服务器阶段 5 全部内容（脚本/报告/生成与评估结构，按要求不公开） | ~1.8 GB |
+| `3_small_generate_eval/` | 旧服务器阶段 3 全部内容（脚本/日志/生成结构，按要求不公开） | ~360 MB |
+| `3_small_generate_eval_490/{P12,P123}/` | 490 设计初筛生成结构 | 1.26 GB |
+| `4_expend_generate/` | 旧服务器阶段 4 全部内容（脚本/日志/生成结构，按要求不公开） | ~1.4 GB |
+| `5_evaluation_aggregation/` | 旧服务器阶段 5 全部内容（脚本/报告/生成与评估结构，按要求不公开） | ~1.9 GB |
 | `6_refine_eval/` | 旧服务器阶段 6 全部内容（脚本/报告/评估指标/精修输入输出等，按要求不公开） | ~2.1 GB |
 
 说明：
@@ -120,16 +123,21 @@ Git 压缩后 `.git` 约 **1.2 GiB**）。四个 `*_p6000` 目录（`3_small_gen
   是 PRO 6000 上的独立重跑/子集结果，与旧服务器阶段分开。
   `reports/` 等文档中出现的相关路径与命令仅作为旧服务器运行记录保留，脚本与原始数据请到服务器
   `/data1/cyx/CD3-VHH/` 获取。
-- **软链接处理**：源目录中指向 `/data1/cyx/CD3-VHH/...` 的绝对软链接已全部改写为相对链接（本阶段 174 个；
-  另保留本阶段 1 个原有相对链接；全仓库共 12,196 个软链接）；克隆到 Linux 后可直接解析，
+- **软链接处理**：源目录中指向 `/data1/cyx/CD3-VHH/...` 的绝对软链接已全部改写为相对链接（共 12,195 个；
+  另有 1 个原有相对链接；全仓库共 12,196 个软链接）；克隆到 Linux 后可直接解析，
   GitHub 网页上则显示为链接目标文本。目标全部位于本项目内。
-- **运行时杂项**：`__pycache__/`、`*.pyc`、`*.pid`、`*.lock`（含 `4_expend_generate_p6000/.expand.lock` 与阶段 6 各 arm 的 `.run_refine.lock`）、`.DS_Store`
-  未纳入；空日志与空文件（如 `*.failed`、`_logs/config/*.log`）已按原结构保留。
+- **运行时杂项**：现有快照中的 `__pycache__/`、`*.pyc`、`*.pid`、`*.lock`（共 34 个文件，含 `4_expend_generate_p6000/.expand.lock`
+  与阶段 6 各 arm 的 `.run_refine.lock`）已按“完整上传”一并纳入；`.gitignore` 仍保留这些模式，仅用于忽略今后新产生的运行时文件。
+  空日志与空文件（如 `*.failed`、`_logs/config/*.log`）按原结构保留。
+- **空目录**：源目录中有 5 个空目录（`1_environment/cache/af3_jax/xla_gpu_per_fusion_autotune_cache_dir/tmp`、
+  `1_environment/cache/torch_compile`、`3_small_generate_eval_p6000/runs/pretrained/autoencoder/val_stuff`、
+  `4_expend_generate_p6000/runs/pretrained/autoencoder/val_stuff`、`5_evaluation_aggregation_p6000/_logs/aborted_flat_layout/evaluation_P123`）；
+  Git 不跟踪空目录，因此仓库中不会出现这些空目录（其中没有文件）。
 - **精选结构**：[`highlights/`](highlights/) 仍是 3 个 pilot + 12 个 p6000 阶段 5 passer 的精选子集（36 MB），
   便于快速浏览；完整数据在对应阶段目录中。
-- **账本 `campaign.sqlite` 已收录**，但 `artifacts/sha256/` 未纳入，因此 DB 中的 artifact 记录无法在本仓库内直接解析；
+- **账本与工件库**：`campaign.sqlite` 与 `artifacts/sha256/`（741 个内容寻址工件）均已收录，DB 中的 artifact 记录可在仓库内解析；
   事件流、配置快照、判据、报告与导出仍在。
-- **未纳入的旧阶段原始数据**（约 9 GB）仍保留在项目服务器 `/data1/cyx/CD3-VHH`；如需一并公开可继续增量提交。
+- **未纳入的旧阶段原始数据**（约 7 GB）仍保留在项目服务器 `/data1/cyx/CD3-VHH`；如需一并公开可继续增量提交。
 - **阶段 6 文档说明**：`6_refine_eval_p6000/README_p6000.md` 第 10 节是正式运行前的零 GPU 检测记录，其中“未运行正式生成/评估”等表述为当时状态；
   实际运行结果（P12 `p246` + P123 `p602`，72 子代 / 55 keep）以 `6_refine_eval_p6000/reports/REFINE_RESULTS_SUMMARY_ALL.{md,json}`
   及各 arm `reports/summary.md` 为准。
@@ -138,7 +146,7 @@ Git 压缩后 `.git` 约 **1.2 GiB**）。四个 `*_p6000` 目录（`3_small_gen
 
 ## 克隆与数据规模
 
-完整克隆包含约 15.6 GB 工作树（`.git` 约 1.2 GiB），首次克隆需要一定时间与磁盘。若只需要代码、报告与汇总表，
+完整克隆包含约 18 GB 工作树（`.git` 约 1.7 GiB），首次克隆需要一定时间与磁盘。若只需要代码、报告与汇总表，
 推荐使用部分克隆 + 稀疏检出：
 
 ```bash
