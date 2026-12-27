@@ -1,0 +1,7 @@
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:434: The 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=127` in the `DataLoader` to improve performance.
+/data1/lxg/RFD4-Proteina/src/rfproteina/utils/coordinate_transfer.py:276: UserWarning: Failed to generate annotation 'should_show_atom_name': No generator found for annotation: should_show_atom_name; skipping.
+  template = default_annotations_and_conditions_from_registry(template, annotations=annotations_to_default)
+sizzling... 🔥 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/1 0:00:43 • 0:00:00 0.00it/s 
+[2026-12-27 15:50:16,113][rfproteina.generate][INFO] - [rank: 0] ✓ Generation complete! Results saved to /data1/cyx/CD3-VHH/6_refine_eval_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/refine_output/design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046/f035

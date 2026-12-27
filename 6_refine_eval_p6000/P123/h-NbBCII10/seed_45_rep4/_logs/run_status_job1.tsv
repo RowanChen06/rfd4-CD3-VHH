@@ -1,0 +1,2 @@
+job	started	finished	exit_code	rows	elapsed_seconds	log
+1	2026-12-27T16:03:42+08:00	2026-12-27T16:05:41+08:00	0	5	119	/data1/cyx/CD3-VHH/6_refine_eval_p6000/P123/h-NbBCII10/seed_45_rep4/_logs/eval/job1_20261227_160232.log

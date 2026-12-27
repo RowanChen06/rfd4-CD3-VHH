@@ -1,0 +1,1 @@
+../../../eval_inputs/P12_ADI-98218_seed_10086_seed_44_rep0_refine_v1/design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046__f015_rep1_generated.cif

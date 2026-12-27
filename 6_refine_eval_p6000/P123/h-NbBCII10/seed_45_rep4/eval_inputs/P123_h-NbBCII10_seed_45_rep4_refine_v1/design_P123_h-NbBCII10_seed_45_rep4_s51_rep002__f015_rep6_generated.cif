@@ -1,0 +1,1 @@
+../../refine_output/design_P123_h-NbBCII10_seed_45_rep4_s51_rep002/f015/inference_samples/design_P123_h-NbBCII10_seed_45_rep4_s51_rep002__f015_rep6/design_P123_h-NbBCII10_seed_45_rep4_s51_rep002__f015_rep6_generated.cif

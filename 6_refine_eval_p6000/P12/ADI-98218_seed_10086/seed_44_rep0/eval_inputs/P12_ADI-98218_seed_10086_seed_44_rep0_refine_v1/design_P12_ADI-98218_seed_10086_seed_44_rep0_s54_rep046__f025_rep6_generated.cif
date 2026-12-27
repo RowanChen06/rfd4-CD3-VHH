@@ -1,0 +1,1 @@
+../../refine_output/design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046/f025/inference_samples/design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046__f025_rep6/design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046__f025_rep6_generated.cif

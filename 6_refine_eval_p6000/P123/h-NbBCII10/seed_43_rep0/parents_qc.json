@@ -1,0 +1,97 @@
+{
+  "version": "parents_qc_v2",
+  "plan": {
+    "path": "/data1/cyx/CD3-VHH/6_refine_eval_p6000/config/refine_plan_p6000.json",
+    "version": "refine_plan_p6000_v1"
+  },
+  "arm": {
+    "mode": "P123",
+    "framework": "h-NbBCII10",
+    "arm": "seed_43_rep0",
+    "arm_key": "P123/h-NbBCII10/seed_43_rep0"
+  },
+  "parent_qc": {
+    "chains": [
+      "D",
+      "E",
+      "H"
+    ],
+    "targets": [
+      "D",
+      "E"
+    ],
+    "binder": "H",
+    "mask_min": 20,
+    "mask_max": 60,
+    "mask_segments": 3,
+    "target_coord_min": 0.99,
+    "binder_coord_max": 0.0,
+    "expseg_expected": -1
+  },
+  "parents_tsv": "/data1/cyx/CD3-VHH/6_refine_eval_p6000/P123/h-NbBCII10/seed_43_rep0/parents.tsv",
+  "parents_tsv_sha256": "0d04ae20d1a4b339d33eb9b567e808f1cabfd75658274a226ff58f7deb133633",
+  "n_parents": 1,
+  "criteria": {
+    "parse": "parse(config=ANNOTATED_CIF) 成功",
+    "condition_categories": [
+      "condition_coordinate_1_atom",
+      "condition_sequence_1_residue",
+      "condition_index_1_residue"
+    ],
+    "chains": "== ['D', 'E', 'H']",
+    "binder_residues": "== vhh_length（逐父本；binder=H）",
+    "mask_segments": "<M> 只在 H，20–60 残基、恰 3 段",
+    "coord_condition": "靶标 ['D', 'E'] 覆盖率 ≥0.99 且 H 覆盖率 ≤0.0",
+    "expseg": "annotation_expsegmin/max 全 -1"
+  },
+  "status": "PASS",
+  "failures": [],
+  "parents": [
+    {
+      "rank": 1,
+      "parent_id": "p461",
+      "design_id": "design_P123_h-NbBCII10_seed_43_rep0_s45_rep061",
+      "cif_path": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_43_rep0/seed_45/inference_samples/CD3__h-NbBCII10__P123_rep61/CD3__h-NbBCII10__P123_rep61_generated.cif",
+      "fails": [],
+      "cif_sha256": "fc64a04bb76f66046b48be1fe04e1c62e56cf8f9d05dcb4679e099b61980e73d",
+      "n_atoms": 2424,
+      "chains": [
+        "D",
+        "E",
+        "H"
+      ],
+      "has_condition_categories": {
+        "condition_coordinate_1_atom": true,
+        "condition_sequence_1_residue": true,
+        "condition_index_1_residue": true
+      },
+      "residue_counts": {
+        "D": 84,
+        "E": 104,
+        "H": 125
+      },
+      "mask_segments": {
+        "H": {
+          "n_residues": 42,
+          "n_segments": 3,
+          "first": 23,
+          "last": 115
+        }
+      },
+      "coord_condition_ratio": {
+        "D": 1.0,
+        "E": 1.0,
+        "H": 0.0
+      },
+      "expseg_minmax": {
+        "min_unique": [
+          -1
+        ],
+        "max_unique": [
+          -1
+        ]
+      },
+      "status": "PASS"
+    }
+  ]
+}

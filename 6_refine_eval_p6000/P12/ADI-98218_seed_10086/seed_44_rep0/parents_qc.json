@@ -1,0 +1,419 @@
+{
+  "version": "parents_qc_v2",
+  "plan": {
+    "path": "/data1/cyx/CD3-VHH/6_refine_eval_p6000/config/refine_plan_p6000.json",
+    "version": "refine_plan_p6000_v1"
+  },
+  "arm": {
+    "mode": "P12",
+    "framework": "ADI-98218_seed_10086",
+    "arm": "seed_44_rep0",
+    "arm_key": "P12/ADI-98218_seed_10086/seed_44_rep0"
+  },
+  "parent_qc": {
+    "chains": [
+      "D",
+      "E",
+      "H"
+    ],
+    "targets": [
+      "D",
+      "E"
+    ],
+    "binder": "H",
+    "mask_min": 20,
+    "mask_max": 60,
+    "mask_segments": 3,
+    "target_coord_min": 0.99,
+    "binder_coord_max": 0.0,
+    "expseg_expected": -1
+  },
+  "parents_tsv": "/data1/cyx/CD3-VHH/6_refine_eval_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/parents.tsv",
+  "parents_tsv_sha256": "0c7508de6e4dfcc3f4deb27fdb3c2c5cc790a16485782b78651fcd5cdacb2d42",
+  "n_parents": 8,
+  "criteria": {
+    "parse": "parse(config=ANNOTATED_CIF) 成功",
+    "condition_categories": [
+      "condition_coordinate_1_atom",
+      "condition_sequence_1_residue",
+      "condition_index_1_residue"
+    ],
+    "chains": "== ['D', 'E', 'H']",
+    "binder_residues": "== vhh_length（逐父本；binder=H）",
+    "mask_segments": "<M> 只在 H，20–60 残基、恰 3 段",
+    "coord_condition": "靶标 ['D', 'E'] 覆盖率 ≥0.99 且 H 覆盖率 ≤0.0",
+    "expseg": "annotation_expsegmin/max 全 -1"
+  },
+  "status": "PASS",
+  "failures": [],
+  "parents": [
+    {
+      "rank": 1,
+      "parent_id": "p246",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046",
+      "cif_path": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/seed_54/inference_samples/CD3__ADI-98218_seed_10086__P12_rep46/CD3__ADI-98218_seed_10086__P12_rep46_generated.cif",
+      "fails": [],
+      "cif_sha256": "2dfc2e4d67c5ccadc867c3a28cac330ca9b26de3e7e98db29a6aaf51f42c6df5",
+      "n_atoms": 2366,
+      "chains": [
+        "D",
+        "E",
+        "H"
+      ],
+      "has_condition_categories": {
+        "condition_coordinate_1_atom": true,
+        "condition_sequence_1_residue": true,
+        "condition_index_1_residue": true
+      },
+      "residue_counts": {
+        "D": 84,
+        "E": 104,
+        "H": 118
+      },
+      "mask_segments": {
+        "H": {
+          "n_residues": 30,
+          "n_segments": 3,
+          "first": 25,
+          "last": 106
+        }
+      },
+      "coord_condition_ratio": {
+        "D": 1.0,
+        "E": 1.0,
+        "H": 0.0
+      },
+      "expseg_minmax": {
+        "min_unique": [
+          -1
+        ],
+        "max_unique": [
+          -1
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "rank": 2,
+      "parent_id": "p162",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep162",
+      "cif_path": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/seed_53/inference_samples/CD3__ADI-98218_seed_10086__P12_rep162/CD3__ADI-98218_seed_10086__P12_rep162_generated.cif",
+      "fails": [],
+      "cif_sha256": "06bde2ff5cc25b09a6777abeddbda09fb25a0e1e2a5112cf4faecaace9eb5dfd",
+      "n_atoms": 2382,
+      "chains": [
+        "D",
+        "E",
+        "H"
+      ],
+      "has_condition_categories": {
+        "condition_coordinate_1_atom": true,
+        "condition_sequence_1_residue": true,
+        "condition_index_1_residue": true
+      },
+      "residue_counts": {
+        "D": 84,
+        "E": 104,
+        "H": 118
+      },
+      "mask_segments": {
+        "H": {
+          "n_residues": 30,
+          "n_segments": 3,
+          "first": 25,
+          "last": 106
+        }
+      },
+      "coord_condition_ratio": {
+        "D": 1.0,
+        "E": 1.0,
+        "H": 0.0
+      },
+      "expseg_minmax": {
+        "min_unique": [
+          -1
+        ],
+        "max_unique": [
+          -1
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "rank": 3,
+      "parent_id": "p645",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s56_rep045",
+      "cif_path": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/seed_56/inference_samples/CD3__ADI-98218_seed_10086__P12_rep45/CD3__ADI-98218_seed_10086__P12_rep45_generated.cif",
+      "fails": [],
+      "cif_sha256": "c285a0b37e5226a60d16d1496342ebf5b705d5949b932eb9567ac2aea8de2275",
+      "n_atoms": 2368,
+      "chains": [
+        "D",
+        "E",
+        "H"
+      ],
+      "has_condition_categories": {
+        "condition_coordinate_1_atom": true,
+        "condition_sequence_1_residue": true,
+        "condition_index_1_residue": true
+      },
+      "residue_counts": {
+        "D": 84,
+        "E": 104,
+        "H": 118
+      },
+      "mask_segments": {
+        "H": {
+          "n_residues": 30,
+          "n_segments": 3,
+          "first": 25,
+          "last": 106
+        }
+      },
+      "coord_condition_ratio": {
+        "D": 1.0,
+        "E": 1.0,
+        "H": 0.0
+      },
+      "expseg_minmax": {
+        "min_unique": [
+          -1
+        ],
+        "max_unique": [
+          -1
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "rank": 4,
+      "parent_id": "p584",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s55_rep184",
+      "cif_path": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/seed_55/inference_samples/CD3__ADI-98218_seed_10086__P12_rep184/CD3__ADI-98218_seed_10086__P12_rep184_generated.cif",
+      "fails": [],
+      "cif_sha256": "f2862c54949ae4650707bcb7dd0151003854c5ac6a275c2e428b7cb948b53210",
+      "n_atoms": 2367,
+      "chains": [
+        "D",
+        "E",
+        "H"
+      ],
+      "has_condition_categories": {
+        "condition_coordinate_1_atom": true,
+        "condition_sequence_1_residue": true,
+        "condition_index_1_residue": true
+      },
+      "residue_counts": {
+        "D": 84,
+        "E": 104,
+        "H": 118
+      },
+      "mask_segments": {
+        "H": {
+          "n_residues": 30,
+          "n_segments": 3,
+          "first": 25,
+          "last": 106
+        }
+      },
+      "coord_condition_ratio": {
+        "D": 1.0,
+        "E": 1.0,
+        "H": 0.0
+      },
+      "expseg_minmax": {
+        "min_unique": [
+          -1
+        ],
+        "max_unique": [
+          -1
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "rank": 5,
+      "parent_id": "p057",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep057",
+      "cif_path": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/seed_53/inference_samples/CD3__ADI-98218_seed_10086__P12_rep57/CD3__ADI-98218_seed_10086__P12_rep57_generated.cif",
+      "fails": [],
+      "cif_sha256": "e762724fb85d9cc8c6811aa818afaf60d4311dea8cb8bb8791fbacdd9e465d74",
+      "n_atoms": 2362,
+      "chains": [
+        "D",
+        "E",
+        "H"
+      ],
+      "has_condition_categories": {
+        "condition_coordinate_1_atom": true,
+        "condition_sequence_1_residue": true,
+        "condition_index_1_residue": true
+      },
+      "residue_counts": {
+        "D": 84,
+        "E": 104,
+        "H": 118
+      },
+      "mask_segments": {
+        "H": {
+          "n_residues": 30,
+          "n_segments": 3,
+          "first": 25,
+          "last": 106
+        }
+      },
+      "coord_condition_ratio": {
+        "D": 1.0,
+        "E": 1.0,
+        "H": 0.0
+      },
+      "expseg_minmax": {
+        "min_unique": [
+          -1
+        ],
+        "max_unique": [
+          -1
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "rank": 6,
+      "parent_id": "p217",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep017",
+      "cif_path": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/seed_54/inference_samples/CD3__ADI-98218_seed_10086__P12_rep17/CD3__ADI-98218_seed_10086__P12_rep17_generated.cif",
+      "fails": [],
+      "cif_sha256": "c991f7dccc309c50c3b56a04f03a0280712b96410e15c04cf0bef918249fabc7",
+      "n_atoms": 2381,
+      "chains": [
+        "D",
+        "E",
+        "H"
+      ],
+      "has_condition_categories": {
+        "condition_coordinate_1_atom": true,
+        "condition_sequence_1_residue": true,
+        "condition_index_1_residue": true
+      },
+      "residue_counts": {
+        "D": 84,
+        "E": 104,
+        "H": 118
+      },
+      "mask_segments": {
+        "H": {
+          "n_residues": 30,
+          "n_segments": 3,
+          "first": 25,
+          "last": 106
+        }
+      },
+      "coord_condition_ratio": {
+        "D": 1.0,
+        "E": 1.0,
+        "H": 0.0
+      },
+      "expseg_minmax": {
+        "min_unique": [
+          -1
+        ],
+        "max_unique": [
+          -1
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "rank": 7,
+      "parent_id": "p130",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep130",
+      "cif_path": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/seed_53/inference_samples/CD3__ADI-98218_seed_10086__P12_rep130/CD3__ADI-98218_seed_10086__P12_rep130_generated.cif",
+      "fails": [],
+      "cif_sha256": "a07ef641de5c6d48ab0b739f81a9e381b45da165bf7a8607e215b10963acf248",
+      "n_atoms": 2367,
+      "chains": [
+        "D",
+        "E",
+        "H"
+      ],
+      "has_condition_categories": {
+        "condition_coordinate_1_atom": true,
+        "condition_sequence_1_residue": true,
+        "condition_index_1_residue": true
+      },
+      "residue_counts": {
+        "D": 84,
+        "E": 104,
+        "H": 118
+      },
+      "mask_segments": {
+        "H": {
+          "n_residues": 30,
+          "n_segments": 3,
+          "first": 25,
+          "last": 106
+        }
+      },
+      "coord_condition_ratio": {
+        "D": 1.0,
+        "E": 1.0,
+        "H": 0.0
+      },
+      "expseg_minmax": {
+        "min_unique": [
+          -1
+        ],
+        "max_unique": [
+          -1
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "rank": 8,
+      "parent_id": "p228",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep028",
+      "cif_path": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/seed_54/inference_samples/CD3__ADI-98218_seed_10086__P12_rep28/CD3__ADI-98218_seed_10086__P12_rep28_generated.cif",
+      "fails": [],
+      "cif_sha256": "99d7e475e4a2f3426e30757eb697eedde789dda4759302a583fa987dfe04b062",
+      "n_atoms": 2360,
+      "chains": [
+        "D",
+        "E",
+        "H"
+      ],
+      "has_condition_categories": {
+        "condition_coordinate_1_atom": true,
+        "condition_sequence_1_residue": true,
+        "condition_index_1_residue": true
+      },
+      "residue_counts": {
+        "D": 84,
+        "E": 104,
+        "H": 118
+      },
+      "mask_segments": {
+        "H": {
+          "n_residues": 30,
+          "n_segments": 3,
+          "first": 25,
+          "last": 106
+        }
+      },
+      "coord_condition_ratio": {
+        "D": 1.0,
+        "E": 1.0,
+        "H": 0.0
+      },
+      "expseg_minmax": {
+        "min_unique": [
+          -1
+        ],
+        "max_unique": [
+          -1
+        ]
+      },
+      "status": "PASS"
+    }
+  ]
+}

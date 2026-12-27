@@ -1,0 +1,143 @@
+{
+  "version": "compare_summary_v2",
+  "scope": "prod",
+  "arm": {
+    "mode": "P12",
+    "framework": "ADI-98218_seed_10086",
+    "arm": "seed_44_rep0",
+    "arm_key": "P12/ADI-98218_seed_10086/seed_44_rep0"
+  },
+  "plan": {
+    "path": "/data1/cyx/CD3-VHH/6_refine_eval_p6000/config/refine_plan_p6000.json",
+    "version": "refine_plan_p6000_v1",
+    "keep_criteria_id": "refine_keep_v1"
+  },
+  "parent_filter": {
+    "tokens": [
+      "p246"
+    ],
+    "parent_ids": [
+      "p246"
+    ],
+    "n_parents_in_pool": 8
+  },
+  "n_parents": 1,
+  "n_children": 36,
+  "keep_count": 22,
+  "drop_count": 14,
+  "keep_rate": 0.6111,
+  "keep_rate_of_decided": 0.6111,
+  "parent_all_pass": true,
+  "pass_flip_structurally_impossible": true,
+  "criteria": {
+    "ipae": 5,
+    "rmsd": 4,
+    "pass_flip": 0,
+    "hbond": 14,
+    "saltbridge": 2,
+    "pistack": 0
+  },
+  "criteria_ids": [
+    "ipae",
+    "rmsd",
+    "pass_flip",
+    "hbond",
+    "saltbridge",
+    "pistack"
+  ],
+  "relation": "OR",
+  "n_rows_with_missing_metrics": 0,
+  "by_fraction": {
+    "f015": {
+      "fraction": 0.15,
+      "steps": 9,
+      "n": 12,
+      "keep": 10,
+      "keep_rate": 0.8333,
+      "criteria": {
+        "ipae": 2,
+        "rmsd": 2,
+        "pass_flip": 0,
+        "hbond": 8,
+        "saltbridge": 0,
+        "pistack": 0
+      },
+      "median_d_ipae": 0.1,
+      "median_d_rmsd": 0.37015,
+      "median_d_ptm": 0.0
+    },
+    "f025": {
+      "fraction": 0.25,
+      "steps": 15,
+      "n": 12,
+      "keep": 6,
+      "keep_rate": 0.5,
+      "criteria": {
+        "ipae": 3,
+        "rmsd": 0,
+        "pass_flip": 0,
+        "hbond": 2,
+        "saltbridge": 1,
+        "pistack": 0
+      },
+      "median_d_ipae": 0.1275,
+      "median_d_rmsd": 0.61825,
+      "median_d_ptm": 0.0
+    },
+    "f035": {
+      "fraction": 0.35,
+      "steps": 21,
+      "n": 12,
+      "keep": 6,
+      "keep_rate": 0.5,
+      "criteria": {
+        "ipae": 0,
+        "rmsd": 2,
+        "pass_flip": 0,
+        "hbond": 4,
+        "saltbridge": 1,
+        "pistack": 0
+      },
+      "median_d_ipae": 0.305,
+      "median_d_rmsd": 0.391,
+      "median_d_ptm": 0.0
+    }
+  },
+  "by_parent": {
+    "p246": {
+      "mode": "P12",
+      "framework": "ADI-98218_seed_10086",
+      "arm": "seed_44_rep0",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046",
+      "n": 36,
+      "keep": 22,
+      "n_any_metric_missing": 0,
+      "criteria": {
+        "ipae": 5,
+        "rmsd": 4,
+        "pass_flip": 0,
+        "hbond": 14,
+        "saltbridge": 2,
+        "pistack": 0
+      }
+    }
+  },
+  "inputs": {
+    "manifest": {
+      "path": "/data1/cyx/CD3-VHH/6_refine_eval_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/eval_inputs/P12_ADI-98218_seed_10086_seed_44_rep0_refine_v1/_manifest.tsv",
+      "sha256": "d608dea916a5b243c9a6806de3bf4b5d2506031673a9c8d4ffd0b178a1850d62"
+    },
+    "metrics_csv": {
+      "path": "/data1/cyx/CD3-VHH/6_refine_eval_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/eval_output/evaluation_metrics/per_example_metrics.csv",
+      "sha256": "d923519e657854e54f7afe27f9620c6dcdad31903474efe9d482059c7c8dabb7"
+    },
+    "parents_tsv": {
+      "path": "/data1/cyx/CD3-VHH/6_refine_eval_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/parents.tsv",
+      "sha256": "0c7508de6e4dfcc3f4deb27fdb3c2c5cc790a16485782b78651fcd5cdacb2d42"
+    }
+  },
+  "outputs": {
+    "offspring_vs_parent": "/data1/cyx/CD3-VHH/6_refine_eval_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/reports/offspring_vs_parent.csv",
+    "refined_keepers": "/data1/cyx/CD3-VHH/6_refine_eval_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/reports/refined_keepers.tsv"
+  }
+}

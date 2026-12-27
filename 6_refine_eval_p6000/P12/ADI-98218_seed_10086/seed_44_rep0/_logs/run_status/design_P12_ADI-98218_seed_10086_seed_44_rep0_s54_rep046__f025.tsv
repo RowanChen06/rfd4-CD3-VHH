@@ -1,0 +1,2 @@
+task	started	finished	exit_code	elapsed_seconds	cif_count	gpu	seed	fraction	log
+design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046__f025	2026-12-27T15:48:57+08:00	2026-12-27T15:49:47+08:00	0	50	12	1	6411	0.25	/data1/cyx/CD3-VHH/6_refine_eval_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/_logs/gen/design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046__f025.log

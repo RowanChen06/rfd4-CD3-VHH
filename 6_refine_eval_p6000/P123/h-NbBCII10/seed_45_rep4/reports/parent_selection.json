@@ -1,0 +1,79 @@
+{
+  "plan": {
+    "version": "refine_plan_p6000_v1",
+    "status": "FROZEN",
+    "path": "/data1/cyx/CD3-VHH/6_refine_eval_p6000/config/refine_plan_p6000.json"
+  },
+  "arm": {
+    "mode": "P123",
+    "framework": "h-NbBCII10",
+    "arm": "seed_45_rep4",
+    "arm_key": "P123/h-NbBCII10/seed_45_rep4",
+    "dataset_name": "P123_h-NbBCII10_seed_45_rep4_refine_v1"
+  },
+  "selection_tier": "fallback_all_passers",
+  "fallback_reason": "representative_pass_intersection_empty",
+  "tier_counts": {
+    "required_passers": 1,
+    "preferred_passers": 0,
+    "candidates": 1,
+    "selected": 1
+  },
+  "k": 12,
+  "k_mode": "up_to",
+  "min_k": 1,
+  "require": [
+    {
+      "column": "antibody.pass",
+      "op": "eq",
+      "value": 1
+    }
+  ],
+  "prefer": [
+    {
+      "column": "is_representative",
+      "op": "eq",
+      "value": 1
+    }
+  ],
+  "order": [
+    "oracle_ppi.min_ipae_coi asc",
+    "refolded_target_aligned_binder_rmsd.rmsd asc",
+    "oracle_ppi.ptm_coi desc"
+  ],
+  "dropped": [],
+  "note": "require∩prefer 为空，按 fallback=all_passers 取全部 antibody.pass 通过者；k_mode=up_to 最多 12 个，本次选出 1 个",
+  "inputs": {
+    "cluster_tsv": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/foldseek_clusters_tm50.tsv",
+      "rows": 1000,
+      "sha256": "e68df1ce50945d66dee5e9cd8215d879a0ecab46577b6af4380aa2af1f9291df"
+    },
+    "wide_csv": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/per_design_wide.csv",
+      "rows": 1000,
+      "sha256": "85fafeb4e8743c1d562c34c5330a08ebabc578a4365302c75c10e2844b65d719"
+    },
+    "farm_manifest": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P123/h-NbBCII10/seed_45_rep4/_manifest.tsv",
+      "rows": 1000,
+      "sha256": "4e2121d87274eb07ad74ec6e2057ab499f38a7359575245bd0b66e3ace43bf4f"
+    }
+  },
+  "parents": [
+    {
+      "rank": 1,
+      "parent_id": "p602",
+      "mode": "P123",
+      "framework": "h-NbBCII10",
+      "arm": "seed_45_rep4",
+      "design_id": "design_P123_h-NbBCII10_seed_45_rep4_s51_rep002",
+      "global_rep": "602",
+      "batch": "seed_51",
+      "base_min_ipae_coi": "1.185",
+      "base_rmsd": "1.1366",
+      "base_ptm_coi": "91.0",
+      "cif_sha256": "8aae227ce9a0d7d61e934e3c35ba6b8467166e7c35dd1d6cc4100a26be2e347d"
+    }
+  ]
+}

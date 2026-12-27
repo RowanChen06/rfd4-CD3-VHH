@@ -1,0 +1,2 @@
+task	started	finished	exit_code	elapsed_seconds	cif_count	gpu	seed	fraction	log
+design_P123_h-NbBCII10_seed_45_rep4_s51_rep002__f015	2026-12-27T16:00:50+08:00	2026-12-27T16:01:25+08:00	0	35	12	0	6410	0.15	/data1/cyx/CD3-VHH/6_refine_eval_p6000/P123/h-NbBCII10/seed_45_rep4/_logs/gen/design_P123_h-NbBCII10_seed_45_rep4_s51_rep002__f015.log

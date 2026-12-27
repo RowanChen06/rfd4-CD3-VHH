@@ -1,0 +1,12 @@
+[2026-12-27T15:46:40+08:00] START selected stage6: p246 (P12/ADI-98218_seed_10086/seed_44_rep0) + p602 (P123/h-NbBCII10/seed_45_rep4); log=_logs/full_selected_p246_p602_20261227_154640.out
+[2026-12-27T15:46:40+08:00] 父本过滤：design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046,design_P123_h-NbBCII10_seed_45_rep4_s51_rep002（generate/eval 及下游只处理这些父本；prep/check 仍在命中 arm 内校验完整父本池）
+[parents] P12/ADI-98218_seed_10086/seed_44_rep0: 1 个 → p246
+[parents] P123/h-NbBCII10/seed_45_rep4: 1 个 → p602
+[2026-12-27T15:46:40+08:00] 父本过滤：design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046,design_P123_h-NbBCII10_seed_45_rep4_s51_rep002（generate/eval 及下游只处理这些父本；prep/check 仍在命中 arm 内校验完整父本池）
+ERROR: --parents 未匹配到父本：design_P123_h-NbBCII10_seed_45_rep4_s51_rep002；当前范围内可用父本：p246=design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046, p162=design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep162, p645=design_P12_ADI-98218_seed_10086_seed_44_rep0_s56_rep045, p584=design_P12_ADI-98218_seed_10086_seed_44_rep0_s55_rep184, p057=design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep057, p217=design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep017, p130=design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep130, p228=design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep028
+ERROR: arm 自动发现失败（见上方 refine_paths.py 输出）
+[2026-12-27T15:46:40+08:00] 父本过滤：design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046,design_P123_h-NbBCII10_seed_45_rep4_s51_rep002（generate/eval 及下游只处理这些父本；prep/check 仍在命中 arm 内校验完整父本池）
+ERROR: --parents 未匹配到父本：design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046；当前范围内可用父本：p602=design_P123_h-NbBCII10_seed_45_rep4_s51_rep002
+ERROR: arm 自动发现失败（见上方 refine_paths.py 输出）
+ERROR: 以下 arm 执行失败（其余已完成）：P12/ADI-98218_seed_10086/seed_44_rep0 P123/h-NbBCII10/seed_45_rep4
+[2026-12-27T15:46:40+08:00] EXIT=1

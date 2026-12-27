@@ -1,0 +1,177 @@
+{
+  "plan": {
+    "version": "refine_plan_p6000_v1",
+    "status": "FROZEN",
+    "path": "/data1/cyx/CD3-VHH/6_refine_eval_p6000/config/refine_plan_p6000.json"
+  },
+  "arm": {
+    "mode": "P12",
+    "framework": "ADI-98218_seed_10086",
+    "arm": "seed_44_rep0",
+    "arm_key": "P12/ADI-98218_seed_10086/seed_44_rep0",
+    "dataset_name": "P12_ADI-98218_seed_10086_seed_44_rep0_refine_v1"
+  },
+  "selection_tier": "fallback_all_passers",
+  "fallback_reason": "representative_pass_intersection_empty",
+  "tier_counts": {
+    "required_passers": 8,
+    "preferred_passers": 0,
+    "candidates": 8,
+    "selected": 8
+  },
+  "k": 12,
+  "k_mode": "up_to",
+  "min_k": 1,
+  "require": [
+    {
+      "column": "antibody.pass",
+      "op": "eq",
+      "value": 1
+    }
+  ],
+  "prefer": [
+    {
+      "column": "is_representative",
+      "op": "eq",
+      "value": 1
+    }
+  ],
+  "order": [
+    "oracle_ppi.min_ipae_coi asc",
+    "refolded_target_aligned_binder_rmsd.rmsd asc",
+    "oracle_ppi.ptm_coi desc"
+  ],
+  "dropped": [],
+  "note": "require∩prefer 为空，按 fallback=all_passers 取全部 antibody.pass 通过者；k_mode=up_to 最多 12 个，本次选出 8 个",
+  "inputs": {
+    "cluster_tsv": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/foldseek_clusters_tm50.tsv",
+      "rows": 1000,
+      "sha256": "e7d8aaabdfb853b0c0ddb5d8ee2022410db38ec5c252fe3a91e3bab9c67482a0"
+    },
+    "wide_csv": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/per_design_wide.csv",
+      "rows": 1000,
+      "sha256": "98ce54315972b64d0003f7729e0db1e2988bdbc4916928be2ddb6e7eb53a48a1"
+    },
+    "farm_manifest": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0/_manifest.tsv",
+      "rows": 1000,
+      "sha256": "47cfab652d15393b9827bc8ec7087545d2ec69ffc83d91b3a99dc060185d9bd1"
+    }
+  },
+  "parents": [
+    {
+      "rank": 1,
+      "parent_id": "p246",
+      "mode": "P12",
+      "framework": "ADI-98218_seed_10086",
+      "arm": "seed_44_rep0",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046",
+      "global_rep": "246",
+      "batch": "seed_54",
+      "base_min_ipae_coi": "1.425",
+      "base_rmsd": "1.5982",
+      "base_ptm_coi": "87.0",
+      "cif_sha256": "2dfc2e4d67c5ccadc867c3a28cac330ca9b26de3e7e98db29a6aaf51f42c6df5"
+    },
+    {
+      "rank": 2,
+      "parent_id": "p162",
+      "mode": "P12",
+      "framework": "ADI-98218_seed_10086",
+      "arm": "seed_44_rep0",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep162",
+      "global_rep": "162",
+      "batch": "seed_53",
+      "base_min_ipae_coi": "1.52",
+      "base_rmsd": "1.9391",
+      "base_ptm_coi": "88.0",
+      "cif_sha256": "06bde2ff5cc25b09a6777abeddbda09fb25a0e1e2a5112cf4faecaace9eb5dfd"
+    },
+    {
+      "rank": 3,
+      "parent_id": "p645",
+      "mode": "P12",
+      "framework": "ADI-98218_seed_10086",
+      "arm": "seed_44_rep0",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s56_rep045",
+      "global_rep": "645",
+      "batch": "seed_56",
+      "base_min_ipae_coi": "1.54",
+      "base_rmsd": "1.8863",
+      "base_ptm_coi": "87.0",
+      "cif_sha256": "c285a0b37e5226a60d16d1496342ebf5b705d5949b932eb9567ac2aea8de2275"
+    },
+    {
+      "rank": 4,
+      "parent_id": "p584",
+      "mode": "P12",
+      "framework": "ADI-98218_seed_10086",
+      "arm": "seed_44_rep0",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s55_rep184",
+      "global_rep": "584",
+      "batch": "seed_55",
+      "base_min_ipae_coi": "1.635",
+      "base_rmsd": "1.885",
+      "base_ptm_coi": "87.0",
+      "cif_sha256": "f2862c54949ae4650707bcb7dd0151003854c5ac6a275c2e428b7cb948b53210"
+    },
+    {
+      "rank": 5,
+      "parent_id": "p057",
+      "mode": "P12",
+      "framework": "ADI-98218_seed_10086",
+      "arm": "seed_44_rep0",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep057",
+      "global_rep": "57",
+      "batch": "seed_53",
+      "base_min_ipae_coi": "1.705",
+      "base_rmsd": "1.6859",
+      "base_ptm_coi": "87.0",
+      "cif_sha256": "e762724fb85d9cc8c6811aa818afaf60d4311dea8cb8bb8791fbacdd9e465d74"
+    },
+    {
+      "rank": 6,
+      "parent_id": "p217",
+      "mode": "P12",
+      "framework": "ADI-98218_seed_10086",
+      "arm": "seed_44_rep0",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep017",
+      "global_rep": "217",
+      "batch": "seed_54",
+      "base_min_ipae_coi": "1.775",
+      "base_rmsd": "1.9481",
+      "base_ptm_coi": "88.0",
+      "cif_sha256": "c991f7dccc309c50c3b56a04f03a0280712b96410e15c04cf0bef918249fabc7"
+    },
+    {
+      "rank": 7,
+      "parent_id": "p130",
+      "mode": "P12",
+      "framework": "ADI-98218_seed_10086",
+      "arm": "seed_44_rep0",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep130",
+      "global_rep": "130",
+      "batch": "seed_53",
+      "base_min_ipae_coi": "1.895",
+      "base_rmsd": "1.6114",
+      "base_ptm_coi": "87.0",
+      "cif_sha256": "a07ef641de5c6d48ab0b739f81a9e381b45da165bf7a8607e215b10963acf248"
+    },
+    {
+      "rank": 8,
+      "parent_id": "p228",
+      "mode": "P12",
+      "framework": "ADI-98218_seed_10086",
+      "arm": "seed_44_rep0",
+      "design_id": "design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep028",
+      "global_rep": "228",
+      "batch": "seed_54",
+      "base_min_ipae_coi": "1.95",
+      "base_rmsd": "1.9594",
+      "base_ptm_coi": "87.0",
+      "cif_sha256": "99d7e475e4a2f3426e30757eb697eedde789dda4759302a583fa987dfe04b062"
+    }
+  ]
+}

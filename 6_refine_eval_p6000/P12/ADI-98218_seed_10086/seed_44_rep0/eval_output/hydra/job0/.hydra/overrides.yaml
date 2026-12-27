@@ -1,0 +1,11 @@
+- inputs=/data1/cyx/CD3-VHH/6_refine_eval_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/eval_inputs/P12_ADI-98218_seed_10086_seed_44_rep0_refine_v1
+- out_dir=/data1/cyx/CD3-VHH/6_refine_eval_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/eval_output
+- metrics_tags=[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]
+- metrics=all_metrics
+- metrics/refolding_oracles=af3
+- metrics/inline_metrics=all_inline_metrics
+- ~metrics/pre_oracle_filters
+- delete_failing_pre_oracle=false
+- compress_outputs=false
+- job_id=0
+- gen_njobs=8

@@ -1,0 +1,260 @@
+{
+  "version": "refine_plan_p6000_v1",
+  "status": "FROZEN",
+  "frozen_at": "2026-12-27T15:00:00+08:00",
+  "stage": "6_refine_eval_p6000",
+  "scope": "campaign_cd3vhh_vhh_v1 / 6_refine_eval_p6000：自动发现 5_evaluation_aggregation_p6000 下的 <mode>/<framework>/<arm>，对每个 arm 的 antibody.pass==1 父本做 partial diffusion 局部微调 + AF3 重打分；输出按 <mode>/<framework>/<arm>/ 组织",
+  "discovery": {
+    "stage5_root": "5_evaluation_aggregation_p6000",
+    "reports_root": "reports",
+    "inputs_root": "inputs",
+    "wide_csv": "per_design_wide.csv",
+    "cluster_tsv": "foldseek_clusters_tm50.tsv",
+    "farm_manifest": "_manifest.tsv",
+    "dataset_name_template": "{mode}_{framework}_{arm}_refine_v1",
+    "layout": "<mode>/<framework>/<arm>",
+    "output_layout": "<mode>/<framework>/<arm>/{refine_inputs,refine_output,eval_inputs,eval_output,reports,smoke,_logs}",
+    "notes": [
+      "不在本文件写死 P12/P123、framework、arm；每次运行从 5_evaluation_aggregation_p6000/reports+inputs 的三级目录自动发现",
+      "发现条件：reports/<mode>/<framework>/<arm>/per_design_wide.csv 与 inputs/<mode>/<framework>/<arm>/_manifest.tsv 同时存在；cluster_tsv 存在则用于 prefer=is_representative，缺失时自动降级为全部 require 通过者",
+      "dataset_name 由 dataset_name_template 按当前 arm 动态生成，避免不同 arm 的 eval farm 冲突",
+      "顺序按 (mode, framework, arm) 字典序稳定遍历；新增 mode/framework/arm 无需改配置或脚本"
+    ]
+  },
+  "parent_selection": {
+    "require": [
+      {"column": "antibody.pass", "op": "eq", "value": 1}
+    ],
+    "prefer": [
+      {"column": "is_representative", "op": "eq", "value": 1}
+    ],
+    "fallback": "all_passers",
+    "fallback_reason": "representative_pass_intersection_empty",
+    "k": 12,
+    "k_mode": "up_to",
+    "min_k": 1,
+    "order": [
+      "oracle_ppi.min_ipae_coi asc",
+      "refolded_target_aligned_binder_rmsd.rmsd asc",
+      "oracle_ppi.ptm_coi desc"
+    ],
+    "on_empty": "error",
+    "parent_id_pattern": "p%03d",
+    "notes": [
+      "硬条件是 require（antibody.pass==1）；prefer（is_representative==1）只用于排序分层",
+      "k_mode=up_to：每个 arm 最多取 k=12 个；不足 12 个时取全部通过者（须 >= min_k=1）；当前 p6000 三个 arm 的 antibody passer 数为 8/1/1",
+      "require∩prefer 为空时降级为全部 require 通过者，落盘 selection_tier=fallback_all_passers",
+      "每个 arm 独立选择、独立输出；不同 arm 的父本与子代绝不合并",
+      "若未来希望把 ppi.pass 通过者（但 antibody.pass=0）也纳入父本，可把 require 改为相应门槛（例如 ppi.pass==1），或按 arm 用 overrides 覆盖 parent_selection；require 内多条规则为 AND 语义"
+    ]
+  },
+  "parent_qc": {
+    "chains": ["D", "E", "H"],
+    "target_chains": ["D", "E"],
+    "binder_chain": "H",
+    "mask_residues_min": 20,
+    "mask_residues_max": 60,
+    "mask_segments": 3,
+    "target_coord_condition_min": 0.99,
+    "binder_coord_condition_max": 0.0,
+    "expseg_expected": -1,
+    "notes": [
+      "H 链长度按每个父本 parents.tsv 的 vhh_length 逐条校验，不再写死 118",
+      "当前 p6000 生成设计的 H 长度：P12/ADI-98218_seed_10086 固定 118（<M> 30 残基 3 段）；P123/h-NbBCII10 为 117–127（<M> 34–44 残基 3 段）",
+      "因此旧版硬编码的 <M> 20–40 残基放宽为 20–60，段数仍严格要求 3 段",
+      "若未来新框架的链命名或热点规模不同，可通过顶层 overrides 按 arm 覆盖本段"
+    ]
+  },
+  "sweep": {
+    "fractions": [
+      {"tag": "f015", "value": 0.15},
+      {"tag": "f025", "value": 0.25},
+      {"tag": "f035", "value": 0.35}
+    ],
+    "replicates": 12,
+    "nsteps": 60,
+    "batch_size": 12,
+    "gpus": [0, 1, 2, 3, 4, 5, 6, 7],
+    "seed_base": 6400,
+    "seed_rule": "seed_base + 10*parent_rank + frac_index",
+    "child_layout": "<refine_output>/<design_id>/<ftag>/inference_samples/<child_example_id>/<child_example_id>_generated.cif",
+    "child_example_id_pattern": "<design_id>__<ftag>_rep<k>"
+  },
+  "generate": {
+    "concurrency": 8,
+    "stagger_seconds": 20,
+    "ckpt_bundle": "checkpoint",
+    "ckpt_bundle_env": "CD3_HF_CKPT_PATH",
+    "project_root_default": "/data1/lxg/RFD4-Proteina",
+    "fixed_args": [
+      "recycle_strategy=high/front_loaded",
+      "++generation.dataset.sampling_transforms=null",
+      "prevalidate_inputs=true",
+      "compile_lengths=null",
+      "num_workers=0",
+      "hardware.ngpus_per_node_=1",
+      "hardware.nnodes_=1",
+      "skip_existing=true",
+      "compress_outputs=false",
+      "save_chain_of_interest=true",
+      "~metrics",
+      "delete_failing_pre_oracle=false"
+    ],
+    "notes": [
+      "不传 gen_njobs/job_id：避免 _jobN 后缀与 canonicalize 重命名，评估 example_id 因此稳定",
+      "sampling_transforms=null 是硬要求：ResampleP3Hotspot 的 P1/P2/P3 硬编码与父本编号不符",
+      "~metrics 等价于 metrics_tags='[]'，是阶段4已验证写法",
+      "compress_outputs=false 保证评估侧 cif_suffix=.cif",
+      "本机模型 bundle 必须显式传 hf_ckpt_path：默认 ${RFD4_PROJECT_ROOT}/checkpoint（本机 /data1/lxg/RFD4-Proteina/checkpoint，含 config.json 与 model.safetensors），可用 CD3_HF_CKPT_PATH 覆盖；避免 hf_ckpt_path 回落到 nvidia/RFD4-Proteina 在离线/HF 缓存权限下失败",
+      "本机 8 × RTX PRO 6000 96GB，默认 8 卡并发、20 s 错峰；可用 runner --gpus 选择子集"
+    ]
+  },
+  "evaluate": {
+    "metrics_tags": "[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]",
+    "shared_overrides": [
+      "metrics=all_metrics",
+      "metrics/refolding_oracles=af3",
+      "metrics/inline_metrics=all_inline_metrics",
+      "~metrics/pre_oracle_filters"
+    ],
+    "shared_flags": {
+      "delete_failing_pre_oracle": "false",
+      "compress_outputs": "false"
+    },
+    "gen_njobs": 8,
+    "stagger_seconds": 70,
+    "aggregate_args": {
+      "cleanup_chains": "False",
+      "foldseek_threads": 32,
+      "sequence_probability_workers": 32
+    },
+    "notes": [
+      "不做 FoldSeek 聚类：阶段6 不需要，避免 chain 池污染与额外耗时",
+      "metrics_tags 与 5_evaluation_aggregation_p6000/config/eval_plan_p6000.json 逐字一致（9 项）",
+      "p6000 的 RFD4-Proteina 未安装 CDR torsion 参考数据：显式使用 all_inline_metrics（旧版为 all_inline_metrics_with_cdr_torsion）",
+      "p6000 的 RFD4-Proteina 0.0.3 evaluate.yaml 已无 msa_dir 键，不得再传 msa_dir=null（Hydra struct 错误）",
+      "AF3 oracle：metrics/refolding_oracles=af3 → af3_ppi + af3_apo；严格 AF3，不得混入 of3",
+      "p6000 的 job 级指标 CSV 位于 evaluation_metrics/individual_job_results/；runner 与聚合同时兼容旧/新两种位置"
+    ]
+  },
+  "audit": {
+    "expected_columns_out": "expected_columns_children.txt",
+    "json_out": "eval_audit.json",
+    "chain_of_interest": "H_1",
+    "required_columns": [
+      "example_id",
+      "designed_structure_path",
+      "task",
+      "dataset_name",
+      "chain_of_interest",
+      "output_base_dir",
+      "antibody.pass",
+      "antibody.all_metrics_present",
+      "ppi.pass",
+      "ppi.all_metrics_present"
+    ],
+    "key_metrics": [
+      "oracle_ppi.overall_plddt",
+      "oracle_ppi.ptm_coi",
+      "oracle_ppi.min_ipae_coi",
+      "refolded_backbone_rmsd.rmsd",
+      "refolded_target_aligned_binder_rmsd.rmsd",
+      "refolded_target_backbone_aligned_binder_rmsd.rmsd",
+      "refolded_apo_holo_rmsd.apo.rmsd"
+    ],
+    "path_columns": [
+      "oracle_ppi.refolded_structure_path",
+      "oracle_ppi.confidence_json_path",
+      "oracle_apo.apo.refolded_structure_path",
+      "oracle_apo.apo.confidence_json_path"
+    ],
+    "all_metrics_present_columns": [
+      "antibody.all_metrics_present",
+      "ppi.all_metrics_present"
+    ],
+    "nonnull_min_rate": 0.999,
+    "notes": [
+      "本地 audit_children.py 按当前活动 arm 的 plan + 列基线审计，不依赖阶段5的 plan/脚本；新增 arm 时不会因阶段5 plan 未更新而卡住",
+      "审计会额外要求 keep_criteria 与 delta_columns 中所有列存在，并把完整列清单写入 expected_columns_children.txt",
+      "路径列要求指向真实存在的 AF3 产物；all_metrics_present 列要求全为 1"
+    ]
+  },
+  "keep_criteria": {
+    "id": "refine_keep_v1",
+    "relation": "OR",
+    "rules": [
+      {"id": "ipae", "column": "oracle_ppi.min_ipae_coi", "op": "lt", "against": "parent"},
+      {"id": "rmsd", "column": "refolded_target_aligned_binder_rmsd.rmsd", "op": "lt", "against": "parent"},
+      {"id": "pass_flip", "column": "antibody.pass", "op": "eq", "value": 1,
+       "parent_column": "antibody.pass", "parent_value": 0},
+      {"id": "hbond", "column": "interchain_interactions.hbond_atom_pair_count_coi", "op": "gt", "against": "parent"},
+      {"id": "saltbridge", "column": "interchain_interactions.saltbridge_residue_pair_count_coi", "op": "gt", "against": "parent"},
+      {"id": "pistack", "column": "interchain_interactions.pistack_residue_pair_count_coi", "op": "gt", "against": "parent"}
+    ],
+    "delta_columns": {
+      "d_ipae": "oracle_ppi.min_ipae_coi",
+      "d_rmsd": "refolded_target_aligned_binder_rmsd.rmsd",
+      "d_ptm": "oracle_ppi.ptm_coi",
+      "d_plddt": "oracle_ppi.plddt_coi",
+      "d_hbond": "interchain_interactions.hbond_atom_pair_count_coi",
+      "d_saltbridge": "interchain_interactions.saltbridge_residue_pair_count_coi",
+      "d_pistack": "interchain_interactions.pistack_residue_pair_count_coi"
+    }
+  },
+  "paths": {
+    "refine_inputs": "refine_inputs",
+    "refine_output": "refine_output",
+    "eval_inputs": "eval_inputs",
+    "eval_output": "eval_output",
+    "reports": "reports",
+    "log_root": "_logs",
+    "smoke_root": "smoke"
+  },
+  "smoke": {
+    "parent_rank": 1,
+    "ftag": "f025",
+    "replicates": 4,
+    "batch_size": 4,
+    "gpu": 0,
+    "gates": {
+      "target_ca_rmsd_max": 0.5,
+      "parent_child_h_ca_rmsd_min": 0.05,
+      "parent_child_h_ca_rmsd_max": 10.0,
+      "pairwise_h_ca_rmsd_min": 0.05,
+      "expected_rows": 4
+    },
+    "notes": [
+      "每个 arm 独立冒烟；父本取该 arm parents.tsv 中 parent_rank 指定的父本（默认 rank=1），也可用 parent_design_id 精确指定",
+      "冒烟输出落在 <arm>/smoke/，不污染正式 refine_inputs/refine_output/eval_inputs/eval_output",
+      "GPU 默认取本次 runner 所选 GPU 列表的第一张（未指定 --gpus 时为 GPU 0）"
+    ]
+  },
+  "budget": {
+    "gen_gpu_hours_cap": 1.0,
+    "eval_gpu_hours_cap": 4.0,
+    "total_gpu_hours_cap": 6.0,
+    "alarm_at": 3.0,
+    "min_free_gib": 20,
+    "notes": [
+      "预算按单 arm 冒烟外推判定；当前 p6000 三个 arm 的设计数为 288/36/36，P123 两个小 arm 实际远低于上限",
+      "min_free_gib 检查 /data1（项目输出所在分区）"
+    ]
+  },
+  "overrides": {
+    "_comment": "可选：按 arm 精确名或 glob（mode/framework/arm）覆盖任意段；当前无需覆盖。示例：\"P123/*/*\": {\"parent_qc\": {\"mask_residues_max\": 60}}"
+  },
+  "prohibitions": [
+    "不得写 /data1/cyx/CD3-VHH/0_campaign_ledger（含 SQLite 与 config）",
+    "不得重跑或改写 5_evaluation_aggregation_p6000/** 的 eval/aggregate/cluster，也不得改写 4_expend_generate_p6000/**",
+    "不得用 AF3 refold CIF（*_af3_ppi_refolded.cif / *_af3_apo_refolded.cif）作父本",
+    "生成侧不得使用 gen_njobs/job_id（会产生 _jobN 后缀）",
+    "评估农场目录内不得出现非 *_generated.cif 文件（_manifest.tsv 除外）",
+    "开跑后不得改名/移动/删除 eval_inputs/<dataset_name>/ 下的软链（example_id 依赖相对路径与文件名）",
+    "不得设置 delete_failing_pre_oracle=true（会删除 canonical 生成产物）",
+    "不得开启 FoldSeek 聚类或 developability（非本阶段要求，且会污染 chain 池）",
+    "不得自动改写父本 CIF 注解（G0 失败即停并报错，由人工决策）",
+    "不得把不同 mode/framework/arm 的 inputs/out_dir 合并（不同 arm 各自独立成目录）",
+    "不得传 msa_dir=null 或 metrics/inline_metrics=all_inline_metrics_with_cdr_torsion（p6000 RFD4 不兼容）",
+    "不得把 refolding oracle 换成 of3 或关闭 AF3"
+  ]
+}

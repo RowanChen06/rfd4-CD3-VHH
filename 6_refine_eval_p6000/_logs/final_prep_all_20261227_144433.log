@@ -1,0 +1,53 @@
+[2026-12-27T14:44:33+08:00] prep P12/ADI-98218_seed_10086/seed_44_rep0：select_parents
+NOTE: P12/ADI-98218_seed_10086/seed_44_rep0 require∩prefer 为空 → tier=fallback_all_passers，候选 8 个
+OK P12/ADI-98218_seed_10086/seed_44_rep0 → P12/ADI-98218_seed_10086/seed_44_rep0/parents.tsv（8 行，tier=fallback_all_passers，k=12(up_to)）
+   P12/ADI-98218_seed_10086/seed_44_rep0/reports/parent_selection.json
+   p246 rank= 1 design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046 ipae=1.425 rmsd=1.5982 ptm=87.0
+   p162 rank= 2 design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep162 ipae=1.52 rmsd=1.9391 ptm=88.0
+   p645 rank= 3 design_P12_ADI-98218_seed_10086_seed_44_rep0_s56_rep045 ipae=1.54 rmsd=1.8863 ptm=87.0
+   p584 rank= 4 design_P12_ADI-98218_seed_10086_seed_44_rep0_s55_rep184 ipae=1.635 rmsd=1.885 ptm=87.0
+   p057 rank= 5 design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep057 ipae=1.705 rmsd=1.6859 ptm=87.0
+   p217 rank= 6 design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep017 ipae=1.775 rmsd=1.9481 ptm=88.0
+   p130 rank= 7 design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep130 ipae=1.895 rmsd=1.6114 ptm=87.0
+   p228 rank= 8 design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep028 ipae=1.95 rmsd=1.9594 ptm=87.0
+[2026-12-27T14:44:33+08:00] prep P12/ADI-98218_seed_10086/seed_44_rep0：check_parents(G0) → build_refine_inputs
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+G0 PASS P12/ADI-98218_seed_10086/seed_44_rep0 parents=8 → P12/ADI-98218_seed_10086/seed_44_rep0/parents_qc.json
+   p246 design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046 atoms=2366 H=118 mask=30/3seg coord(D/E/H)=1.00/1.00/0.00
+   p162 design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep162 atoms=2382 H=118 mask=30/3seg coord(D/E/H)=1.00/1.00/0.00
+   p645 design_P12_ADI-98218_seed_10086_seed_44_rep0_s56_rep045 atoms=2368 H=118 mask=30/3seg coord(D/E/H)=1.00/1.00/0.00
+   p584 design_P12_ADI-98218_seed_10086_seed_44_rep0_s55_rep184 atoms=2367 H=118 mask=30/3seg coord(D/E/H)=1.00/1.00/0.00
+   p057 design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep057 atoms=2362 H=118 mask=30/3seg coord(D/E/H)=1.00/1.00/0.00
+   p217 design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep017 atoms=2381 H=118 mask=30/3seg coord(D/E/H)=1.00/1.00/0.00
+   p130 design_P12_ADI-98218_seed_10086_seed_44_rep0_s53_rep130 atoms=2367 H=118 mask=30/3seg coord(D/E/H)=1.00/1.00/0.00
+   p228 design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep028 atoms=2360 H=118 mask=30/3seg coord(D/E/H)=1.00/1.00/0.00
+OK P12/ADI-98218_seed_10086/seed_44_rep0 tasks=24 created=0 kept=24
+   P12/ADI-98218_seed_10086/seed_44_rep0/refine_inputs/<ftag>/<design_id>__<ftag>.cif
+[2026-12-27T14:44:41+08:00] prep 完成：P12/ADI-98218_seed_10086/seed_44_rep0
+[2026-12-27T14:44:41+08:00] prep P123/h-NbBCII10/seed_43_rep0：select_parents
+NOTE: P123/h-NbBCII10/seed_43_rep0 require∩prefer 为空 → tier=fallback_all_passers，候选 1 个
+OK P123/h-NbBCII10/seed_43_rep0 → P123/h-NbBCII10/seed_43_rep0/parents.tsv（1 行，tier=fallback_all_passers，k=12(up_to)）
+   P123/h-NbBCII10/seed_43_rep0/reports/parent_selection.json
+   p461 rank= 1 design_P123_h-NbBCII10_seed_43_rep0_s45_rep061 ipae=1.605 rmsd=1.5018 ptm=90.0
+[2026-12-27T14:44:41+08:00] prep P123/h-NbBCII10/seed_43_rep0：check_parents(G0) → build_refine_inputs
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+G0 PASS P123/h-NbBCII10/seed_43_rep0 parents=1 → P123/h-NbBCII10/seed_43_rep0/parents_qc.json
+   p461 design_P123_h-NbBCII10_seed_43_rep0_s45_rep061 atoms=2424 H=125 mask=42/3seg coord(D/E/H)=1.00/1.00/0.00
+OK P123/h-NbBCII10/seed_43_rep0 tasks=3 created=0 kept=3
+   P123/h-NbBCII10/seed_43_rep0/refine_inputs/<ftag>/<design_id>__<ftag>.cif
+[2026-12-27T14:44:48+08:00] prep 完成：P123/h-NbBCII10/seed_43_rep0
+[2026-12-27T14:44:48+08:00] prep P123/h-NbBCII10/seed_45_rep4：select_parents
+NOTE: P123/h-NbBCII10/seed_45_rep4 require∩prefer 为空 → tier=fallback_all_passers，候选 1 个
+OK P123/h-NbBCII10/seed_45_rep4 → P123/h-NbBCII10/seed_45_rep4/parents.tsv（1 行，tier=fallback_all_passers，k=12(up_to)）
+   P123/h-NbBCII10/seed_45_rep4/reports/parent_selection.json
+   p602 rank= 1 design_P123_h-NbBCII10_seed_45_rep4_s51_rep002 ipae=1.185 rmsd=1.1366 ptm=91.0
+[2026-12-27T14:44:49+08:00] prep P123/h-NbBCII10/seed_45_rep4：check_parents(G0) → build_refine_inputs
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+G0 PASS P123/h-NbBCII10/seed_45_rep4 parents=1 → P123/h-NbBCII10/seed_45_rep4/parents_qc.json
+   p602 design_P123_h-NbBCII10_seed_45_rep4_s51_rep002 atoms=2378 H=119 mask=36/3seg coord(D/E/H)=1.00/1.00/0.00
+OK P123/h-NbBCII10/seed_45_rep4 tasks=3 created=0 kept=3
+   P123/h-NbBCII10/seed_45_rep4/refine_inputs/<ftag>/<design_id>__<ftag>.cif
+[2026-12-27T14:44:57+08:00] prep 完成：P123/h-NbBCII10/seed_45_rep4
