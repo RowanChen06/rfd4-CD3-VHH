@@ -4,9 +4,10 @@
 **RFD4-Proteina** 从头设计 **VHH 单域抗体**（只重设计 CDR1–3，框架与靶点保持不动），再用 **AlphaFold3 双 oracle**
 （on-target 重折叠 + apo 重折叠）筛选，最后对通过者做 **partial diffusion** 局部精修与重打分。
 
-> 源目录 `/data1/cyx/CD3-VHH` 共约 **24 GB / 6.3 万个文件**。本仓库收录其中约 **15 GB**（39,782 个文件 + 12,021 个相对软链接）：
+> 源目录 `/data1/cyx/CD3-VHH` 共约 **24 GB / 6.3 万个文件**。本仓库收录其中约 **15.6 GB**（40,516 个文件 + 12,196 个相对软链接）：
 > 全部代码、配置、文档、报告与输入结构，`3_small_generate_eval_p6000`、`4_expend_generate_p6000`、
-> `5_evaluation_aggregation_p6000` 三个目录的完整生成/重折叠结构，以及 `highlights/` 中的通过设计子集。
+> `5_evaluation_aggregation_p6000`、`6_refine_eval_p6000` 四个目录的完整生成/重折叠/精修结构，
+> 以及 `highlights/` 中的通过设计子集。
 > Git 压缩后 `.git` 约 **1.2 GiB**；未纳入的旧阶段原始产出（约 9 GB）见文末「仓库范围与未纳入数据」。
 
 ## 关键结果速览
@@ -39,6 +40,13 @@
   （antibody pass 10 个、ppi pass 4 个）；3 个 arm 在 TM=0.5 下均只有 1 个簇，P123 无稳定家族，
   mode 判定 `hold_no_stable_family`（[`RESULTS_SUMMARY.md`](5_evaluation_aggregation_p6000/reports/RESULTS_SUMMARY.md)、
   [`mode_comparison.md`](5_evaluation_aggregation_p6000/reports/modes/mode_comparison.md)）。
+- **阶段 6 精修**：在 p6000 阶段 5 父本池上做 partial diffusion（`f015` / `f025` / `f035` 三档）与 AF3 双 oracle 重打分；
+  本轮按 `--parents` 完成 P12（`seed_44_rep0`，父本 `p246`）与 P123（`seed_45_rep4`，父本 `p602`）两个 arm，
+  各 36 个子代、共 **72 个子代**，按 `refine_keep_v1`（6 条 OR 判据）保留 **55 个（76.39%）**
+  （P12 22/36 = 61.11%，P123 33/36 = 91.67%），记录 GPU 合计 0.57 h。脚本、配置、精修/重折叠结构、
+  评估指标与报告见 [`6_refine_eval_p6000/`](6_refine_eval_p6000/)（[`README_p6000.md`](6_refine_eval_p6000/README_p6000.md)、
+  [`REFINE_RESULTS_SUMMARY_ALL.md`](6_refine_eval_p6000/reports/REFINE_RESULTS_SUMMARY_ALL.md)）；
+  P123 `seed_43_rep0` 仅保留 prep 记录，未参与本轮 GPU 运行。
 - 12 个 passer 的生成与 AF3 重折叠结构见 [`highlights/p6000_passers/`](highlights/p6000_passers/)；
   3 个 pilot 通过设计见 [`highlights/pilot_passers/`](highlights/pilot_passers/)。
 
@@ -61,6 +69,7 @@ CD3-VHH/
 ├── 3_small_generate_eval_p6000/       阶段 3 PRO 6000 初筛：完整生成结构、AF3 重折叠、590 份 resolved config、汇总
 ├── 4_expend_generate_p6000/           阶段 4 PRO 6000 扩产（3000 设计）：完整生成/重折叠结构、脚本、汇总
 ├── 5_evaluation_aggregation_p6000/    阶段 5 评估（PRO 6000，3000 设计）：完整评估样本、重折叠结构、聚类链、报告、清单
+├── 6_refine_eval_p6000/               阶段 6 PRO 6000 精修与重评估（2 父本 / 72 子代）：精修/重折叠结构、评估指标、脚本、报告
 ├── reports/                           全流程复盘、作业手册、汇报、序列/框架审计与 5 张统计图
 ├── canvases/                          阶段 5/6 可视化画布
 ├── _report_work/                      报告图表生成脚本与中间数据
@@ -75,17 +84,22 @@ CD3-VHH/
 - 作业手册：[`reports/CD3-VHH_作业手册_v1.md`](reports/CD3-VHH_作业手册_v1.md)
 - 账本说明：[`0_campaign_ledger/README.md`](0_campaign_ledger/README.md)
 - PRO 6000 阶段 5：[`5_evaluation_aggregation_p6000/README_p6000.md`](5_evaluation_aggregation_p6000/README_p6000.md)
+- PRO 6000 阶段 6：[`6_refine_eval_p6000/README_p6000.md`](6_refine_eval_p6000/README_p6000.md)、
+  [`REFINE_RESULTS_SUMMARY_ALL.md`](6_refine_eval_p6000/reports/REFINE_RESULTS_SUMMARY_ALL.md)
 - 通过设计结构说明：[`highlights/README.md`](highlights/README.md)
 
 ## 仓库范围与未纳入数据
 
-源目录总计约 **24 GB / 6.3 万个文件**；本仓库现收录约 **15 GB**（39,782 个常规文件 + 12,021 个软链接；
-Git 压缩后 `.git` 约 **1.2 GiB**）。三个 `*_p6000` 目录（`3_small_generate_eval_p6000`、
-`4_expend_generate_p6000`、`5_evaluation_aggregation_p6000`）已**完整纳入**，包括：
+源目录总计约 **24 GB / 6.3 万个文件**；本仓库现收录约 **15.6 GB**（40,516 个常规文件 + 12,196 个软链接；
+Git 压缩后 `.git` 约 **1.2 GiB**）。四个 `*_p6000` 目录（`3_small_generate_eval_p6000`、
+`4_expend_generate_p6000`、`5_evaluation_aggregation_p6000`、`6_refine_eval_p6000`）已**完整纳入**，包括：
 
 - 阶段 3/4 的生成结构、AF3 `af3_ppi` / `af3_apo` 重折叠结构、置信度 JSON；
 - 阶段 5 的 3000 个设计评估样本（含 FoldSeek chain CIF）、`evaluation_metrics`、`hydra` 配置与 `smoke` / `_probes`；
-- 输入软链接农场（`inputs/`）、`reports/modes/mode_chains/pool/`、`_logs/aborted_flat_layout/` 等共 12,021 个软链接。
+- 阶段 6 的 2 个 arm × 36 子代精修结构、AF3 重折叠、`evaluation_metrics`、`reports`、`scripts`、`config`、`_logs`，
+  以及 `refine_inputs/`、`eval_inputs/` 软链接；
+- 输入/评估软链接农场（`5_evaluation_aggregation_p6000/inputs/`、`6_refine_eval_p6000/**/refine_inputs/` 与 `eval_inputs/`）、
+  `reports/modes/mode_chains/pool/`、`_logs/aborted_flat_layout/` 等共 12,196 个软链接。
 
 以下旧阶段内容未纳入本仓库（`.gitignore` 已列出对应路径），合计约 **9 GB**：
 
@@ -102,31 +116,38 @@ Git 压缩后 `.git` 约 **1.2 GiB**）。三个 `*_p6000` 目录（`3_small_gen
 说明：
 
 - **旧服务器阶段 3/4/5/6 已移除**：`3_small_generate_eval/`、`4_expend_generate/`、`5_evaluation_aggregation/`
-  与 `6_refine_eval/` 已从仓库和 Git 历史中清除；
+  与 `6_refine_eval/` 已从仓库和 Git 历史中清除；本仓库保留的 `*_p6000` 目录（含 `6_refine_eval_p6000/`）
+  是 PRO 6000 上的独立重跑/子集结果，与旧服务器阶段分开。
   `reports/` 等文档中出现的相关路径与命令仅作为旧服务器运行记录保留，脚本与原始数据请到服务器
   `/data1/cyx/CD3-VHH/` 获取。
-- **软链接处理**：源目录中 12,021 个指向 `/data1/cyx/CD3-VHH/...` 的绝对软链接已全部改写为相对链接；
-  克隆到 Linux 后可直接解析，GitHub 网页上则显示为链接目标文本。目标全部位于本项目内。
-- **运行时杂项**：`__pycache__/`、`*.pyc`、`*.pid`、`*.lock`（含 `4_expend_generate_p6000/.expand.lock`）、`.DS_Store`
+- **软链接处理**：源目录中指向 `/data1/cyx/CD3-VHH/...` 的绝对软链接已全部改写为相对链接（本阶段 174 个；
+  另保留本阶段 1 个原有相对链接；全仓库共 12,196 个软链接）；克隆到 Linux 后可直接解析，
+  GitHub 网页上则显示为链接目标文本。目标全部位于本项目内。
+- **运行时杂项**：`__pycache__/`、`*.pyc`、`*.pid`、`*.lock`（含 `4_expend_generate_p6000/.expand.lock` 与阶段 6 各 arm 的 `.run_refine.lock`）、`.DS_Store`
   未纳入；空日志与空文件（如 `*.failed`、`_logs/config/*.log`）已按原结构保留。
 - **精选结构**：[`highlights/`](highlights/) 仍是 3 个 pilot + 12 个 p6000 阶段 5 passer 的精选子集（36 MB），
   便于快速浏览；完整数据在对应阶段目录中。
 - **账本 `campaign.sqlite` 已收录**，但 `artifacts/sha256/` 未纳入，因此 DB 中的 artifact 记录无法在本仓库内直接解析；
   事件流、配置快照、判据、报告与导出仍在。
 - **未纳入的旧阶段原始数据**（约 9 GB）仍保留在项目服务器 `/data1/cyx/CD3-VHH`；如需一并公开可继续增量提交。
+- **阶段 6 文档说明**：`6_refine_eval_p6000/README_p6000.md` 第 10 节是正式运行前的零 GPU 检测记录，其中“未运行正式生成/评估”等表述为当时状态；
+  实际运行结果（P12 `p246` + P123 `p602`，72 子代 / 55 keep）以 `6_refine_eval_p6000/reports/REFINE_RESULTS_SUMMARY_ALL.{md,json}`
+  及各 arm `reports/summary.md` 为准。
 - 脚本与报告中仍保留旧服务器 `/home/usr001/CD3-VHH` 或本机 `/data1/cyx/CD3-VHH` 的绝对路径；
   `*_p6000` 脚本已改为从脚本位置推导项目根，旧目录保持原样以便追溯。
 
 ## 克隆与数据规模
 
-完整克隆包含约 15 GB 工作树（`.git` 约 1.2 GiB），首次克隆需要一定时间与磁盘。若只需要代码、报告与汇总表，
+完整克隆包含约 15.6 GB 工作树（`.git` 约 1.2 GiB），首次克隆需要一定时间与磁盘。若只需要代码、报告与汇总表，
 推荐使用部分克隆 + 稀疏检出：
 
 ```bash
 git clone --filter=blob:none --sparse https://github.com/RowanChen06/rfd4-CD3-VHH.git
 cd rfd4-CD3-VHH
 git sparse-checkout set reports 0_campaign_ledger highlights \
-  5_evaluation_aggregation_p6000/reports 5_evaluation_aggregation_p6000/clusters
+  5_evaluation_aggregation_p6000/reports 5_evaluation_aggregation_p6000/clusters \
+  6_refine_eval_p6000/reports 6_refine_eval_p6000/config 6_refine_eval_p6000/scripts \
+  6_refine_eval_p6000/README_p6000.md
 ```
 
 需要完整结构数据时，在仓库内执行 `git sparse-checkout disable` 或直接完整克隆即可。
@@ -134,8 +155,12 @@ git sparse-checkout set reports 0_campaign_ledger highlights \
 ## 复现与环境
 
 - **旧管线环境入口**：`1_environment/env.sh`（路径指向 `/home/usr001/...`，仅适用于旧服务器）。
-- **PRO 6000 环境入口**：`1_environment/env_p6000.sh` 与 `5_evaluation_aggregation_p6000/scripts/env_eval.sh`
+- **PRO 6000 环境入口**：`1_environment/env_p6000.sh`、`5_evaluation_aggregation_p6000/scripts/env_eval.sh`
+  与 `6_refine_eval_p6000/scripts/env_refine.sh`
   （本机 `/data1/cyx/CD3-VHH`、`/data1/lxg/RFD4-Proteina`、conda `rfd4_py312`）。
+- **PRO 6000 阶段 6 运行**：主入口 `6_refine_eval_p6000/scripts/run_refine.sh`；本轮以 `--parents` 选定 `p246`、`p602`，
+  实际运行日志见 `6_refine_eval_p6000/_logs/full_selected_p246_p602_20261227_154749.out`，
+  结果见 `6_refine_eval_p6000/reports/REFINE_RESULTS_SUMMARY_ALL.md` 与各 arm `reports/summary.md`。
 - 各阶段 README 给出 FROZEN 配置、`--check` / smoke / 生产运行命令与 GPU 分片说明。
 - **口径提醒**：p6000 阶段 5 使用单序列（`msa_dir=null`），绝对置信度低于注入 MSA 的 pilot 管线，
   仅用于排序与相对比较；完整口径声明见 [`5_evaluation_aggregation_p6000/README_p6000.md`](5_evaluation_aggregation_p6000/README_p6000.md)。

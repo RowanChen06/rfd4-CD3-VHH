@@ -52,7 +52,8 @@
 
 - 本目录是便于浏览的精选子集（15 个通过设计）。p6000 的完整生成/重折叠结构现已收录在
   [`3_small_generate_eval_p6000/`](../3_small_generate_eval_p6000/)、[`4_expend_generate_p6000/`](../4_expend_generate_p6000/)、
-  [`5_evaluation_aggregation_p6000/`](../5_evaluation_aggregation_p6000/)；阶段 6（`6_refine_eval/`，含 432 个子代）
-  已按要求从仓库移除，详见仓库根目录 README 的「仓库范围与未纳入数据」。
+  [`5_evaluation_aggregation_p6000/`](../5_evaluation_aggregation_p6000/)，p6000 阶段 6 精修与重评估见
+  [`6_refine_eval_p6000/`](../6_refine_eval_p6000/)（2 个父本 / 72 个子代 / 55 个保留）；
+  旧服务器阶段 6（`6_refine_eval/`，含 432 个子代）已按要求从仓库移除，详见仓库根目录 README 的「仓库范围与未纳入数据」。
 - 这些是通过**计算 oracle 判据**（AF3 重折叠 + 几何/界面指标）筛选出的候选，并非实验验证的结合体；
   结论解读请结合 [`reports/CD3-VHH_全流程复盘_v1.md`](../reports/CD3-VHH_全流程复盘_v1.md) 第 6 章的风险与口径说明。

@@ -1,5 +1,10 @@
 # 6_refine_eval_p6000
 
+> **发布说明（2026-12-27）**：本 README 的目录布局与检测记录写于正式运行前；此后已按 `--parents` 完成
+> P12 `p246` 与 P123 `p602` 两个父本的正式生成与 AF3 评估（共 72 个子代 / 55 个保留，记录 GPU 0.57 h）。
+> 实际结果以 [`reports/REFINE_RESULTS_SUMMARY_ALL.md`](reports/REFINE_RESULTS_SUMMARY_ALL.md)、各 arm `reports/summary.md`
+> 与 `_logs/full_selected_p246_p602_20261227_154749.out` 为准；第 10 节保留为正式运行前的零 GPU 检测记录。
+
 `CD3-VHH` 阶段 6（Partial Diffusion 局部微调 + AF3 重打分）在本机
 （8 × RTX PRO 6000 Blackwell 96GB）上的运行项目。
 按本机路径、环境、硬件和阶段 5（p6000）的`<mode>/<framework>/<arm>` 目录约定。
