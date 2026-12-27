@@ -1,0 +1,6 @@
+group	framework	task	expected	generated	missing	extra	empty	bad_cif	csv_rows	audit_unique	exit_code	status
+P12	ADI-98218_seed_10086	seed_44_rep0/seed_53	200	200	0	0	0	0	200	200	0	OK
+P12	ADI-98218_seed_10086	seed_44_rep0/seed_54	200	200	0	0	0	0	200	200	0	OK
+P12	ADI-98218_seed_10086	seed_44_rep0/seed_55	200	200	0	0	0	0	200	200	0	OK
+P12	ADI-98218_seed_10086	seed_44_rep0/seed_56	200	200	0	0	0	0	200	200	0	OK
+P12	ADI-98218_seed_10086	seed_44_rep0/seed_57	200	200	0	0	0	0	200	200	0	OK

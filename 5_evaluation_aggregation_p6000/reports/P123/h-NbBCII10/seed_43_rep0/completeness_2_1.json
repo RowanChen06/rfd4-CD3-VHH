@@ -1,0 +1,24 @@
+{
+  "csv": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_43_rep0/evaluation_metrics/per_example_metrics.csv",
+  "mode": "P123",
+  "arm": "seed_43_rep0",
+  "framework": "h-NbBCII10",
+  "rows": 1000,
+  "expected": 1000,
+  "plan_expected": 1000,
+  "columns": 99,
+  "pass": true,
+  "fails": [],
+  "warnings": [],
+  "nonnull_rate": {
+    "oracle_ppi.overall_plddt": 1.0,
+    "oracle_ppi.ptm_coi": 1.0,
+    "oracle_ppi.min_ipae_coi": 1.0,
+    "refolded_backbone_rmsd.rmsd": 1.0,
+    "refolded_target_aligned_binder_rmsd.rmsd": 1.0,
+    "refolded_target_backbone_aligned_binder_rmsd.rmsd": 1.0,
+    "refolded_apo_holo_rmsd.apo.rmsd": 1.0
+  },
+  "clusters": null,
+  "single_family": false
+}

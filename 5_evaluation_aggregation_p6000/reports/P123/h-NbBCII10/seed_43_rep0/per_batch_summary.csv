@@ -1,0 +1,6 @@
+batch,n,antibody_pass,antibody_fail,antibody_missing,antibody_pass_rate,antibody_pass_rate_decided,ppi_pass,ppi_fail,ppi_missing,ppi_pass_rate,ppi_pass_rate_decided,distinct_clusters,stable_family_passers,stable_families_contributed,gpu_hours_est,antibody_pass_per_gpu_hour,ppi_pass_per_gpu_hour
+seed_43,200,0,200,0,0.0,0.0,0,200,0,0.0,0.0,1,0,0,0.5938,0.0,0.0
+seed_44,200,0,200,0,0.0,0.0,0,200,0,0.0,0.0,1,0,0,0.5943,0.0,0.0
+seed_45,200,1,199,0,0.005,0.005,0,200,0,0.0,0.0,1,0,0,0.5693,1.757,0.0
+seed_46,200,0,200,0,0.0,0.0,0,200,0,0.0,0.0,1,0,0,0.5786,0.0,0.0
+seed_47,200,0,200,0,0.0,0.0,0,200,0,0.0,0.0,1,0,0,0.5876,0.0,0.0

@@ -1,0 +1,51 @@
+
+[2026-12-25T16:19:12+08:00] seed 模式：10 个任务，4 个 worker（GPUs 0,1,2,3）
+[2026-12-25T16:19:12+08:00] worker GPU 0 (pid 3325631)
+[2026-12-25T16:19:12+08:00] worker GPU 1 (pid 3325636)
+[2026-12-25T16:19:12+08:00] worker GPU 2 (pid 3325641)
+[2026-12-25T16:19:12+08:00] worker GPU 3 (pid 3325646)
+
+[2026-12-25T20:32:49+08:00] 运行 Spec 验收器 …
+[OK  ] P123/h-NbBCII10/seed_43_rep0/seed_43: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=0 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+[OK  ] P123/h-NbBCII10/seed_43_rep0/seed_44: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=0 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+[OK  ] P123/h-NbBCII10/seed_43_rep0/seed_45: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=0 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+[OK  ] P123/h-NbBCII10/seed_43_rep0/seed_46: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=0 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+[OK  ] P123/h-NbBCII10/seed_43_rep0/seed_47: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=0 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+[OK  ] P123/h-NbBCII10/seed_45_rep4/seed_48: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=0 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+[OK  ] P123/h-NbBCII10/seed_45_rep4/seed_49: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=0 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+[OK  ] P123/h-NbBCII10/seed_45_rep4/seed_50: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=0 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+[OK  ] P123/h-NbBCII10/seed_45_rep4/seed_51: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=0 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+[OK  ] P123/h-NbBCII10/seed_45_rep4/seed_52: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=0 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+报告: /data1/cyx/CD3-VHH/4_expend_generate_p6000/verify_report.tsv
+PASS: 10 个候选全部通过验收
+
+任务状态汇总:
+  P123  h-NbBCII10               seed_43                  exit_code=0
+  P123  h-NbBCII10               seed_44                  exit_code=0
+  P123  h-NbBCII10               seed_45                  exit_code=0
+  P123  h-NbBCII10               seed_46                  exit_code=0
+  P123  h-NbBCII10               seed_47                  exit_code=0
+  P123  h-NbBCII10               seed_48                  exit_code=0
+  P123  h-NbBCII10               seed_49                  exit_code=0
+  P123  h-NbBCII10               seed_50                  exit_code=0
+  P123  h-NbBCII10               seed_51                  exit_code=0
+  P123  h-NbBCII10               seed_52                  exit_code=0
+全部 10 个任务完成: /data1/cyx/CD3-VHH/4_expend_generate_p6000
+
+[2026-12-25T20:33:04+08:00] 汇总指标与初筛 …
+[gate=both] 任务 10 个 / 设计 2000 个
+  gate_pass=2000 antibody_pass=2 ppi_pass=2
+  pass=1 review=2 exclude=1997
+  summary: /data1/cyx/CD3-VHH/4_expend_generate_p6000/summary_expand.json
+  pass candidates: /data1/cyx/CD3-VHH/4_expend_generate_p6000/pass_candidates_expand.json (1 个)
+EXIT=0

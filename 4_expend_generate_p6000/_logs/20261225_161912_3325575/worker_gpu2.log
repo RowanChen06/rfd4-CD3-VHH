@@ -1,0 +1,6 @@
+[2026-12-25T16:19:12+08:00] START GPUs 2: P123/h-NbBCII10/seed_43_rep0/seed_45 (replicates=200, batch=8, jobs=1, attempt=1, seed=45)
+[2026-12-25T16:19:12+08:00]   job 0 -> GPU 2 (pid 3325719)
+[2026-12-25T17:44:10+08:00] DONE GPUs 2: P123/h-NbBCII10/seed_43_rep0/seed_45, 200 CIF(s), 5098 s
+[2026-12-25T17:44:10+08:00] START GPUs 2: P123/h-NbBCII10/seed_45_rep4/seed_49 (replicates=200, batch=8, jobs=1, attempt=1, seed=49)
+[2026-12-25T17:44:10+08:00]   job 0 -> GPU 2 (pid 3343438)
+[2026-12-25T19:08:37+08:00] DONE GPUs 2: P123/h-NbBCII10/seed_45_rep4/seed_49, 200 CIF(s), 5067 s

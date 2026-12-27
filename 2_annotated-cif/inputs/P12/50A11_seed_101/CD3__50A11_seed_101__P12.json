@@ -1,0 +1,77 @@
+{
+  "resource_filename": "CD3__50A11_seed_101__P12.cif",
+  "resource_sha256": "e5c67594ed3cc446173481116980f9ebeb3ad14c5eb9476ad6f33e9c6d8f039d",
+  "source": {
+    "path": "/data1/cyx/CD3-VHH/VHH/50A11_seed_101/50A11_sample_0.cif",
+    "sha256": "c84fbd815492e32bce0a583e25a0e08d11fcbc00c5836f56f0c14c51dfbcf54c",
+    "selection_reason": "字母序首个结构完整样例",
+    "converted_from": null,
+    "parse_preset": "ANNOTATED_CIF",
+    "assembly": "1",
+    "path_kind": "complex_sample",
+    "vhh_chain": "B1",
+    "cdr_numbering_method": "anchor"
+  },
+  "fixed_target_chains": [
+    "D",
+    "E"
+  ],
+  "framework_ranges": [
+    {
+      "sentinel_res_id": 25,
+      "min": 8,
+      "max": 8
+    },
+    {
+      "sentinel_res_id": 43,
+      "min": 10,
+      "max": 10
+    },
+    {
+      "sentinel_res_id": 80,
+      "min": 17,
+      "max": 17
+    }
+  ],
+  "hotspot_atoms": 2,
+  "parse_presets": {
+    "antigen": "DISTILLATION",
+    "framework": "ANNOTATED_CIF"
+  },
+  "versions": {
+    "rfd4-proteina": "0.0.3",
+    "atomworks": "3.0.4",
+    "biotite": "1.6.0",
+    "torch": "2.14.1+cu132"
+  },
+  "pre_save_validation": "passed",
+  "post_reload_validation": "passed",
+  "exported_entity_sequence_references": "passed",
+  "atom_identity_bonds_charge_segments_conditions_roundtrip": "passed",
+  "check_annotated_cif": {
+    "script": "/data1/lxg/RFD4-Proteina/skills/rfd4-proteina-annotated-cif/scripts/check_annotated_cif.sh",
+    "returncode": 0,
+    "errors": 0,
+    "warnings": 3,
+    "notes": 0
+  },
+  "regression_compare": {
+    "status": "absent",
+    "old_file": null,
+    "detail": "未配置旧实现输出目录，跳过回归对比"
+  },
+  "framework_sequences": {
+    "framework_sequence": "EVQLVESGGGLVQAGGSLRLSCAAPLGWFRQSPGKEREFVAYVDSVKGRFTISRDNAKNTVYLQMNSLKSEDTAVYYYWGQGTQVTVSS",
+    "cdr_sequences": [
+      "SGRSFNMN",
+      "AHRWSDGNTY",
+      "CAAGRPWSAFRSPGEYV"
+    ]
+  },
+  "default_cdr_lengths": [
+    8,
+    10,
+    17
+  ],
+  "reference_alignment_ca_rmsd_A": 0.6017666459083557
+}

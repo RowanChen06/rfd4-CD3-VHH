@@ -1,0 +1,72 @@
+{
+  "id": "unique_v2",
+  "status": "PROPOSED_NOT_FROZEN",
+  "parent": "unique_v1",
+  "proposed_at": "2026-12-26T19:17:57",
+  "mode": "P123",
+  "arm": "seed_45_rep4",
+  "framework": "h-NbBCII10",
+  "supersedes_gap": "unique_v1 未包含结构聚类层；本提案以 FoldSeek 11.b853a93 补充 L2 结构簇层（描述性簇号，不声称结构唯一）",
+  "level": {
+    "name": "L2_structure_cluster",
+    "method": "foldseek easy-cluster",
+    "tool_version": "11.b853a93",
+    "exec": "/data1/lxg/miniconda3/envs/rfd4_py312/bin/foldseek",
+    "alignment_type": 1,
+    "cov_mode": 0,
+    "tmscore_threshold_primary": 0.5,
+    "tmscore_thresholds_sensitivity": [
+      0.7,
+      0.8
+    ],
+    "tmscore_thresholds_exploratory": [
+      0.95
+    ],
+    "tmscore_thresholds_all": [
+      0.5,
+      0.7,
+      0.8,
+      0.95
+    ],
+    "observed_clusters_at_primary": 1,
+    "observed_single_family": true,
+    "scope": "designed chain only (chain_of_interest=H_1, VHH)；不含 CD3 靶链",
+    "designs": 1000
+  },
+  "representative_rule": "簇内最低 oracle_ppi.min_ipae_coi → 最低 refolded_target_aligned_binder_rmsd.rmsd → 最小 global_rep",
+  "artifact_contract": "reports/P123/h-NbBCII10/seed_45_rep4/foldseek_clusters_tm{50,70,80,95}.tsv（design_id, global_rep, example_id, batch, sequence_sha256, foldseek_cluster_id, is_representative, 关键指标, 判决）",
+  "prohibitions": [
+    "不得原地修改 unique_v1.json；本文件仅为提案",
+    "未冻结前不得声称 unique passers 或结构唯一数",
+    "阈值/工具版本变更须新增版本，不得原地改",
+    "跨 mode 的结构关系须由 scripts/mode_compare.py 的统一链池单独计算，不得直接比较本 mode 簇号"
+  ],
+  "recommendation": {
+    "version": "unique_v2_recommendation_v1",
+    "generated_at": "2026-12-26T19:18:01",
+    "mode": "P123",
+    "arm": "seed_45_rep4",
+    "framework": "h-NbBCII10",
+    "criteria_set_id": "cd3vhh-antibody-v1",
+    "unique_set_id": "unique_v2_PROVISIONAL",
+    "basis": "mode=P123 arm=seed_45_rep4（framework=h-NbBCII10）；TM=0.5 主阈值家族 + TM0.7/0.8 敏感性检查（见 family_summary.json）",
+    "stable_family_count": 0,
+    "singleton_outlier_count": 0,
+    "top_family": null,
+    "decision": "hold_no_stable_family",
+    "rationale": [
+      "没有满足条件的稳定通过家族（TM=0.5 主簇 >=3 antibody passer，且 TM0.7/0.8 仍保留 >=3 成员子簇）",
+      "无孤立神迹：TM=0.5 单例簇中无达到 top 1% / mean±2σ 的设计，信号来自可重复家族",
+      "家族级结论只依据稳定家族数量与质量；孤立神迹不计入"
+    ],
+    "stage4_parent_pool": "reports/P123/h-NbBCII10/seed_45_rep4/top_families.tsv",
+    "not_decision_basis": [
+      "singleton_outliers（孤立神迹，仅人工结构审查）"
+    ],
+    "prohibitions": [
+      "不得原地修改 unique_v1.json；本文件仅为提案",
+      "未冻结前不得声称 unique passers 或结构唯一数",
+      "阈值/工具版本变更须新增版本，不得原地改"
+    ]
+  }
+}

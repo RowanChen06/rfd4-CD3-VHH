@@ -1,0 +1,43 @@
+bash setup.sh
+Keeping existing .env.local/.env settings.
+>>> uv already installed: uv 0.13.10 (x86_64-unknown-linux-gnu)
+>>> .venv already exists — skipping creation.
+Checked 1 package in 7ms
+>>> configs/metrics/custom_metrics/all_custom_metrics.yaml already exists — skipping.
+>>> Installing dependencies...
+Resolved 209 packages in 1.47s
+   Building rfd4-proteina @ file:///home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main
+      Built rfd4-proteina @ file:///home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main
+Prepared 1 package in 613ms
+Uninstalled 1 package in 1ms
+Installed 1 package in 3ms
+ ~ rfd4-proteina==0.0.3 (from file:///home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main)
+Checked 210 packages in 6ms
+All installed packages are compatible
+>>> Native CUDA 13 environment ready: source /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv/bin/activate
+>>> Caching the released model from Hugging Face (nvidia/RFD4-Proteina; HF_HOME controls the cache location)...
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 296.70it/s]
+[32m✓ Downloaded[0m
+  path: /home/usr001/tools/rfd4proteina003/install/hf_cache/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502
+>>> Downloading the validation benchmarks from Hugging Face (nvidia/RFD4-Proteina, about 63 MB) into data/benchmarks/...
+Fetching 641 files:   0%|          | 0/641 [00:00<?, ?it/s]Fetching 641 files:   1%|          | 7/641 [00:00<00:09, 66.44it/s]Fetching 641 files:   5%|▍         | 30/641 [00:00<00:03, 157.60it/s]Fetching 641 files:   9%|▊         | 56/641 [00:00<00:03, 193.21it/s]Fetching 641 files:  13%|█▎        | 81/641 [00:00<00:02, 209.07it/s]Fetching 641 files:  17%|█▋        | 107/641 [00:00<00:02, 224.88it/s]Fetching 641 files:  21%|██        | 132/641 [00:00<00:02, 219.68it/s]Fetching 641 files:  24%|██▍       | 155/641 [00:00<00:02, 222.28it/s]Fetching 641 files:  28%|██▊       | 178/641 [00:00<00:02, 224.45it/s]Fetching 641 files:  31%|███▏      | 201/641 [00:00<00:02, 217.07it/s]Fetching 641 files:  35%|███▍      | 223/641 [00:01<00:01, 217.33it/s]Fetching 641 files:  39%|███▊      | 247/641 [00:01<00:01, 214.55it/s]Fetching 641 files:  43%|████▎     | 273/641 [00:01<00:01, 226.39it/s]Fetching 641 files:  46%|████▌     | 296/641 [00:01<00:01, 214.87it/s]Fetching 641 files:  50%|████▉     | 318/641 [00:01<00:01, 214.21it/s]Fetching 641 files:  53%|█████▎    | 340/641 [00:01<00:01, 212.61it/s]Fetching 641 files:  56%|█████▋    | 362/641 [00:01<00:01, 213.11it/s]Fetching 641 files:  60%|█████▉    | 384/641 [00:01<00:01, 212.43it/s]Fetching 641 files:  63%|██████▎   | 406/641 [00:01<00:01, 209.38it/s]Fetching 641 files:  67%|██████▋   | 430/641 [00:02<00:00, 215.38it/s]Fetching 641 files:  71%|███████   | 452/641 [00:02<00:00, 211.66it/s]Fetching 641 files:  74%|███████▍  | 477/641 [00:02<00:00, 218.56it/s]Fetching 641 files:  78%|███████▊  | 500/641 [00:02<00:00, 220.91it/s]Fetching 641 files:  82%|████████▏ | 523/641 [00:02<00:00, 222.55it/s]Fetching 641 files:  85%|████████▌ | 546/641 [00:02<00:00, 212.15it/s]Fetching 641 files:  89%|████████▉ | 571/641 [00:02<00:00, 222.65it/s]Fetching 641 files:  93%|█████████▎| 596/641 [00:02<00:00, 225.78it/s]Fetching 641 files:  97%|█████████▋| 622/641 [00:02<00:00, 231.29it/s]Fetching 641 files: 100%|██████████| 641/641 [00:02<00:00, 217.45it/s]
+[32m✓ Downloaded[0m
+  path: /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/data
+Fetching 160 files:   0%|          | 0/160 [00:00<?, ?it/s]Fetching 160 files:   8%|▊         | 13/160 [00:00<00:01, 128.39it/s]Fetching 160 files:  22%|██▏       | 35/160 [00:00<00:00, 178.51it/s]Fetching 160 files:  36%|███▋      | 58/160 [00:00<00:00, 200.39it/s]Fetching 160 files:  52%|█████▏    | 83/160 [00:00<00:00, 214.77it/s]Fetching 160 files:  67%|██████▋   | 107/160 [00:00<00:00, 221.50it/s]Fetching 160 files:  84%|████████▍ | 135/160 [00:00<00:00, 234.33it/s]Fetching 160 files: 100%|██████████| 160/160 [00:00<00:00, 226.81it/s]
+[32m✓ Downloaded[0m
+  path: /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/data
+>>> Caching the CDR torsion reference data for the antibody metric (Hugging Face cache)...
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 569.32it/s]
+[32m✓ Downloaded[0m
+  path: /home/usr001/tools/rfd4proteina003/install/hf_cache/hub/datasets--nvidia--RFD4-Proteina/snapshots/95a7d244d64343de40784ecb9238ef9de4e0db37
+>>> Skipping OpenFold3 download (oracle image configured or --skip-of3).
+>>> Done. Now: export DATA_PATH=/home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/data_path
+Configured released model is ready.
+
+>>> Search and refolding environments (optional)
+    Reward-guided search and the refolding metrics score designs with AlphaFold 2 (protein only)
+    or AlphaFold 3 / OpenFold3. They run in their own containers, separate from .venv.
+    No terminal attached, so nothing was requested. Re-run with flags, for example:
+      bash scripts/setup_search_envs.sh --af3 --of3-weights --arch amd64 --cuda 13
+Next: source /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv/bin/activate
+Run: rfd4-generate inputs=data/benchmarks/monomer subset_to_examples=monomer-short num_replicates=1 out_dir=./runs/smoke

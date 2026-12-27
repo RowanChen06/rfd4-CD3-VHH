@@ -1,0 +1,6 @@
+scope	mode	framework	arm	rank	is_best	criterion	cluster_id	n_designs_in_cluster	n_pass_af3dual	n_pass_antibody	n_pass_ppi	n_pass_interface	best_design	best_design_tier	best_design_pass_tags	best_min_ipae_coi	best_overall_pae	best_overall_plddt	deep_threshold	deep_label	tm95_subclusters_passers	tm95_subclusters_all	n_tm95_subclusters_passers
+mode	P12	ADI-98218_seed_10086	ALL	1	1	interface	0	1000	0	8	3	1	design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046	gray_zone_reserve	antibody;ppi;interface	1.425	6.358	89.05	0.95	95	8	5,8,9,11,12	1
+mode	P123	h-NbBCII10	ALL	1	1	interface	0	2000	0	2	1	1	design_P123_h-NbBCII10_seed_45_rep4_s51_rep002	gray_zone_reserve	antibody;ppi;interface	1.185	5.465	90.7	0.95	95	5	0,1,2,3,4,5,6,7,10,11,12	1
+arm	P12	ADI-98218_seed_10086	seed_44_rep0	1	1	interface	0	1000	0	8	3	1	design_P12_ADI-98218_seed_10086_seed_44_rep0_s54_rep046	gray_zone_reserve	antibody;ppi;interface	1.425	6.358	89.05	0.95	95	8	5,8,9,11,12	1
+arm	P123	h-NbBCII10	seed_43_rep0	1	1	interface	0	1000	0	1	0	0	design_P123_h-NbBCII10_seed_43_rep0_s47_rep138	gray_zone_reserve		1.335	5.764	89.08	0.95	95		0,1,2,3,4,5,6,7,10,11,12	0
+arm	P123	h-NbBCII10	seed_45_rep4	1	1	interface	0	1000	0	1	1	1	design_P123_h-NbBCII10_seed_45_rep4_s51_rep002	gray_zone_reserve	antibody;ppi;interface	1.185	5.465	90.7	0.95	95	5	0,1,2,3,4,5,6,7,10,11,12	1

@@ -1,0 +1,28 @@
+{
+  "id": "cd3vhh-antibody-v1",
+  "name": "CD3-VHH antibody pass criteria v1 (RFD4-Proteina 0.0.3 official)",
+  "source_config": "/home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/configs/metrics/pass_criteria/all_pass_criteria.yaml#antibody",
+  "definition_note": "官方 antibody 判据：AF3 重折叠后，设计链界面 min ipae <= 2.0 A，且对齐抗原后 VHH 全原子 RMSD <= 2.0 A。缺失指标按 fail 处理（不得视为通过）。",
+  "role": "primary",
+  "frozen_at": "2026-11-29",
+  "criteria": [
+    {
+      "id": "cd3vhh-antibody-v1:c1",
+      "label": "oracle_ppi.min_ipae_coi <= 2.0",
+      "metric": "oracle_ppi.min_ipae_coi",
+      "oracle_role": "on-target",
+      "operator": "<=",
+      "threshold": 2.0,
+      "missing": "fail"
+    },
+    {
+      "id": "cd3vhh-antibody-v1:c2",
+      "label": "refolded_target_aligned_binder_rmsd.rmsd <= 2.0",
+      "metric": "refolded_target_aligned_binder_rmsd.rmsd",
+      "oracle_role": "on-target",
+      "operator": "<=",
+      "threshold": 2.0,
+      "missing": "fail"
+    }
+  ]
+}

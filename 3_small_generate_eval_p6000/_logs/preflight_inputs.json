@@ -1,0 +1,5280 @@
+{
+  "input_root": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs",
+  "n_inputs": 34,
+  "n_passed": 34,
+  "n_failed": 0,
+  "P3_sequence": "PRGSKP",
+  "failures": [],
+  "inputs": [
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/117G03_seed_101/CD3__117G03_seed_101__P12.cif",
+      "group": "P12",
+      "framework": "117G03_seed_101",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/50A11_seed_101/CD3__50A11_seed_101__P12.cif",
+      "group": "P12",
+      "framework": "50A11_seed_101",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/60E11/CD3__60E11__P12.cif",
+      "group": "P12",
+      "framework": "60E11",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/60E11_seed_101/CD3__60E11_seed_101__P12.cif",
+      "group": "P12",
+      "framework": "60E11_seed_101",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/ADI-96831_seed_10024/CD3__ADI-96831_seed_10024__P12.cif",
+      "group": "P12",
+      "framework": "ADI-96831_seed_10024",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98211_seed_101/CD3__ADI-98211_seed_101__P12.cif",
+      "group": "P12",
+      "framework": "ADI-98211_seed_101",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98214_seed_42/CD3__ADI-98214_seed_42__P12.cif",
+      "group": "P12",
+      "framework": "ADI-98214_seed_42",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218/CD3__ADI-98218__P12.cif",
+      "group": "P12",
+      "framework": "ADI-98218",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218_seed_10086/CD3__ADI-98218_seed_10086__P12.cif",
+      "group": "P12",
+      "framework": "ADI-98218_seed_10086",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98220_seed_10024/CD3__ADI-98220_seed_10024__P12.cif",
+      "group": "P12",
+      "framework": "ADI-98220_seed_10024",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98224_seed_42/CD3__ADI-98224_seed_42__P12.cif",
+      "group": "P12",
+      "framework": "ADI-98224_seed_42",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98226/CD3__ADI-98226__P12.cif",
+      "group": "P12",
+      "framework": "ADI-98226",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98226_seed_42/CD3__ADI-98226_seed_42__P12.cif",
+      "group": "P12",
+      "framework": "ADI-98226_seed_42",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/caplacizumab/CD3__caplacizumab__P12.cif",
+      "group": "P12",
+      "framework": "caplacizumab",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/h-NbBCII10/CD3__h-NbBCII10__P12.cif",
+      "group": "P12",
+      "framework": "h-NbBCII10",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/ozoralizumab/CD3__ozoralizumab__P12.cif",
+      "group": "P12",
+      "framework": "ozoralizumab",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P12/vobarilizumab/CD3__vobarilizumab__P12.cif",
+      "group": "P12",
+      "framework": "vobarilizumab",
+      "hotspots_in_source_cif": 2,
+      "P3_resampling": true,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "P3_pool": [
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 5.002,
+          "distance_to_P1_P2_A": [
+            9.592,
+            15.242
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 16.088,
+          "distance_to_P1_P2_A": [
+            10.877,
+            16.546
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 100,
+          "model_res_id": 78,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 2.028,
+          "distance_to_P1_P2_A": [
+            10.971,
+            16.59
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "O",
+          "atom_sasa_A2": 22.085,
+          "distance_to_P1_P2_A": [
+            7.891,
+            16.581
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 101,
+          "model_res_id": 79,
+          "residue": "ARG",
+          "atom": "NH2",
+          "atom_sasa_A2": 60.97,
+          "distance_to_P1_P2_A": [
+            5.269,
+            18.084
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "N",
+          "atom_sasa_A2": 4.878,
+          "distance_to_P1_P2_A": [
+            8.113,
+            18.214
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "CA",
+          "atom_sasa_A2": 40.423,
+          "distance_to_P1_P2_A": [
+            9.386,
+            19.261
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "C",
+          "atom_sasa_A2": 2.619,
+          "distance_to_P1_P2_A": [
+            10.609,
+            20.129
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 102,
+          "model_res_id": 80,
+          "residue": "GLY",
+          "atom": "O",
+          "atom_sasa_A2": 35.076,
+          "distance_to_P1_P2_A": [
+            11.705,
+            21.262
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "N",
+          "atom_sasa_A2": 1.394,
+          "distance_to_P1_P2_A": [
+            10.564,
+            19.696
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CA",
+          "atom_sasa_A2": 7.03,
+          "distance_to_P1_P2_A": [
+            11.789,
+            20.657
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "O",
+          "atom_sasa_A2": 9.993,
+          "distance_to_P1_P2_A": [
+            10.905,
+            20.765
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "CB",
+          "atom_sasa_A2": 25.552,
+          "distance_to_P1_P2_A": [
+            12.17,
+            20.123
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 103,
+          "model_res_id": 81,
+          "residue": "SER",
+          "atom": "OG",
+          "atom_sasa_A2": 1.542,
+          "distance_to_P1_P2_A": [
+            11.491,
+            19.296
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CA",
+          "atom_sasa_A2": 1.082,
+          "distance_to_P1_P2_A": [
+            13.488,
+            23.116
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CG",
+          "atom_sasa_A2": 20.009,
+          "distance_to_P1_P2_A": [
+            15.076,
+            25.187
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CD",
+          "atom_sasa_A2": 15.412,
+          "distance_to_P1_P2_A": [
+            16.555,
+            26.681
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "CE",
+          "atom_sasa_A2": 41.775,
+          "distance_to_P1_P2_A": [
+            16.925,
+            27.343
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 104,
+          "model_res_id": 82,
+          "residue": "LYS",
+          "atom": "NZ",
+          "atom_sasa_A2": 57.138,
+          "distance_to_P1_P2_A": [
+            18.382,
+            28.787
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "O",
+          "atom_sasa_A2": 2.598,
+          "distance_to_P1_P2_A": [
+            15.721,
+            23.634
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CB",
+          "atom_sasa_A2": 2.433,
+          "distance_to_P1_P2_A": [
+            13.35,
+            22.549
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CG",
+          "atom_sasa_A2": 15.277,
+          "distance_to_P1_P2_A": [
+            13.352,
+            23.273
+          ]
+        },
+        {
+          "chain": "E",
+          "auth_res_id": 105,
+          "model_res_id": 83,
+          "residue": "PRO",
+          "atom": "CD",
+          "atom_sasa_A2": 15.683,
+          "distance_to_P1_P2_A": [
+            12.859,
+            22.905
+          ]
+        }
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/117G03_seed_101/CD3__117G03_seed_101__P123.cif",
+      "group": "P123",
+      "framework": "117G03_seed_101",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/50A11_seed_101/CD3__50A11_seed_101__P123.cif",
+      "group": "P123",
+      "framework": "50A11_seed_101",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/60E11/CD3__60E11__P123.cif",
+      "group": "P123",
+      "framework": "60E11",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/60E11_seed_101/CD3__60E11_seed_101__P123.cif",
+      "group": "P123",
+      "framework": "60E11_seed_101",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/ADI-96831_seed_10024/CD3__ADI-96831_seed_10024__P123.cif",
+      "group": "P123",
+      "framework": "ADI-96831_seed_10024",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98211_seed_101/CD3__ADI-98211_seed_101__P123.cif",
+      "group": "P123",
+      "framework": "ADI-98211_seed_101",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98214_seed_42/CD3__ADI-98214_seed_42__P123.cif",
+      "group": "P123",
+      "framework": "ADI-98214_seed_42",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98218/CD3__ADI-98218__P123.cif",
+      "group": "P123",
+      "framework": "ADI-98218",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98218_seed_10086/CD3__ADI-98218_seed_10086__P123.cif",
+      "group": "P123",
+      "framework": "ADI-98218_seed_10086",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98220_seed_10024/CD3__ADI-98220_seed_10024__P123.cif",
+      "group": "P123",
+      "framework": "ADI-98220_seed_10024",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98224_seed_42/CD3__ADI-98224_seed_42__P123.cif",
+      "group": "P123",
+      "framework": "ADI-98224_seed_42",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98226/CD3__ADI-98226__P123.cif",
+      "group": "P123",
+      "framework": "ADI-98226",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98226_seed_42/CD3__ADI-98226_seed_42__P123.cif",
+      "group": "P123",
+      "framework": "ADI-98226_seed_42",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/caplacizumab/CD3__caplacizumab__P123.cif",
+      "group": "P123",
+      "framework": "caplacizumab",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/h-NbBCII10/CD3__h-NbBCII10__P123.cif",
+      "group": "P123",
+      "framework": "h-NbBCII10",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/ozoralizumab/CD3__ozoralizumab__P123.cif",
+      "group": "P123",
+      "framework": "ozoralizumab",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "input": "/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/vobarilizumab/CD3__vobarilizumab__P123.cif",
+      "group": "P123",
+      "framework": "vobarilizumab",
+      "hotspots_in_source_cif": 3,
+      "P3_resampling": false,
+      "eligible_P3_atoms": 23,
+      "eligible_P3_residues_auth": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ]
+    }
+  ]
+}

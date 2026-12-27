@@ -1,0 +1,36 @@
+
+[2026-12-26T12:13:01+08:00] seed 模式：5 个任务，4 个 worker（GPUs 0,1,2,3）
+[2026-12-26T12:13:01+08:00] worker GPU 0 (pid 3464600)
+[2026-12-26T12:13:01+08:00] worker GPU 1 (pid 3464602)
+[2026-12-26T12:13:01+08:00] worker GPU 2 (pid 3464609)
+[2026-12-26T12:13:01+08:00] worker GPU 3 (pid 3464615)
+
+[2026-12-26T14:53:48+08:00] 运行 Spec 验收器 …
+[OK  ] P12/ADI-98218_seed_10086/seed_44_rep0/seed_53: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=200 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+[OK  ] P12/ADI-98218_seed_10086/seed_44_rep0/seed_54: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=200 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+[OK  ] P12/ADI-98218_seed_10086/seed_44_rep0/seed_55: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=200 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+[OK  ] P12/ADI-98218_seed_10086/seed_44_rep0/seed_56: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=200 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+[OK  ] P12/ADI-98218_seed_10086/seed_44_rep0/seed_57: generated=200/200 missing=0 extra=0 empty=0 bad_cif=0 csv_rows=200 audit_unique=200 exit_code=0
+       notes: af3_columns=36; af3_artifacts=800
+报告: /data1/cyx/CD3-VHH/4_expend_generate_p6000/verify_report.tsv
+PASS: 5 个候选全部通过验收
+
+任务状态汇总:
+  P12   ADI-98218_seed_10086     seed_53                  exit_code=0
+  P12   ADI-98218_seed_10086     seed_54                  exit_code=0
+  P12   ADI-98218_seed_10086     seed_55                  exit_code=0
+  P12   ADI-98218_seed_10086     seed_56                  exit_code=0
+  P12   ADI-98218_seed_10086     seed_57                  exit_code=0
+全部 5 个任务完成: /data1/cyx/CD3-VHH/4_expend_generate_p6000
+
+[2026-12-26T14:53:54+08:00] 汇总指标与初筛 …
+[gate=both] 任务 5 个 / 设计 1000 个
+  gate_pass=1000 antibody_pass=4 ppi_pass=4
+  pass=1 review=6 exclude=993
+  summary: /data1/cyx/CD3-VHH/4_expend_generate_p6000/summary_expand.json
+  pass candidates: /data1/cyx/CD3-VHH/4_expend_generate_p6000/pass_candidates_expand.json (1 个)
+EXIT=0

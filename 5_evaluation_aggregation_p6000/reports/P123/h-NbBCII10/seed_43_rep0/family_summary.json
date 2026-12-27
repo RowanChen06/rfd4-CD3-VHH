@@ -1,0 +1,272 @@
+{
+  "generated_at": "2026-12-26T19:17:21",
+  "plan": "config/eval_plan_p6000.json",
+  "mode": "P123",
+  "arm": "seed_43_rep0",
+  "group": "P123",
+  "framework": "h-NbBCII10",
+  "expected_designs": 1000,
+  "scored_designs": 1000,
+  "missing_designs": 0,
+  "criteria_set_id": "cd3vhh-antibody-v1",
+  "unique_set_id": "unique_v2_PROVISIONAL",
+  "primary_tm": 0.5,
+  "sensitivity_tm": [
+    0.7,
+    0.8
+  ],
+  "exploratory_tm": [
+    0.95
+  ],
+  "stable_family_count": 0,
+  "singleton_outlier_count": 0,
+  "score_thresholds": {
+    "ipae_p01": 7.5935,
+    "ipae_mean_minus_2sd": 12.7873,
+    "plddt_p99": 86.4704,
+    "plddt_mean_plus_2sd": 84.3435,
+    "ptm_p99": 91.0,
+    "ptm_mean_plus_2sd": 91.5782
+  },
+  "tm_levels": {
+    "tm0.5": {
+      "n_clusters": 1,
+      "cluster_sizes": {
+        "0": 1000
+      },
+      "n_singleton_clusters": 0,
+      "passer_cluster_sizes": {
+        "0": 1
+      },
+      "max_passer_family_size": 1,
+      "passer_family_size_median": 1.0
+    },
+    "tm0.7": {
+      "n_clusters": 1,
+      "cluster_sizes": {
+        "0": 1000
+      },
+      "n_singleton_clusters": 0,
+      "passer_cluster_sizes": {
+        "0": 1
+      },
+      "max_passer_family_size": 1,
+      "passer_family_size_median": 1.0
+    },
+    "tm0.8": {
+      "n_clusters": 1,
+      "cluster_sizes": {
+        "0": 1000
+      },
+      "n_singleton_clusters": 0,
+      "passer_cluster_sizes": {
+        "0": 1
+      },
+      "max_passer_family_size": 1,
+      "passer_family_size_median": 1.0
+    },
+    "tm0.95": {
+      "n_clusters": 10,
+      "cluster_sizes": {
+        "0": 1,
+        "1": 2,
+        "2": 89,
+        "3": 43,
+        "4": 18,
+        "5": 818,
+        "6": 12,
+        "7": 13,
+        "8": 1,
+        "9": 3
+      },
+      "n_singleton_clusters": 2,
+      "passer_cluster_sizes": {
+        "5": 1
+      },
+      "max_passer_family_size": 1,
+      "passer_family_size_median": 1.0
+    }
+  },
+  "stable_families": [],
+  "singleton_outliers": [],
+  "gpu_hours_total": 2.9236,
+  "gpu_hours_per_batch_est": {
+    "seed_43": 0.5938,
+    "seed_44": 0.5943,
+    "seed_45": 0.5693,
+    "seed_46": 0.5786,
+    "seed_47": 0.5876
+  },
+  "gpu_allocation": {
+    "source": "_logs/run_status_P123_seed_43_rep0_job*.tsv",
+    "mode": "P123",
+    "arm": "seed_43_rep0",
+    "status_tag": "P123_seed_43_rep0",
+    "status_files": [
+      "run_status_P123_seed_43_rep0_job0.tsv",
+      "run_status_P123_seed_43_rep0_job1.tsv",
+      "run_status_P123_seed_43_rep0_job2.tsv",
+      "run_status_P123_seed_43_rep0_job3.tsv",
+      "run_status_P123_seed_43_rep0_job4.tsv",
+      "run_status_P123_seed_43_rep0_job5.tsv",
+      "run_status_P123_seed_43_rep0_job6.tsv",
+      "run_status_P123_seed_43_rep0_job7.tsv"
+    ],
+    "log_fallback_jobs": [],
+    "expected_jobs": 8,
+    "gpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "missing_jobs": [],
+    "unallocated_gpu_hours": 0.0,
+    "fallback_used": false,
+    "jobs": [
+      {
+        "job": "0",
+        "arm": "seed_43_rep0",
+        "gpu": "0",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1342.0,
+        "elapsed_source": "status",
+        "status_file": "run_status_P123_seed_43_rep0_job0.tsv",
+        "alloc_source": "job_csv",
+        "batch_rows": {
+          "seed_43": 125
+        }
+      },
+      {
+        "job": "1",
+        "arm": "seed_43_rep0",
+        "gpu": "1",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1326.0,
+        "elapsed_source": "status",
+        "status_file": "run_status_P123_seed_43_rep0_job1.tsv",
+        "alloc_source": "job_csv",
+        "batch_rows": {
+          "seed_43": 75,
+          "seed_44": 50
+        }
+      },
+      {
+        "job": "2",
+        "arm": "seed_43_rep0",
+        "gpu": "2",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1352.0,
+        "elapsed_source": "status",
+        "status_file": "run_status_P123_seed_43_rep0_job2.tsv",
+        "alloc_source": "job_csv",
+        "batch_rows": {
+          "seed_44": 125
+        }
+      },
+      {
+        "job": "3",
+        "arm": "seed_43_rep0",
+        "gpu": "3",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1286.0,
+        "elapsed_source": "status",
+        "status_file": "run_status_P123_seed_43_rep0_job3.tsv",
+        "alloc_source": "job_csv",
+        "batch_rows": {
+          "seed_44": 25,
+          "seed_45": 100
+        }
+      },
+      {
+        "job": "4",
+        "arm": "seed_43_rep0",
+        "gpu": "4",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1276.0,
+        "elapsed_source": "status",
+        "status_file": "run_status_P123_seed_43_rep0_job4.tsv",
+        "alloc_source": "job_csv",
+        "batch_rows": {
+          "seed_45": 100,
+          "seed_46": 25
+        }
+      },
+      {
+        "job": "5",
+        "arm": "seed_43_rep0",
+        "gpu": "5",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1306.0,
+        "elapsed_source": "status",
+        "status_file": "run_status_P123_seed_43_rep0_job5.tsv",
+        "alloc_source": "job_csv",
+        "batch_rows": {
+          "seed_46": 125
+        }
+      },
+      {
+        "job": "6",
+        "arm": "seed_43_rep0",
+        "gpu": "6",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1304.0,
+        "elapsed_source": "status",
+        "status_file": "run_status_P123_seed_43_rep0_job6.tsv",
+        "alloc_source": "job_csv",
+        "batch_rows": {
+          "seed_46": 50,
+          "seed_47": 75
+        }
+      },
+      {
+        "job": "7",
+        "arm": "seed_43_rep0",
+        "gpu": "7",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1333.0,
+        "elapsed_source": "status",
+        "status_file": "run_status_P123_seed_43_rep0_job7.tsv",
+        "alloc_source": "job_csv",
+        "batch_rows": {
+          "seed_47": 125
+        }
+      }
+    ],
+    "warnings": []
+  },
+  "per_batch_summary_created": false,
+  "metrics": {
+    "missing_optional_metrics": [
+      "cdr_torsion_naturalness.H1_length",
+      "cdr_torsion_naturalness.H2_length",
+      "cdr_torsion_naturalness.H3_length"
+    ],
+    "manifest": "inputs/P123/h-NbBCII10/seed_43_rep0/_manifest.tsv",
+    "manifest_used": true,
+    "manifest_unresolved": 0,
+    "metadata_mismatches": {
+      "design_id": 0,
+      "global_rep": 0,
+      "batch": 0
+    }
+  },
+  "interpretation": [
+    "第二类（稳定家族）是框架/mode/arm 决策与阶段 4 父本选择的唯一依据",
+    "第一类（孤立神迹）只建议人工结构审查，不计入任何 keep/eliminate 判定",
+    "跨 mode 对比（若存在 reports/modes/mode_comparison.csv）仅作补充证据",
+    "聚类为描述性簇号（unique_v2_PROVISIONAL），不声称结构唯一"
+  ]
+}

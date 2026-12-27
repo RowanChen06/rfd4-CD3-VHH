@@ -1,0 +1,333 @@
+{
+  "generated_at": "2026-12-26T19:16:41",
+  "mode": "P123",
+  "arm": "seed_43_rep0",
+  "tag": "P123_seed_43_rep0",
+  "framework": "h-NbBCII10",
+  "group": "P123",
+  "plan": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/config/eval_plan_p6000.json",
+  "plan_version": "eval_plan_p6000_v2",
+  "csv": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_43_rep0/evaluation_metrics/per_example_metrics.csv",
+  "criteria_set_id": "cd3vhh-antibody-v1",
+  "unique_set_id": "unique_v2_PROVISIONAL",
+  "expected_designs": 1000,
+  "scored_designs": 1000,
+  "missing_designs": 0,
+  "manifest_missing_designs": 0,
+  "scored_unmatched_manifest": 0,
+  "protocol": {
+    "metrics_tags": "[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]",
+    "refolding_oracle": "af3",
+    "msa": "none (single-sequence)",
+    "pre_oracle_filters": "disabled",
+    "inline_metrics": "all_inline_metrics",
+    "cdr_torsion_columns_present": false,
+    "shared_overrides": [
+      "metrics=all_metrics",
+      "metrics/refolding_oracles=af3",
+      "metrics/inline_metrics=all_inline_metrics",
+      "~metrics/pre_oracle_filters"
+    ],
+    "shared_flags": {
+      "delete_failing_pre_oracle": "false",
+      "compress_outputs": "false"
+    },
+    "note": "与 3_small_generate_eval_p6000 / 4_expend_generate_p6000 同协议；绝对置信度口径低于注入 MSA 的 pilot 管线"
+  },
+  "criteria": {
+    "antibody": {
+      "pass": 1,
+      "fail": 999,
+      "missing": 0,
+      "rate_of_decided": 0.001,
+      "rate_of_expected": 0.001,
+      "definition": "min_ipae_coi<=2.0 AND refolded_target_aligned_binder_rmsd<=2.0",
+      "all_metrics_present_rate": 1.0
+    },
+    "ppi": {
+      "pass": 0,
+      "fail": 1000,
+      "missing": 0,
+      "rate_of_decided": 0.0,
+      "rate_of_expected": 0.0,
+      "definition": "ptm_coi>=80 AND min_ipae_coi<=1.5 AND refolded_target_backbone_aligned_binder_rmsd<=2.5",
+      "all_metrics_present_rate": 1.0
+    }
+  },
+  "clusters": {
+    "tm0.5": {
+      "tm_threshold": 0.5,
+      "exploratory": false,
+      "n_clusters": 1,
+      "cluster_diversity": 0.001,
+      "antibody_passing_clusters": 1,
+      "antibody_clustered_pass_rate": 0.001,
+      "antibody_passing_cluster_fraction": 1.0,
+      "antibody_passes": 1,
+      "ppi_passing_clusters": 0,
+      "ppi_clustered_pass_rate": 0.0,
+      "ppi_passing_cluster_fraction": 0.0,
+      "ppi_passes": 0
+    },
+    "tm0.7": {
+      "tm_threshold": 0.7,
+      "n_clusters": 1,
+      "exploratory": false,
+      "cluster_diversity": 0.001,
+      "antibody_passing_clusters": 1,
+      "antibody_clustered_pass_rate": 0.001,
+      "antibody_passing_cluster_fraction": 1.0,
+      "antibody_passes": 1,
+      "ppi_passing_clusters": 0,
+      "ppi_clustered_pass_rate": 0.0,
+      "ppi_passing_cluster_fraction": 0.0,
+      "ppi_passes": 0
+    },
+    "tm0.8": {
+      "tm_threshold": 0.8,
+      "n_clusters": 1,
+      "exploratory": false,
+      "cluster_diversity": 0.001,
+      "antibody_passing_clusters": 1,
+      "antibody_clustered_pass_rate": 0.001,
+      "antibody_passing_cluster_fraction": 1.0,
+      "antibody_passes": 1,
+      "ppi_passing_clusters": 0,
+      "ppi_clustered_pass_rate": 0.0,
+      "ppi_passing_cluster_fraction": 0.0,
+      "ppi_passes": 0
+    },
+    "tm0.95": {
+      "tm_threshold": 0.95,
+      "n_clusters": 10,
+      "exploratory": true,
+      "cluster_diversity": 0.01,
+      "antibody_passing_clusters": 1,
+      "antibody_clustered_pass_rate": 0.001,
+      "antibody_passing_cluster_fraction": 0.1,
+      "antibody_passes": 1,
+      "ppi_passing_clusters": 0,
+      "ppi_clustered_pass_rate": 0.0,
+      "ppi_passing_cluster_fraction": 0.0,
+      "ppi_passes": 0
+    }
+  },
+  "pairwise_tm_evidence": null,
+  "failing_designs": {
+    "n_failing": 1000,
+    "file": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/failing_designs.tsv",
+    "definition": "任一判据 pass==0（missing 不计入）"
+  },
+  "compute_usage": {
+    "mode": "P123",
+    "arm": "seed_43_rep0",
+    "tag": "P123_seed_43_rep0",
+    "scope": "mode=P123 arm=seed_43_rep0",
+    "source": "run_status",
+    "status_files": [
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job0.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job1.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job2.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job3.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job4.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job5.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job6.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job7.tsv"
+    ],
+    "per_job": [
+      {
+        "job": 0,
+        "arm": "seed_43_rep0",
+        "gpu": "0",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1342.0,
+        "gpu_hours": 0.373,
+        "started": "2026-12-26T18:10:52+08:00",
+        "finished": "2026-12-26T18:33:14+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job0_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 1,
+        "arm": "seed_43_rep0",
+        "gpu": "1",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1326.0,
+        "gpu_hours": 0.368,
+        "started": "2026-12-26T18:11:37+08:00",
+        "finished": "2026-12-26T18:33:43+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job1_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 2,
+        "arm": "seed_43_rep0",
+        "gpu": "2",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1352.0,
+        "gpu_hours": 0.376,
+        "started": "2026-12-26T18:12:22+08:00",
+        "finished": "2026-12-26T18:34:54+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job2_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 3,
+        "arm": "seed_43_rep0",
+        "gpu": "3",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1286.0,
+        "gpu_hours": 0.357,
+        "started": "2026-12-26T18:13:07+08:00",
+        "finished": "2026-12-26T18:34:33+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job3_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 4,
+        "arm": "seed_43_rep0",
+        "gpu": "4",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1276.0,
+        "gpu_hours": 0.354,
+        "started": "2026-12-26T18:13:52+08:00",
+        "finished": "2026-12-26T18:35:08+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job4_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 5,
+        "arm": "seed_43_rep0",
+        "gpu": "5",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1306.0,
+        "gpu_hours": 0.363,
+        "started": "2026-12-26T18:14:37+08:00",
+        "finished": "2026-12-26T18:36:23+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job5_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 6,
+        "arm": "seed_43_rep0",
+        "gpu": "6",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1304.0,
+        "gpu_hours": 0.362,
+        "started": "2026-12-26T18:15:22+08:00",
+        "finished": "2026-12-26T18:37:06+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job6_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 7,
+        "arm": "seed_43_rep0",
+        "gpu": "7",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1333.0,
+        "gpu_hours": 0.37,
+        "started": "2026-12-26T18:16:07+08:00",
+        "finished": "2026-12-26T18:38:20+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job7_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      }
+    ],
+    "gpu_seconds_total": 10525.0,
+    "gpu_hours_total": 2.924,
+    "n_jobs_expected": 8,
+    "n_jobs_found": 8
+  },
+  "families": {
+    "updated_at": "2026-12-26T19:17:21",
+    "mode": "P123",
+    "arm": "seed_43_rep0",
+    "framework": "h-NbBCII10",
+    "definitions": {
+      "stable_family": "TM=0.5 主簇成员>=3 且簇内 antibody.pass==1 成员>=3，且在 TM=0.7 或 0.8 下仍聚成 >=3 成员子簇",
+      "singleton_outlier": "TM=0.5 单例簇且 min_ipae_coi<=p01 或 <=mean-2sd，或 plddt/ptm_coi>=p99 或 >=mean+2sd；仅记录不作决策依据"
+    },
+    "stable_family_count": 0,
+    "singleton_outlier_count": 0,
+    "top_family": null,
+    "tm_levels": {
+      "tm0.5": {
+        "n_clusters": 1,
+        "cluster_sizes": {
+          "0": 1000
+        },
+        "n_singleton_clusters": 0,
+        "passer_cluster_sizes": {
+          "0": 1
+        },
+        "max_passer_family_size": 1,
+        "passer_family_size_median": 1.0
+      },
+      "tm0.7": {
+        "n_clusters": 1,
+        "cluster_sizes": {
+          "0": 1000
+        },
+        "n_singleton_clusters": 0,
+        "passer_cluster_sizes": {
+          "0": 1
+        },
+        "max_passer_family_size": 1,
+        "passer_family_size_median": 1.0
+      },
+      "tm0.8": {
+        "n_clusters": 1,
+        "cluster_sizes": {
+          "0": 1000
+        },
+        "n_singleton_clusters": 0,
+        "passer_cluster_sizes": {
+          "0": 1
+        },
+        "max_passer_family_size": 1,
+        "passer_family_size_median": 1.0
+      },
+      "tm0.95": {
+        "n_clusters": 10,
+        "cluster_sizes": {
+          "0": 1,
+          "1": 2,
+          "2": 89,
+          "3": 43,
+          "4": 18,
+          "5": 818,
+          "6": 12,
+          "7": 13,
+          "8": 1,
+          "9": 3
+        },
+        "n_singleton_clusters": 2,
+        "passer_cluster_sizes": {
+          "5": 1
+        },
+        "max_passer_family_size": 1,
+        "passer_family_size_median": 1.0
+      }
+    },
+    "score_thresholds": {
+      "ipae_p01": 7.5935,
+      "ipae_mean_minus_2sd": 12.7873,
+      "plddt_p99": 86.4704,
+      "plddt_mean_plus_2sd": 84.3435,
+      "ptm_p99": 91.0,
+      "ptm_mean_plus_2sd": 91.5782
+    },
+    "artifact": {
+      "top_families": "reports/P123/h-NbBCII10/seed_43_rep0/top_families.tsv",
+      "singleton_outliers": "reports/P123/h-NbBCII10/seed_43_rep0/singleton_outliers.tsv",
+      "family_summary": "reports/P123/h-NbBCII10/seed_43_rep0/family_summary.json"
+    }
+  }
+}

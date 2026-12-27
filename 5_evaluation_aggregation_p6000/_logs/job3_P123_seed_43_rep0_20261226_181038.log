@@ -1,0 +1,1434 @@
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/wandb/analytics/opentelemetry/opentelemetry_proxy.py:14: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+  from opentelemetry._logs import SeverityNumber
+CONFIG
+├── metrics
+│   └── inline_metrics:                                                                             
+│         amino_acid_composition:                                                                   
+│           _target_: rfproteina.metrics.amino_acid_composition.AminoAcidCompositionMetric          
+│           aggregation:                                                                            
+│           - mean                                                                                  
+│         bond_length_metrics:                                                                      
+│           _target_: rfproteina.metrics.design_metrics.BondLengthMetric                            
+│           verbose: true                                                                           
+│           required_tags_any:                                                                      
+│           - design                                                                                
+│           prohibited_tags:                                                                        
+│           - small_molecule_only                                                                   
+│           - structure_prediction                                                                  
+│         clash_metrics:                                                                            
+│           _target_: rfproteina.metrics.design_metrics.ClashMetric                                 
+│           threshold: 1.5                                                                          
+│           required_tags_any:                                                                      
+│           - design                                                                                
+│           - structure_prediction                                                                  
+│           prohibited_tags:                                                                        
+│           - small_molecule_only                                                                   
+│         hotspot_obedience:                                                                        
+│           _target_: rfproteina.metrics.hotspots.HotspotObedience                                  
+│           max_hotspot_distance: 4.5                                                               
+│           required_tags_any:                                                                      
+│           - hotspot_conditioning                                                                  
+│         rasa_adherence:                                                                           
+│           _target_: rfproteina.metrics.rasa_metrics.RasaAdherenceMetric                           
+│           required_tags_any:                                                                      
+│           - rasa_conditioning                                                                     
+│         centroid_conditioning_adherence:                                                          
+│           _target_: rfproteina.metrics.centroid_metrics.CentroidConditioningAdherenceMetric       
+│           required_tags_any:                                                                      
+│           - centroid_conditioning                                                                 
+│         interchain_interactions:                                                                  
+│           _target_: rfproteina.metrics.interaction_metrics.InterchainInteractionMetric            
+│           required_tags_any:                                                                      
+│           - interchain_interactions                                                               
+│           prohibited_tags:                                                                        
+│           - small_molecule_only                                                                   
+│           - structure_prediction                                                                  
+│         sequence_adherence:                                                                       
+│           _target_: rfproteina.metrics.sequence_adherence_metric.SequenceAdherenceMetric          
+│         sequence_probability_adherence:                                                           
+│           _target_:                                                                               
+│       rfproteina.metrics.sequence_adherence_metric.SequenceProbabilityAdherenceMetric             
+│         sse_distribution:                                                                         
+│           _target_: rfproteina.metrics.sse_metrics.SecondaryStructureDistribution                 
+│           required_tags_any:                                                                      
+│           - design                                                                                
+│           prohibited_tags:                                                                        
+│           - small_molecule_only                                                                   
+│           - structure_prediction                                                                  
+│         sse_accuracy:                                                                             
+│           _target_: rfproteina.metrics.sse_metrics.SecondaryStructureAccuracy                     
+│           required_tags_any:                                                                      
+│           - design                                                                                
+│           prohibited_tags:                                                                        
+│           - small_molecule_only                                                                   
+│           - structure_prediction                                                                  
+│         posebusters_metrics:                                                                      
+│           _target_: rfproteina.metrics.posebusters_metrics.PoseBustersMetric                      
+│           atom_array_input_key: predicted_atom_array                                              
+│           required_tags_any:                                                                      
+│           - small_molecule_only                                                                   
+│         chiral_accuracy:                                                                          
+│           _target_: rfproteina.metrics.chiral_metric.ChiralAccuracy                               
+│           subset_mask: is_ligand                                                                  
+│           required_tags_any:                                                                      
+│           - has_small_molecule                                                                    
+│         design_motif_allatom_rmsd:                                                                
+│           _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric          
+│           align_mask: sa_mask('SA_CRDSRC')                                                        
+│           subset_mask: sa_mask('SA_CRDSRC')                                                       
+│           subdivide_by_annotation: condition_CoordinateGroup_1_atom                               
+│           gt_coord_annotation_name: annotation_coords-with-insertion_1_atom                       
+│           metric_type: rmsd                                                                       
+│           aggregation:                                                                            
+│           - median                                                                                
+│           input_kwarg_names:                                                                      
+│             ground_truth_atom_array: predicted_atom_array                                         
+│             predicted_atom_array: predicted_atom_array                                            
+│           required_tags_any:                                                                      
+│           - 3d_coordinate_conditioning                                                            
+│           - unindexed                                                                             
+│           - internal_coordinate_conditioning                                                      
+│         design_unindexed_motif_allatom_rmsd:                                                      
+│           _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric          
+│           align_mask: sa_mask('SA_CRDSRC') & is_unindexed_insertion                               
+│           subset_mask: sa_mask('SA_CRDSRC') & is_unindexed_insertion                              
+│           subdivide_by_annotation: condition_CoordinateGroup_1_atom                               
+│           gt_coord_annotation_name: annotation_coords-with-insertion_1_atom                       
+│           metric_type: rmsd                                                                       
+│           aggregation:                                                                            
+│           - median                                                                                
+│           input_kwarg_names:                                                                      
+│             ground_truth_atom_array: predicted_atom_array                                         
+│             predicted_atom_array: predicted_atom_array                                            
+│           required_tags_all:                                                                      
+│           - unindexed                                                                             
+│         unindexed_insertion_mapping:                                                              
+│           _target_: rfproteina.metrics.unindexed_insertion_metric.UnindexedInsertionMappingMetric 
+│           required_tags_all:                                                                      
+│           - unindexed                                                                             
+│         contact_molecular_surface:                                                                
+│           _target_: rfproteina.metrics.physics.contact_ms.metric.ContactMolecularSurfaceMetric    
+│           required_tags_any:                                                                      
+│           - cms                                                                                   
+│         sequence_similarity_to_input:                                                             
+│           _target_: rfproteina.metrics.design_metrics.SequenceSimilarityToInput                   
+│           required_tags_any:                                                                      
+│           - partial_diffusion                                                                     
+│         ca_rmsd_to_input:                                                                         
+│           _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric          
+│           align_mask: is_protein & (atom_name == 'CA')                                            
+│           subset_mask: is_protein & (atom_name == 'CA')                                           
+│           metric_type: rmsd                                                                       
+│           aggregation:                                                                            
+│           - median                                                                                
+│           required_tags_any:                                                                      
+│           - partial_diffusion                                                                     
+│         cath_metric:                                                                              
+│           _target_: rfproteina.metrics.cath_metric.CathMetric                                     
+│           required_tags_any:                                                                      
+│           - cath                                                                                  
+│           annotator: foldseek_with_fallback                                                       
+│         structure_prediction_lddt:                                                                
+│           _target_: rfproteina.metrics.lddt_metric.AllAtomLDDT                                    
+│           predicted_atom_array_key: predicted_atom_array                                          
+│           ground_truth_atom_array_key: ground_truth_atom_array                                    
+│           required_tags_any:                                                                      
+│           - structure_prediction                                                                  
+│         sequence_developability:                                                                  
+│           _target_: rfproteina.metrics.physics.developability_metrics.SequenceDevelopabilityMetric
+│           required_tags_any:                                                                      
+│           - developability                                                                        
+│           prohibited_tags:                                                                        
+│           - small_molecule_only                                                                   
+│           - structure_prediction                                                                  
+│         rosetta_developability:                                                                   
+│           _target_: rfproteina.metrics.physics.developability_metrics.RosettaDevelopabilityMetric 
+│           required_tags_any:                                                                      
+│           - developability                                                                        
+│           prohibited_tags:                                                                        
+│           - small_molecule_only                                                                   
+│           - structure_prediction                                                                  
+│           sasa_cutoff: 20.0                                                                       
+│         antibody_contacts:                                                                        
+│           _target_: rfproteina.metrics.antibody_metrics.AntibodyContacts                          
+│           required_tags_any:                                                                      
+│           - antibody                                                                              
+│           contact_threshold: 7.0                                                                  
+│       refolding_oracles:                                                                          
+│         oracle:                                                                                   
+│           _target_: rfproteina.metrics.oracles.af3_oracle.AF3Oracle                               
+│           oracle_name: af3                                                                        
+│           aggregation:                                                                            
+│           - median                                                                                
+│           frac_under_thresholds:                                                                  
+│             min_ipae_coi:                                                                         
+│             - 1                                                                                   
+│             - 1.5                                                                                 
+│             - 2                                                                                   
+│           required_tags_any:                                                                      
+│           - af3_refolding                                                                         
+│           - unconditional_refolding                                                               
+│           - motif_scaffold_refolding                                                              
+│           - internal_coordinate_motif_scaffold_refolding                                          
+│           - sm_binder_refolding                                                                   
+│           - ame_refolding                                                                         
+│           - ame_no_ligand_refolding                                                               
+│           - ame_original_benchmark_refolding                                                      
+│           - disco_refolding                                                                       
+│         oracle_ppi:                                                                               
+│           _target_: rfproteina.metrics.oracles.af3_oracle.AF3Oracle                               
+│           oracle_name: af3_ppi                                                                    
+│           template_query: (sa_mask('C_CRD') | sa_mask('C_INTCRD')) & is_protein                   
+│           aggregation:                                                                            
+│           - median                                                                                
+│           frac_under_thresholds:                                                                  
+│             min_ipae_coi:                                                                         
+│             - 1                                                                                   
+│             - 1.5                                                                                 
+│             - 2                                                                                   
+│           required_tags_any:                                                                      
+│           - ppi_refolding                                                                         
+│           - antibody                                                                              
+│         oracle_dna:                                                                               
+│           _target_: rfproteina.metrics.oracles.af3_oracle.AF3Oracle                               
+│           oracle_name: af3_dna                                                                    
+│           template_query: sa_mask('C_CRD') & ~is_nucleic_acid                                     
+│           aggregation:                                                                            
+│           - median                                                                                
+│           frac_under_thresholds:                                                                  
+│             min_ipae_coi:                                                                         
+│             - 1                                                                                   
+│             - 1.5                                                                                 
+│             - 2                                                                                   
+│           required_tags_any:                                                                      
+│           - dna_refolding                                                                         
+│         oracle_apo:                                                                               
+│           _target_: rfproteina.metrics.oracles.af3_oracle.AF3Oracle                               
+│           oracle_name: af3_apo                                                                    
+│           aggregation:                                                                            
+│           - median                                                                                
+│           pre_oracle_transform:                                                                   
+│             _target_: rfproteina.metrics.oracles.pre_oracle_transform.ApoOnlyTransform            
+│           required_tags_any:                                                                      
+│           - apo_refolding                                                                         
+│       refolding_metrics:                                                                          
+│         refolded_backbone_rmsd:                                                                   
+│           _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric          
+│           align_mask: is_protein_backbone                                                         
+│           subset_mask: is_protein_backbone                                                        
+│           metric_type: rmsd                                                                       
+│           aggregation:                                                                            
+│           - median                                                                                
+│           required_tags_any:                                                                      
+│           - unconditional_refolding                                                               
+│           - ppi_refolding                                                                         
+│           - antibody                                                                              
+│           - dna_refolding                                                                         
+│           - motif_scaffold_refolding                                                              
+│           - internal_coordinate_motif_scaffold_refolding                                          
+│           - sm_binder_refolding                                                                   
+│           - ame_refolding                                                                         
+│           - ame_no_ligand_refolding                                                               
+│           - ame_original_benchmark_refolding                                                      
+│           - disco_refolding                                                                       
+│           required_tags_all:                                                                      
+│           - is_refold:untransformed                                                               
+│         refolded_target_aligned_binder_rmsd:                                                      
+│           _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric          
+│           align_mask: ~is_chain_of_interest & (sa_mask('C_CRD') | sa_mask('SA_CRDSRC') |          
+│             is_dna)                                                                               
+│           subset_mask: is_chain_of_interest & is_protein                                          
+│           metric_type: rmsd                                                                       
+│           aggregation:                                                                            
+│           - median                                                                                
+│           required_tags_any:                                                                      
+│           - ppi_refolding                                                                         
+│           - dna_refolding                                                                         
+│           - antibody                                                                              
+│           required_tags_all:                                                                      
+│           - is_refold:untransformed                                                               
+│         refolded_target_backbone_aligned_binder_rmsd:                                             
+│           _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric          
+│           align_mask: ~is_chain_of_interest & (sa_mask('C_CRD') | sa_mask('SA_CRDSRC'))           
+│             & is_protein_backbone                                                                 
+│           subset_mask: is_chain_of_interest & is_protein                                          
+│           metric_type: rmsd                                                                       
+│           aggregation:                                                                            
+│           - median                                                                                
+│           required_tags_any:                                                                      
+│           - ppi_refolding                                                                         
+│           required_tags_all:                                                                      
+│           - is_refold:untransformed                                                               
+│         refolded_motif_allatom_rmsd:                                                              
+│           _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric          
+│           align_mask: sa_mask('SA_CRDSRC') & is_protein                                           
+│           subset_mask: sa_mask('SA_CRDSRC') & is_protein                                          
+│           subdivide_by_annotation: condition_CoordinateGroup_1_atom                               
+│           gt_coord_annotation_name: annotation_coords-with-insertion_1_atom                       
+│           metric_type: rmsd                                                                       
+│           aggregation:                                                                            
+│           - median                                                                                
+│           required_tags_any:                                                                      
+│           - motif_scaffold_refolding                                                              
+│           - internal_coordinate_motif_scaffold_refolding                                          
+│           - ame_refolding                                                                         
+│           - ame_no_ligand_refolding                                                               
+│           - ame_original_benchmark_refolding                                                      
+│           required_tags_all:                                                                      
+│           - is_refold:untransformed                                                               
+│         refolded_motif_ca_rmsd:                                                                   
+│           _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric          
+│           align_mask: sa_mask('SA_CRDSRC') & is_protein & (atom_name == 'CA')                     
+│           subset_mask: sa_mask('SA_CRDSRC') & is_protein & (atom_name == 'CA')                    
+│           subdivide_by_annotation: condition_CoordinateGroup_1_atom                               
+│           gt_coord_annotation_name: annotation_coords-with-insertion_1_atom                       
+│           metric_type: rmsd                                                                       
+│           aggregation:                                                                            
+│           - median                                                                                
+│           required_tags_any:                                                                      
+│           - motif_scaffold_refolding                                                              
+│           - internal_coordinate_motif_scaffold_refolding                                          
+│           required_tags_all:                                                                      
+│           - is_refold:untransformed                                                               
+│         refolded_backbone_aligned_ligand_rmsd:                                                    
+│           _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric          
+│           align_mask: is_protein_backbone                                                         
+│           subset_mask: is_ligand                                                                  
+│           metric_type: rmsd                                                                       
+│           aggregation:                                                                            
+│           - median                                                                                
+│           required_tags_any:                                                                      
+│           - sm_binder_refolding                                                                   
+│           required_tags_all:                                                                      
+│           - is_refold:untransformed                                                               
+│         refolded_apo_holo_rmsd:                                                                   
+│           _target_: rfproteina.metrics.gt_structure_comparison.StructureComparisonMetric          
+│           align_mask: is_chain_of_interest & is_protein_backbone & ~sa_mask('C_CRD')              
+│           subset_mask: is_chain_of_interest & is_protein_backbone & ~sa_mask('C_CRD')             
+│           metric_type: rmsd                                                                       
+│           aggregation:                                                                            
+│           - median                                                                                
+│           input_kwarg_names:                                                                      
+│             ground_truth_atom_array: refold.apo                                                   
+│             predicted_atom_array: refold.untransformed                                            
+│           required_tags_all:                                                                      
+│           - is_refold:apo                                                                         
+│           - exists_refold:untransformed                                                           
+│         max_ligand_centroid_distance:                                                             
+│           _target_: rfproteina.metrics.gt_structure_comparison.LigandCentroidDistanceMetric       
+│           align_mask: is_protein_backbone                                                         
+│           aggregation: max                                                                        
+│           required_tags_any:                                                                      
+│           - disco_refolding                                                                       
+│           required_tags_all:                                                                      
+│           - is_refold:untransformed                                                               
+│       pass_criteria:                                                                              
+│         unconditional:                                                                            
+│           _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric          
+│           metric_thresholds:                                                                      
+│             refolded_backbone_rmsd.rmsd:                                                          
+│               max: 1.5                                                                            
+│           required_tags_any:                                                                      
+│           - unconditional_refolding                                                               
+│         ppi:                                                                                      
+│           _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric          
+│           metric_thresholds:                                                                      
+│             oracle_ppi.ptm_coi:                                                                   
+│               min: 80.0                                                                           
+│             oracle_ppi.min_ipae_coi:                                                              
+│               max: 1.5                                                                            
+│             refolded_target_backbone_aligned_binder_rmsd.rmsd:                                    
+│               max: 2.5                                                                            
+│           required_tags_any:                                                                      
+│           - ppi_refolding                                                                         
+│         antibody:                                                                                 
+│           _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric          
+│           metric_thresholds:                                                                      
+│             oracle_ppi.min_ipae_coi:                                                              
+│               max: 2.0                                                                            
+│             refolded_target_aligned_binder_rmsd.rmsd:                                             
+│               max: 2.0                                                                            
+│           required_tags_any:                                                                      
+│           - antibody                                                                              
+│         dna:                                                                                      
+│           _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric          
+│           metric_thresholds:                                                                      
+│             oracle_dna.min_ipae_coi:                                                              
+│               max: 1.5                                                                            
+│             refolded_target_aligned_binder_rmsd.rmsd:                                             
+│               max: 8.0                                                                            
+│           required_tags_any:                                                                      
+│           - dna_refolding                                                                         
+│         motif_scaffold:                                                                           
+│           _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric          
+│           metric_thresholds:                                                                      
+│             refolded_backbone_rmsd.rmsd:                                                          
+│               max: 2.0                                                                            
+│             refolded_motif_allatom_rmsd.rmsd:                                                     
+│               max: 2.0                                                                            
+│             refolded_motif_ca_rmsd.rmsd:                                                          
+│               max: 1.0                                                                            
+│           required_tags_any:                                                                      
+│           - motif_scaffold_refolding                                                              
+│         internal_coords:                                                                          
+│           _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric          
+│           metric_thresholds:                                                                      
+│             refolded_backbone_rmsd.rmsd:                                                          
+│               max: 2.0                                                                            
+│             refolded_motif_allatom_rmsd.rmsd:                                                     
+│               max: 2.0                                                                            
+│             refolded_motif_ca_rmsd.rmsd:                                                          
+│               max: 1.0                                                                            
+│           required_tags_any:                                                                      
+│           - internal_coordinate_motif_scaffold_refolding                                          
+│         sm_binder:                                                                                
+│           _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric          
+│           metric_thresholds:                                                                      
+│             oracle.min_ipae_coi:                                                                  
+│               max: 1.5                                                                            
+│             oracle.iptm_coi:                                                                      
+│               min: 80.0                                                                           
+│             refolded_backbone_rmsd.rmsd:                                                          
+│               max: 1.5                                                                            
+│             refolded_backbone_aligned_ligand_rmsd.rmsd:                                           
+│               max: 5.0                                                                            
+│           required_tags_any:                                                                      
+│           - sm_binder_refolding                                                                   
+│         ame:                                                                                      
+│           _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric          
+│           metric_thresholds:                                                                      
+│             oracle.min_ipae_coi:                                                                  
+│               max_exclusive: 1.5                                                                  
+│             refolded_backbone_rmsd.rmsd:                                                          
+│               max: 2.0                                                                            
+│             refolded_motif_allatom_rmsd.rmsd:                                                     
+│               max: 1.5                                                                            
+│             clash_metrics.frac_atoms_clashing_inter_residue_polymer_ligand_1p5A:                  
+│               max: 0                                                                              
+│           required_tags_any:                                                                      
+│           - ame_refolding                                                                         
+│           prohibited_tags:                                                                        
+│           - no_ligand                                                                             
+│         ame_no_ligand:                                                                            
+│           _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric          
+│           metric_thresholds:                                                                      
+│             refolded_backbone_rmsd.rmsd:                                                          
+│               max: 2.0                                                                            
+│             refolded_motif_allatom_rmsd.rmsd:                                                     
+│               max: 1.5                                                                            
+│           required_tags_any:                                                                      
+│           - ame_refolding                                                                         
+│           required_tags_all:                                                                      
+│           - no_ligand                                                                             
+│         disco:                                                                                    
+│           _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric          
+│           metric_thresholds:                                                                      
+│             refolded_backbone_rmsd.rmsd:                                                          
+│               max: 2.0                                                                            
+│             max_ligand_centroid_distance.ligand_centroid_distance:                                
+│               max: 2.0                                                                            
+│           required_tags_any:                                                                      
+│           - disco_refolding                                                                       
+│         developability:                                                                           
+│           _target_: rfproteina.metrics.oracles.pass_criterion_metric.PassCriterionMetric          
+│           metric_thresholds:                                                                      
+│             rosetta_developability.sap_score:                                                     
+│               max: 50.0                                                                           
+│             rosetta_developability.hydrophobic_exposure_sasa:                                     
+│               max: 1500.0                                                                         
+│             sequence_developability.gravy:                                                        
+│               max: 0.1                                                                            
+│             sequence_developability.instability_index:                                            
+│               max: 40.0                                                                           
+│           required_tags_any:                                                                      
+│           - developability                                                                        
+│                                                                                                   
+├── verbose
+│   └── True                                                                                        
+├── inputs
+│   └── /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P123/h-NbBCII10/seed_43_rep0       
+├── metrics_tags
+│   └── ['design', 'hotspot_conditioning', '3d_coordinate_conditioning',                            
+│       'internal_coordinate_conditioning', 'interchain_interactions', 'cms', 'antibody',           
+│       'ppi_refolding', 'apo_refolding']                                                           
+├── task_csv
+│   └── None                                                                                        
+├── out_dir
+│   └── /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_43_rep0   
+├── job_id
+│   └── 3                                                                                           
+├── gen_njobs
+│   └── 8                                                                                           
+├── run_name_
+│   └── evaluate                                                                                    
+├── compress_outputs
+│   └── False                                                                                       
+└── delete_failing_pre_oracle
+    └── False                                                                                       
+[2026-12-26 18:13:16,211][rfproteina.evaluate][WARNING] - [rank: 0] No task_csv provided; all structures will be assigned task='all'
+[2026-12-26 18:13:16,437][rfproteina.utils.logging][INFO] - [rank: 0] 
+                             Validation Metrics                              
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                Name ┃                                Type ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│              amino_acid_composition │          AminoAcidCompositionMetric │
+│                 bond_length_metrics │                    BondLengthMetric │
+│                       clash_metrics │                         ClashMetric │
+│                   hotspot_obedience │                    HotspotObedience │
+│                      rasa_adherence │                 RasaAdherenceMetric │
+│     centroid_conditioning_adherence │ CentroidConditioningAdherenceMetric │
+│             interchain_interactions │         InterchainInteractionMetric │
+│                  sequence_adherence │             SequenceAdherenceMetric │
+│      sequence_probability_adherence │  SequenceProbabilityAdherenceMetric │
+│                    sse_distribution │      SecondaryStructureDistribution │
+│                        sse_accuracy │          SecondaryStructureAccuracy │
+│                 posebusters_metrics │                   PoseBustersMetric │
+│                     chiral_accuracy │                      ChiralAccuracy │
+│           design_motif_allatom_rmsd │           StructureComparisonMetric │
+│ design_unindexed_motif_allatom_rmsd │           StructureComparisonMetric │
+│         unindexed_insertion_mapping │     UnindexedInsertionMappingMetric │
+│           contact_molecular_surface │       ContactMolecularSurfaceMetric │
+│        sequence_similarity_to_input │           SequenceSimilarityToInput │
+│                    ca_rmsd_to_input │           StructureComparisonMetric │
+│                         cath_metric │                          CathMetric │
+│           structure_prediction_lddt │                         AllAtomLDDT │
+│             sequence_developability │        SequenceDevelopabilityMetric │
+│              rosetta_developability │         RosettaDevelopabilityMetric │
+│                   antibody_contacts │                    AntibodyContacts │
+└─────────────────────────────────────┴─────────────────────────────────────┘
+
+[2026-12-26 18:13:16,444][rfproteina.utils.logging][INFO] - [rank: 0] 
+    Validation Metrics    
+┏━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃       Name ┃      Type ┃
+┡━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│     oracle │ AF3Oracle │
+│ oracle_ppi │ AF3Oracle │
+│ oracle_dna │ AF3Oracle │
+│ oracle_apo │ AF3Oracle │
+└────────────┴───────────┘
+
+[2026-12-26 18:13:16,454][rfproteina.utils.logging][INFO] - [rank: 0] 
+                              Validation Metrics                               
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                         Name ┃                         Type ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│                       refolded_backbone_rmsd │    StructureComparisonMetric │
+│          refolded_target_aligned_binder_rmsd │    StructureComparisonMetric │
+│ refolded_target_backbone_aligned_binder_rmsd │    StructureComparisonMetric │
+│                  refolded_motif_allatom_rmsd │    StructureComparisonMetric │
+│                       refolded_motif_ca_rmsd │    StructureComparisonMetric │
+│        refolded_backbone_aligned_ligand_rmsd │    StructureComparisonMetric │
+│                       refolded_apo_holo_rmsd │    StructureComparisonMetric │
+│                 max_ligand_centroid_distance │ LigandCentroidDistanceMetric │
+└──────────────────────────────────────────────┴──────────────────────────────┘
+
+[2026-12-26 18:13:16,471][rfproteina.utils.logging][INFO] - [rank: 0] 
+           Validation Metrics            
+┏━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━┓
+┃            Name ┃                Type ┃
+┡━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━┩
+│   unconditional │ PassCriterionMetric │
+│             ppi │ PassCriterionMetric │
+│        antibody │ PassCriterionMetric │
+│             dna │ PassCriterionMetric │
+│  motif_scaffold │ PassCriterionMetric │
+│ internal_coords │ PassCriterionMetric │
+│       sm_binder │ PassCriterionMetric │
+│             ame │ PassCriterionMetric │
+│   ame_no_ligand │ PassCriterionMetric │
+│           disco │ PassCriterionMetric │
+│  developability │ PassCriterionMetric │
+└─────────────────┴─────────────────────┘
+
+/data1/lxg/RFD4-Proteina/src/rfproteina/metrics/interaction_metrics.py:178: DeprecationWarning: Use get_annotation_categories(n_body=2) instead of get_annotation_2d_categories().
+  if annot_key not in annotated.get_annotation_2d_categories():
+/data1/lxg/RFD4-Proteina/src/rfproteina/metrics/interaction_metrics.py:180: DeprecationWarning: Use get_annotation(..., n_body=2) instead of get_annotation_2d().
+  ann2d = annotated.get_annotation_2d(annot_key)
+/data1/lxg/RFD4-Proteina/src/rfproteina/metrics/interaction_metrics.py:144: DeprecationWarning: Use get_annotation_categories(n_body=2) instead of get_annotation_2d_categories().
+  if annot_key not in annotated.get_annotation_2d_categories():
+/data1/lxg/RFD4-Proteina/src/rfproteina/metrics/interaction_metrics.py:146: DeprecationWarning: Use get_annotation(..., n_body=2) instead of get_annotation_2d().
+  ann2d = annotated.get_annotation_2d(annot_key)
+[2026-12-26 18:13:18,040][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[2026-12-26 18:13:19,341][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:19,771][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:20,407][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:20,846][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:21,279][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:21,717][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:22,151][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:22,590][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:23,038][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:23,490][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:23,941][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:24,375][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:24,802][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:25,228][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:25,650][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:26,076][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:26,505][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:26,933][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:27,361][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:27,793][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:28,222][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:28,647][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:29,073][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:29,499][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:29,926][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:30,349][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:30,773][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:31,198][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:31,628][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:32,055][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:32,490][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:32,929][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:33,360][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:33,782][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:34,206][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:34,550][atomworks.io][WARNING] - Filtering 1 long bonds. Found 1 bonds exceeding distance thresholds (CHNO: 1.7A, CHNOPS: 2.4A, other: 3.6A)
+[2026-12-26 18:13:34,647][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:35,085][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:35,513][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:35,941][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:36,366][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:36,794][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:37,227][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:37,657][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:38,085][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:38,522][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:38,953][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:39,386][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:39,816][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:40,244][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:40,675][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:41,106][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:41,539][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:41,973][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:42,411][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:42,835][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:43,266][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:43,693][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:44,118][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:44,557][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:44,978][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:45,408][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:45,836][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:46,272][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:46,706][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:47,138][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:47,569][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:48,000][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:48,433][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:48,873][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:49,308][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:49,740][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:50,449][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:50,883][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:51,322][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:51,767][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:52,204][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:52,639][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:53,067][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:53,503][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:53,935][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:54,377][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:54,815][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:55,251][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:55,687][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:56,127][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:56,565][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:57,007][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:57,449][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:57,879][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:58,313][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:58,742][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:59,175][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:13:59,615][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:00,050][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:00,478][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:00,916][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:01,360][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:01,804][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:02,250][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:02,774][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:03,393][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:03,965][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:04,555][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:04,985][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:05,407][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:05,831][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:06,262][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:06,692][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:07,119][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:07,544][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:07,967][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:08,393][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:08,820][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:09,243][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:09,660][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:10,076][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:10,498][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:10,982][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:11,422][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:11,864][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:12,292][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:12,727][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:13,162][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:13,585][rfproteina.metrics.gt_structure_comparison][WARNING] - [rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+[2026-12-26 18:14:13,874][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 daemon started for rank 0 (log: /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.log)
+[2026-12-26 18:14:14,122][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:14:14,182][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:15:01,217][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (935/2423 atoms)
+[2026-12-26 18:15:01,328][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:15:12,456][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:15:12,578][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:15:19,682][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (967/2455 atoms)
+[2026-12-26 18:15:19,796][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:15:23,032][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:15:23,140][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:15:29,299][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (886/2374 atoms)
+[2026-12-26 18:15:29,405][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:15:32,646][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:15:32,762][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:15:38,768][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (958/2446 atoms)
+[2026-12-26 18:15:38,830][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:15:41,521][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:15:41,580][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:15:48,515][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (904/2392 atoms)
+[2026-12-26 18:15:48,573][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:15:51,286][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:15:51,347][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:15:57,326][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (941/2429 atoms)
+[2026-12-26 18:15:57,386][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:16:00,044][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:16:00,102][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:16:06,182][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (892/2380 atoms)
+[2026-12-26 18:16:06,288][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:16:09,401][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:16:09,514][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:16:15,650][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (930/2418 atoms)
+[2026-12-26 18:16:15,761][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:16:18,907][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:16:19,014][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:16:25,119][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (873/2361 atoms)
+[2026-12-26 18:16:25,225][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:16:28,294][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:16:28,407][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:16:34,559][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (930/2418 atoms)
+[2026-12-26 18:16:34,669][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:16:37,713][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:16:37,774][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:16:43,758][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (948/2436 atoms)
+[2026-12-26 18:16:43,817][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:16:46,475][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:16:46,536][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:16:52,525][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (945/2433 atoms)
+[2026-12-26 18:16:52,584][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:16:55,241][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:16:55,300][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:17:02,106][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (922/2410 atoms)
+[2026-12-26 18:17:02,164][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:17:04,792][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:17:04,851][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:17:10,802][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (932/2420 atoms)
+[2026-12-26 18:17:10,864][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:17:14,124][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:17:14,184][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:17:20,942][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (876/2364 atoms)
+[2026-12-26 18:17:20,998][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:17:23,597][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:17:23,657][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:17:29,669][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (918/2406 atoms)
+[2026-12-26 18:17:29,728][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:17:32,366][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:17:32,425][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:17:38,418][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (921/2409 atoms)
+[2026-12-26 18:17:38,476][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:17:41,108][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:17:41,167][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:17:47,161][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (916/2404 atoms)
+[2026-12-26 18:17:47,220][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:17:49,875][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:17:49,933][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:17:57,592][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (915/2403 atoms)
+[2026-12-26 18:17:57,649][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:18:00,512][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:18:00,571][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:18:06,567][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (925/2413 atoms)
+[2026-12-26 18:18:06,625][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:18:09,899][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:18:09,960][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:18:16,669][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (951/2439 atoms)
+[2026-12-26 18:18:16,728][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:18:20,028][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:18:20,086][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:18:27,706][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (897/2385 atoms)
+[2026-12-26 18:18:27,763][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:18:31,495][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:18:31,608][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:18:39,499][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (940/2428 atoms)
+[2026-12-26 18:18:39,610][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:18:43,361][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:18:43,419][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:18:49,409][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (892/2380 atoms)
+[2026-12-26 18:18:49,465][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:18:52,681][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:18:52,738][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:18:58,701][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (866/2354 atoms)
+[2026-12-26 18:18:58,757][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:19:01,338][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:19:01,395][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:19:08,782][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (871/2359 atoms)
+[2026-12-26 18:19:08,838][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:19:11,441][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:19:11,499][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:19:17,469][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (894/2382 atoms)
+[2026-12-26 18:19:17,526][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:19:20,145][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:19:20,202][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:19:26,176][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (884/2372 atoms)
+[2026-12-26 18:19:26,233][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:19:28,831][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:19:28,888][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:19:34,864][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (884/2372 atoms)
+[2026-12-26 18:19:34,921][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:19:37,527][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:19:37,585][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:19:43,561][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (893/2381 atoms)
+[2026-12-26 18:19:43,618][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:19:46,845][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:19:46,904][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:19:54,574][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (932/2420 atoms)
+[2026-12-26 18:19:54,657][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:19:57,891][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:19:57,953][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:20:05,904][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (969/2457 atoms)
+[2026-12-26 18:20:06,018][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:20:09,892][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:20:10,009][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:20:16,235][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (959/2447 atoms)
+[2026-12-26 18:20:16,349][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:20:19,548][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:20:19,659][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:20:25,834][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (916/2404 atoms)
+[2026-12-26 18:20:25,943][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:20:29,085][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:20:29,191][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:20:35,283][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (867/2355 atoms)
+[2026-12-26 18:20:35,387][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:20:38,462][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:20:38,576][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:20:44,724][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (939/2427 atoms)
+[2026-12-26 18:20:44,834][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:20:47,480][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:20:47,542][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:20:55,260][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (968/2456 atoms)
+[2026-12-26 18:20:55,320][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:20:58,628][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:20:58,687][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:05,159][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (918/2406 atoms)
+[2026-12-26 18:21:05,217][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:07,837][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:21:07,897][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:13,859][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (941/2429 atoms)
+[2026-12-26 18:21:13,918][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:16,563][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:21:16,621][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:22,563][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (898/2386 atoms)
+[2026-12-26 18:21:22,620][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:25,221][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:21:25,280][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:31,211][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (910/2398 atoms)
+[2026-12-26 18:21:31,269][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:33,874][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:21:33,934][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:39,870][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (932/2420 atoms)
+[2026-12-26 18:21:39,929][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:42,548][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:21:42,606][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:48,508][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (899/2387 atoms)
+[2026-12-26 18:21:48,565][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:51,152][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:21:51,210][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:57,102][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (886/2374 atoms)
+[2026-12-26 18:21:57,159][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:21:59,726][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:21:59,786][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:22:05,736][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (936/2424 atoms)
+[2026-12-26 18:22:05,795][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:22:08,423][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:22:08,482][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:22:14,434][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (925/2413 atoms)
+[2026-12-26 18:22:14,492][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:22:17,109][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:22:17,168][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:22:23,067][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (888/2376 atoms)
+[2026-12-26 18:22:23,124][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:22:25,699][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:22:25,760][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:22:31,727][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (935/2423 atoms)
+[2026-12-26 18:22:31,786][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:22:34,421][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:22:34,477][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:22:40,362][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (853/2341 atoms)
+[2026-12-26 18:22:40,417][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:22:42,974][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:22:43,034][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:22:48,988][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (934/2422 atoms)
+[2026-12-26 18:22:49,047][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:22:51,680][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:22:51,740][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:22:57,708][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (931/2419 atoms)
+[2026-12-26 18:22:57,767][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:23:00,410][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:23:00,470][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:23:08,170][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (942/2430 atoms)
+[2026-12-26 18:23:08,230][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:23:11,400][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:23:11,458][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:23:19,280][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (896/2384 atoms)
+[2026-12-26 18:23:19,387][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:23:22,830][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:23:22,944][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:23:29,129][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (946/2434 atoms)
+[2026-12-26 18:23:29,241][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:23:32,416][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:23:32,528][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:23:39,716][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (916/2404 atoms)
+[2026-12-26 18:23:39,825][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:23:43,027][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:23:43,136][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:23:49,272][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (885/2373 atoms)
+[2026-12-26 18:23:49,378][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:23:52,470][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:23:52,584][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:24:00,574][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (950/2438 atoms)
+[2026-12-26 18:24:00,686][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:24:03,348][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:24:03,407][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:24:09,334][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (884/2372 atoms)
+[2026-12-26 18:24:09,391][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:24:12,577][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:24:12,637][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:24:20,294][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (950/2438 atoms)
+[2026-12-26 18:24:20,354][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:24:23,016][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:24:23,074][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:24:29,008][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (880/2368 atoms)
+[2026-12-26 18:24:29,064][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:24:31,656][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:24:31,713][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:24:37,641][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (862/2350 atoms)
+[2026-12-26 18:24:37,697][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:24:40,852][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:24:40,911][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:24:48,513][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (899/2387 atoms)
+[2026-12-26 18:24:48,570][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:24:51,791][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:24:51,848][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:24:58,905][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (876/2364 atoms)
+[2026-12-26 18:24:58,961][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:25:02,172][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:25:02,232][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:25:09,551][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (945/2433 atoms)
+[2026-12-26 18:25:09,611][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:25:12,958][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:25:13,016][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:25:19,001][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (889/2377 atoms)
+[2026-12-26 18:25:19,058][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:25:22,255][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:25:22,315][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:25:29,987][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (934/2422 atoms)
+[2026-12-26 18:25:30,046][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:25:32,696][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:25:32,756][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:25:38,744][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (919/2407 atoms)
+[2026-12-26 18:25:38,802][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:25:41,429][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:25:41,487][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:25:47,478][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (897/2385 atoms)
+[2026-12-26 18:25:47,535][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:25:50,142][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:25:50,203][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:25:56,258][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (965/2453 atoms)
+[2026-12-26 18:25:56,319][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:25:59,027][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:25:59,085][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:26:05,085][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (890/2378 atoms)
+[2026-12-26 18:26:05,141][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:26:07,760][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:26:07,819][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:26:13,823][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (903/2391 atoms)
+[2026-12-26 18:26:13,881][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:26:16,517][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:26:16,577][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:26:22,565][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (929/2417 atoms)
+[2026-12-26 18:26:22,624][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:26:25,260][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:26:25,319][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:26:31,280][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (906/2394 atoms)
+[2026-12-26 18:26:31,339][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:26:34,560][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:26:34,617][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:26:42,014][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (891/2379 atoms)
+[2026-12-26 18:26:42,071][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:26:44,674][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:26:44,735][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:26:51,883][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (941/2429 atoms)
+[2026-12-26 18:26:51,942][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:26:54,602][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:26:54,662][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:00,649][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (903/2391 atoms)
+[2026-12-26 18:27:00,706][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:03,348][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:27:03,407][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:09,424][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (910/2398 atoms)
+[2026-12-26 18:27:09,482][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:12,150][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:27:12,208][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:18,199][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (890/2378 atoms)
+[2026-12-26 18:27:18,256][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:20,874][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:27:20,932][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:26,915][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (897/2385 atoms)
+[2026-12-26 18:27:26,972][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:29,600][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:27:29,659][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:35,667][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (909/2397 atoms)
+[2026-12-26 18:27:35,725][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:38,382][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:27:38,441][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:44,455][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (924/2412 atoms)
+[2026-12-26 18:27:44,514][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:47,155][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:27:47,215][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:53,235][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (921/2409 atoms)
+[2026-12-26 18:27:53,293][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:27:55,943][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:27:56,002][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:28:02,022][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (911/2399 atoms)
+[2026-12-26 18:28:02,080][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:28:04,770][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:28:04,830][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:28:11,030][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (933/2421 atoms)
+[2026-12-26 18:28:11,140][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:28:14,320][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:28:14,434][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:28:20,658][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (937/2425 atoms)
+[2026-12-26 18:28:20,768][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:28:24,553][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:28:24,671][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:28:30,917][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (962/2450 atoms)
+[2026-12-26 18:28:31,031][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:28:34,058][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:28:34,119][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:28:40,163][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (936/2424 atoms)
+[2026-12-26 18:28:40,222][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:28:42,883][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:28:42,945][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:28:48,994][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (947/2435 atoms)
+[2026-12-26 18:28:49,053][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:28:51,731][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:28:51,790][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:28:57,819][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (920/2408 atoms)
+[2026-12-26 18:28:57,877][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:00,538][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:29:00,597][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:06,613][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (911/2399 atoms)
+[2026-12-26 18:29:06,671][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:09,318][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:29:09,375][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:15,322][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (869/2357 atoms)
+[2026-12-26 18:29:15,378][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:18,545][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:29:18,603][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:24,619][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (900/2388 atoms)
+[2026-12-26 18:29:24,676][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:27,296][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:29:27,354][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:33,358][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (897/2385 atoms)
+[2026-12-26 18:29:33,415][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:36,091][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:29:36,152][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:42,203][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (978/2466 atoms)
+[2026-12-26 18:29:42,264][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:44,968][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:29:45,025][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:50,981][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (877/2365 atoms)
+[2026-12-26 18:29:51,037][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:53,667][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:29:53,726][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:29:59,711][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (902/2390 atoms)
+[2026-12-26 18:29:59,768][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:30:03,007][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:30:03,068][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:30:09,121][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (947/2435 atoms)
+[2026-12-26 18:30:09,181][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:30:11,850][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:30:11,908][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:30:17,910][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (897/2385 atoms)
+[2026-12-26 18:30:17,967][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:30:21,209][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:30:21,268][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:30:27,860][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (917/2405 atoms)
+[2026-12-26 18:30:27,918][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:30:31,155][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:30:31,213][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:30:38,289][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (920/2408 atoms)
+[2026-12-26 18:30:38,347][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:30:41,564][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:30:41,624][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:30:47,585][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (930/2418 atoms)
+[2026-12-26 18:30:47,644][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:30:50,283][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:30:50,343][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:30:56,313][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (923/2411 atoms)
+[2026-12-26 18:30:56,371][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:30:58,993][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:30:59,053][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:05,002][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (927/2415 atoms)
+[2026-12-26 18:31:05,061][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:07,697][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:31:07,756][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:13,704][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (907/2395 atoms)
+[2026-12-26 18:31:13,762][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:16,370][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:31:16,427][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:22,383][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (892/2380 atoms)
+[2026-12-26 18:31:22,440][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:25,031][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:31:25,089][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:31,041][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (894/2382 atoms)
+[2026-12-26 18:31:31,098][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:33,692][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:31:33,749][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:39,673][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (875/2363 atoms)
+[2026-12-26 18:31:39,729][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:42,295][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:31:42,352][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:48,350][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (885/2373 atoms)
+[2026-12-26 18:31:48,407][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:51,009][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:31:51,070][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:57,136][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (963/2451 atoms)
+[2026-12-26 18:31:57,196][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:31:59,895][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:31:59,955][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:32:05,951][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (918/2406 atoms)
+[2026-12-26 18:32:06,009][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:32:08,654][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:32:08,714][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:32:14,714][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (923/2411 atoms)
+[2026-12-26 18:32:14,772][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:32:17,415][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:32:17,474][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:32:23,470][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (899/2387 atoms)
+[2026-12-26 18:32:23,526][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:32:26,147][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:32:26,205][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:32:32,195][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (901/2389 atoms)
+[2026-12-26 18:32:32,252][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:32:35,481][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:32:35,539][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:32:43,211][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (904/2392 atoms)
+[2026-12-26 18:32:43,268][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:32:46,509][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:32:46,568][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:32:54,223][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (906/2394 atoms)
+[2026-12-26 18:32:54,280][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:32:57,506][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:32:57,563][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:33:03,750][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (867/2355 atoms)
+[2026-12-26 18:33:03,806][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:33:06,402][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:33:06,461][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:33:12,485][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (914/2402 atoms)
+[2026-12-26 18:33:12,542][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:33:15,191][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:33:15,251][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:33:21,297][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (934/2422 atoms)
+[2026-12-26 18:33:21,356][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:33:24,014][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:33:24,070][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:33:30,040][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (873/2361 atoms)
+[2026-12-26 18:33:30,096][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:33:32,711][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:33:32,773][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:33:38,875][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (987/2475 atoms)
+[2026-12-26 18:33:38,936][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:33:41,667][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:33:41,727][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:33:49,576][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (933/2421 atoms)
+[2026-12-26 18:33:49,657][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:33:52,822][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:33:52,931][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:34:00,714][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (892/2380 atoms)
+[2026-12-26 18:34:00,820][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:34:04,225][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:34:04,286][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:34:11,878][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (945/2433 atoms)
+[2026-12-26 18:34:11,938][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:34:14,601][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:34:14,659][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:34:20,613][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (891/2379 atoms)
+[2026-12-26 18:34:20,669][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:34:23,866][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-26 18:34:23,923][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)
+[2026-12-26 18:34:29,854][rfproteina.metrics.oracles.pre_oracle_transform][INFO] - [rank: 0] ApoOnly: kept chain 'H_1' (870/2358 atoms)
+[2026-12-26 18:34:29,910][rfproteina.metrics.oracles.af3_oracle][INFO] - [rank: 0] AF3 fold_batch: routing 1 designs via daemon at /tmp/af3_daemon_coq7e0r8/af3_daemon_rank0.sock (timeout=1.0h)

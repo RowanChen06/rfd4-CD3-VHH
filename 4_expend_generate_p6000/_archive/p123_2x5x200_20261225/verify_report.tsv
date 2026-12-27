@@ -1,0 +1,11 @@
+group	framework	task	expected	generated	missing	extra	empty	bad_cif	csv_rows	audit_unique	exit_code	status
+P123	h-NbBCII10	seed_43_rep0/seed_43	200	200	0	0	0	0	200	0	0	OK
+P123	h-NbBCII10	seed_43_rep0/seed_44	200	200	0	0	0	0	200	0	0	OK
+P123	h-NbBCII10	seed_43_rep0/seed_45	200	200	0	0	0	0	200	0	0	OK
+P123	h-NbBCII10	seed_43_rep0/seed_46	200	200	0	0	0	0	200	0	0	OK
+P123	h-NbBCII10	seed_43_rep0/seed_47	200	200	0	0	0	0	200	0	0	OK
+P123	h-NbBCII10	seed_45_rep4/seed_48	200	200	0	0	0	0	200	0	0	OK
+P123	h-NbBCII10	seed_45_rep4/seed_49	200	200	0	0	0	0	200	0	0	OK
+P123	h-NbBCII10	seed_45_rep4/seed_50	200	200	0	0	0	0	200	0	0	OK
+P123	h-NbBCII10	seed_45_rep4/seed_51	200	200	0	0	0	0	200	0	0	OK
+P123	h-NbBCII10	seed_45_rep4/seed_52	200	200	0	0	0	0	200	0	0	OK

@@ -1,0 +1,13 @@
+{
+  "mode": "P123",
+  "arm": "seed_43_rep0",
+  "smoke_elapsed_seconds": 88,
+  "smoke_rows": 2,
+  "seconds_per_design_single_gpu": 44.0,
+  "expected_designs": 1000,
+  "projected_gpu_hours": 12.22,
+  "projected_wall_hours": 1.53,
+  "gpu_hours_cap": 40.0,
+  "split_threshold": 32.0,
+  "decision": "SINGLE_PASS"
+}

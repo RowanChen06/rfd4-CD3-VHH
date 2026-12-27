@@ -1,0 +1,43 @@
+# Python / OS cruft
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.pid
+*.lock
+
+# Large raw / derived data intentionally NOT tracked in this repo.
+# See README.md, section "仓库范围与未纳入数据".
+0_campaign_ledger/artifacts/
+1_environment/cache/
+1_environment/msa_cache/
+1_environment/smoke/
+3_small_generate_eval/P12/
+3_small_generate_eval/P123/
+3_small_generate_eval/_h200_results_20261202_archive/
+3_small_generate_eval/runs/
+3_small_generate_eval_490/P12/
+3_small_generate_eval_490/P123/
+3_small_generate_eval_p6000/P12/
+3_small_generate_eval_p6000/P123/
+3_small_generate_eval_p6000/runs/
+4_expend_generate/scale/
+4_expend_generate/_archive/
+4_expend_generate/_probes/
+4_expend_generate/runs/
+4_expend_generate_p6000/P12/
+4_expend_generate_p6000/P123/
+4_expend_generate_p6000/runs/
+5_evaluation_aggregation/inputs/
+5_evaluation_aggregation/evaluation/
+5_evaluation_aggregation/smoke/
+5_evaluation_aggregation/inputs_smoke/
+5_evaluation_aggregation_p6000/evaluation/
+5_evaluation_aggregation_p6000/smoke/
+5_evaluation_aggregation_p6000/inputs_smoke/
+5_evaluation_aggregation_p6000/_probes/
+6_refine_eval/refine_inputs/
+6_refine_eval/refine_output/
+6_refine_eval/eval_inputs/
+6_refine_eval/eval_output/evaluation_samples/
+6_refine_eval/smoke/

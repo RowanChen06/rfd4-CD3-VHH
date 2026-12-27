@@ -1,0 +1,122 @@
+{
+  "batches": [
+    {
+      "batch": "b01",
+      "designs": 100,
+      "designs_indexed": 100,
+      "elapsed_seconds": 387.0,
+      "exit_code": "0",
+      "generated_cifs": 100,
+      "gpu_hours": 0.43,
+      "metric_rows": 800,
+      "rep_offset": 0,
+      "run_id": "run_scale_P12_ADI-98218_b01",
+      "seed": 42
+    },
+    {
+      "batch": "b02",
+      "designs": 100,
+      "designs_indexed": 100,
+      "elapsed_seconds": 392.0,
+      "exit_code": "0",
+      "generated_cifs": 100,
+      "gpu_hours": 0.4356,
+      "metric_rows": 800,
+      "rep_offset": 100,
+      "run_id": "run_scale_P12_ADI-98218_b02",
+      "seed": 46
+    },
+    {
+      "batch": "b03",
+      "designs": 100,
+      "designs_indexed": 100,
+      "elapsed_seconds": 391.0,
+      "exit_code": "0",
+      "generated_cifs": 100,
+      "gpu_hours": 0.4344,
+      "metric_rows": 800,
+      "rep_offset": 200,
+      "run_id": "run_scale_P12_ADI-98218_b03",
+      "seed": 50
+    },
+    {
+      "batch": "b04",
+      "designs": 100,
+      "designs_indexed": 100,
+      "elapsed_seconds": 387.0,
+      "exit_code": "0",
+      "generated_cifs": 100,
+      "gpu_hours": 0.43,
+      "metric_rows": 800,
+      "rep_offset": 300,
+      "run_id": "run_scale_P12_ADI-98218_b04",
+      "seed": 54
+    },
+    {
+      "batch": "b05",
+      "designs": 100,
+      "designs_indexed": 100,
+      "elapsed_seconds": 399.0,
+      "exit_code": "0",
+      "generated_cifs": 100,
+      "gpu_hours": 0.4433,
+      "metric_rows": 800,
+      "rep_offset": 400,
+      "run_id": "run_scale_P12_ADI-98218_b05",
+      "seed": 58
+    }
+  ],
+  "budget_gpu_hours": 6.0,
+  "budget_ok": true,
+  "coverage": {
+    "global_rep_max": 499,
+    "global_rep_min": 0,
+    "l0_exact_duplicate_sequences": 20,
+    "unique_designs": 500,
+    "unique_example_ids": 500,
+    "unique_sequence_sha256": 474,
+    "vhh_length_range": [
+      118,
+      118
+    ]
+  },
+  "evaluate_passers": "FORBIDDEN_UNTIL_EVALUATION_STAGE",
+  "generated_at": "2026-11-30T00:53:16+08:00",
+  "gpu_hours_total": 2.1733,
+  "ledger": {
+    "events_by_type": {
+      "design": 514,
+      "metrics": 570,
+      "oracle_evaluation": 28,
+      "oracle_prediction": 28,
+      "run_status": 19
+    },
+    "problems": [],
+    "reconcile_ok": true,
+    "scale_designs": 500,
+    "scale_metric_observations": 4000,
+    "total_designs": 514
+  },
+  "manifest": {
+    "path": "/home/usr001/CD3-VHH/4_expend_generate/scale/scale_manifest.tsv",
+    "rows": 500
+  },
+  "plan": {
+    "batch_size": 25,
+    "framework": "ADI-98218",
+    "gpus": "0,1,2,3",
+    "group": "P12",
+    "metrics_mode": "none",
+    "njobs": 4,
+    "total_designs": 500,
+    "version": "scale_plan_v1"
+  },
+  "unique_v1": {
+    "note": "L0 序列 sha256 诊断已计算；L1 95% 单连接簇需 AF3 评估后按 unique_v1 契约计算",
+    "status": "NOT_YET_COMPUTED"
+  },
+  "unique_v1_l0_table": {
+    "path": "/home/usr001/CD3-VHH/0_campaign_ledger/reports/unique_v1_l0_sequences.tsv",
+    "rows": 500
+  }
+}

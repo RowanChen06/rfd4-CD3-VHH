@@ -1,0 +1,1 @@
+rank	tm	cluster_id	n_members	n_passers	passer_rate	representative_design_id	rep_global_rep	rep_batch	rep_min_ipae_coi	rep_ptm_coi	rep_overall_plddt	passer_min_ipae_mean	passer_min_ipae_std	passer_rmsd_mean	passer_rmsd_std	tm0.7_max_shared	tm0.8_max_shared	tm0.95_max_shared	tm0.95_subclusters	stable	role

@@ -1,0 +1,120 @@
+[2026-12-26T19:11:30+08:00] 冒烟：mode=P12 arm=seed_44_rep0 2 设计 / GPU 0 / out=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/smoke/P12/ADI-98218_seed_10086/seed_44_rep0（CD3__ADI-98218_seed_10086__P12__s53_rep0_generated.cif CD3__ADI-98218_seed_10086__P12__s57_rep199_generated.cif）
+[audit] mode=P12 arm=seed_44_rep0 framework=ADI-98218_seed_10086 csv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/smoke/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_metrics/per_example_metrics.csv
+  INFO 本次期望行数来自 --expected=2（plan expected_designs=1000）
+  OK   行数 2 == 2
+  OK   example_id 唯一
+  OK   必需列齐全
+  OK   chain_of_interest 全为 H_1（异常 0 行）
+  OK   designed_structure_path 解析后唯一（重复 0）
+  OK   oracle_ppi.overall_plddt 非空率 100.0%
+  OK   oracle_ppi.ptm_coi 非空率 100.0%
+  OK   oracle_ppi.min_ipae_coi 非空率 100.0%
+  OK   refolded_backbone_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_backbone_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_apo_holo_rmsd.apo.rmsd 非空率 100.0%
+  OK   antibody.all_metrics_present==1 比例 100.0%
+  INFO antibody.pass 通过 0/2
+  OK   ppi.all_metrics_present==1 比例 100.0%
+  INFO ppi.pass 通过 0/2
+  OK   oracle_ppi.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_ppi.confidence_json_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.confidence_json_path 指向的文件全部存在（缺 0）
+  INFO 列基线（99 列）→ /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/expected_columns.txt
+  INFO 审计结果 → /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/smoke_gates.json
+AUDIT PASS
+{
+  "mode": "P12",
+  "arm": "seed_44_rep0",
+  "smoke_elapsed_seconds": 90,
+  "smoke_rows": 2,
+  "seconds_per_design_single_gpu": 45.0,
+  "expected_designs": 1000,
+  "projected_gpu_hours": 12.5,
+  "projected_wall_hours": 1.56,
+  "gpu_hours_cap": 40.0,
+  "split_threshold": 32.0,
+  "decision": "SINGLE_PASS"
+}
+[2026-12-26T19:13:00+08:00] 冒烟 PASS（详见 /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/smoke_timing.json）
+[2026-12-26T19:13:00+08:00] 冒烟：mode=P123 arm=seed_43_rep0 2 设计 / GPU 0 / out=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/smoke/P123/h-NbBCII10/seed_43_rep0（CD3__h-NbBCII10__P123__s43_rep0_generated.cif CD3__h-NbBCII10__P123__s47_rep199_generated.cif）
+[audit] mode=P123 arm=seed_43_rep0 framework=h-NbBCII10 csv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/smoke/P123/h-NbBCII10/seed_43_rep0/evaluation_metrics/per_example_metrics.csv
+  INFO 本次期望行数来自 --expected=2（plan expected_designs=1000）
+  OK   行数 2 == 2
+  OK   example_id 唯一
+  OK   必需列齐全
+  OK   chain_of_interest 全为 H_1（异常 0 行）
+  OK   designed_structure_path 解析后唯一（重复 0）
+  OK   oracle_ppi.overall_plddt 非空率 100.0%
+  OK   oracle_ppi.ptm_coi 非空率 100.0%
+  OK   oracle_ppi.min_ipae_coi 非空率 100.0%
+  OK   refolded_backbone_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_backbone_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_apo_holo_rmsd.apo.rmsd 非空率 100.0%
+  OK   antibody.all_metrics_present==1 比例 100.0%
+  INFO antibody.pass 通过 0/2
+  OK   ppi.all_metrics_present==1 比例 100.0%
+  INFO ppi.pass 通过 0/2
+  OK   oracle_ppi.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_ppi.confidence_json_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.confidence_json_path 指向的文件全部存在（缺 0）
+  INFO 列基线（99 列）→ /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/expected_columns.txt
+  INFO 审计结果 → /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/smoke_gates.json
+AUDIT PASS
+{
+  "mode": "P123",
+  "arm": "seed_43_rep0",
+  "smoke_elapsed_seconds": 88,
+  "smoke_rows": 2,
+  "seconds_per_design_single_gpu": 44.0,
+  "expected_designs": 1000,
+  "projected_gpu_hours": 12.22,
+  "projected_wall_hours": 1.53,
+  "gpu_hours_cap": 40.0,
+  "split_threshold": 32.0,
+  "decision": "SINGLE_PASS"
+}
+[2026-12-26T19:14:29+08:00] 冒烟 PASS（详见 /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/smoke_timing.json）
+[2026-12-26T19:14:29+08:00] 冒烟：mode=P123 arm=seed_45_rep4 2 设计 / GPU 0 / out=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/smoke/P123/h-NbBCII10/seed_45_rep4（CD3__h-NbBCII10__P123__s48_rep0_generated.cif CD3__h-NbBCII10__P123__s52_rep199_generated.cif）
+[audit] mode=P123 arm=seed_45_rep4 framework=h-NbBCII10 csv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/smoke/P123/h-NbBCII10/seed_45_rep4/evaluation_metrics/per_example_metrics.csv
+  INFO 本次期望行数来自 --expected=2（plan expected_designs=1000）
+  OK   行数 2 == 2
+  OK   example_id 唯一
+  OK   必需列齐全
+  OK   chain_of_interest 全为 H_1（异常 0 行）
+  OK   designed_structure_path 解析后唯一（重复 0）
+  OK   oracle_ppi.overall_plddt 非空率 100.0%
+  OK   oracle_ppi.ptm_coi 非空率 100.0%
+  OK   oracle_ppi.min_ipae_coi 非空率 100.0%
+  OK   refolded_backbone_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_backbone_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_apo_holo_rmsd.apo.rmsd 非空率 100.0%
+  OK   antibody.all_metrics_present==1 比例 100.0%
+  INFO antibody.pass 通过 0/2
+  OK   ppi.all_metrics_present==1 比例 100.0%
+  INFO ppi.pass 通过 0/2
+  OK   oracle_ppi.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_ppi.confidence_json_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.confidence_json_path 指向的文件全部存在（缺 0）
+  INFO 列基线（99 列）→ /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/expected_columns.txt
+  INFO 审计结果 → /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/smoke_gates.json
+AUDIT PASS
+{
+  "mode": "P123",
+  "arm": "seed_45_rep4",
+  "smoke_elapsed_seconds": 87,
+  "smoke_rows": 2,
+  "seconds_per_design_single_gpu": 43.5,
+  "expected_designs": 1000,
+  "projected_gpu_hours": 12.08,
+  "projected_wall_hours": 1.51,
+  "gpu_hours_cap": 40.0,
+  "split_threshold": 32.0,
+  "decision": "SINGLE_PASS"
+}
+[2026-12-26T19:15:57+08:00] 冒烟 PASS（详见 /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/smoke_timing.json）

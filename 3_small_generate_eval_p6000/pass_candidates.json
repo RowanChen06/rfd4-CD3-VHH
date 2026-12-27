@@ -1,0 +1,7 @@
+{
+  "inputs": [
+    "/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P12/ADI-98218_seed_10086/seed_44/inference_samples/CD3__ADI-98218_seed_10086__P12_rep0/CD3__ADI-98218_seed_10086__P12_rep0_generated.cif",
+    "/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/h-NbBCII10/seed_43/inference_samples/CD3__h-NbBCII10__P123_rep0/CD3__h-NbBCII10__P123_rep0_generated.cif",
+    "/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/h-NbBCII10/seed_45/inference_samples/CD3__h-NbBCII10__P123_rep4/CD3__h-NbBCII10__P123_rep4_generated.cif"
+  ]
+}

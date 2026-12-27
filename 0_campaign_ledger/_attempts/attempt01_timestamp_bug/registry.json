@@ -1,0 +1,419 @@
+{
+  "arms": {
+    "P12/60E11": {
+      "config_id": "config_P12_60E11",
+      "design_id": "design_P12_60E11_rep01",
+      "evaluations": {
+        "apo": "eval_P12_60E11_af3apo",
+        "on-target": "eval_P12_60E11_af3ppi"
+      },
+      "input_id": "input_P12_60E11",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/60E11/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/60E11/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/60E11/inference_samples/CD3__60E11__P12/CD3__60E11__P12_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/60E11/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/60E11/CD3__60E11__P12.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/60E11/CD3__60E11__P12.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/60E11/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P12_60E11.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/60E11",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/60E11/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/60E11/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/60E11/inference_samples/CD3__60E11__P12"
+      },
+      "predictions": {
+        "apo": "pred_P12_60E11_af3apo_01",
+        "on-target": "pred_P12_60E11_af3ppi_01"
+      },
+      "run_id": "run_pilot_P12_60E11"
+    },
+    "P12/ADI-98218": {
+      "config_id": "config_P12_ADI-98218",
+      "design_id": "design_P12_ADI-98218_rep01",
+      "evaluations": {
+        "apo": "eval_P12_ADI-98218_af3apo",
+        "on-target": "eval_P12_ADI-98218_af3ppi"
+      },
+      "input_id": "input_P12_ADI-98218",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98218/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98218/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98218/inference_samples/CD3__ADI-98218__P12/CD3__ADI-98218__P12_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98218/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218/CD3__ADI-98218__P12.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218/CD3__ADI-98218__P12.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98218/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P12_ADI-98218.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98218",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98218/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98218/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98218/inference_samples/CD3__ADI-98218__P12"
+      },
+      "predictions": {
+        "apo": "pred_P12_ADI-98218_af3apo_01",
+        "on-target": "pred_P12_ADI-98218_af3ppi_01"
+      },
+      "run_id": "run_pilot_P12_ADI-98218"
+    },
+    "P12/ADI-98226": {
+      "config_id": "config_P12_ADI-98226",
+      "design_id": "design_P12_ADI-98226_rep01",
+      "evaluations": {
+        "apo": "eval_P12_ADI-98226_af3apo",
+        "on-target": "eval_P12_ADI-98226_af3ppi"
+      },
+      "input_id": "input_P12_ADI-98226",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98226/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98226/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98226/inference_samples/CD3__ADI-98226__P12/CD3__ADI-98226__P12_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98226/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98226/CD3__ADI-98226__P12.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98226/CD3__ADI-98226__P12.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98226/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P12_ADI-98226.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98226",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98226/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98226/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ADI-98226/inference_samples/CD3__ADI-98226__P12"
+      },
+      "predictions": {
+        "apo": "pred_P12_ADI-98226_af3apo_01",
+        "on-target": "pred_P12_ADI-98226_af3ppi_01"
+      },
+      "run_id": "run_pilot_P12_ADI-98226"
+    },
+    "P12/caplacizumab": {
+      "config_id": "config_P12_caplacizumab",
+      "design_id": "design_P12_caplacizumab_rep01",
+      "evaluations": {
+        "apo": "eval_P12_caplacizumab_af3apo",
+        "on-target": "eval_P12_caplacizumab_af3ppi"
+      },
+      "input_id": "input_P12_caplacizumab",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/caplacizumab/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/caplacizumab/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/caplacizumab/inference_samples/CD3__caplacizumab__P12/CD3__caplacizumab__P12_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/caplacizumab/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/caplacizumab/CD3__caplacizumab__P12.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/caplacizumab/CD3__caplacizumab__P12.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/caplacizumab/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P12_caplacizumab.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/caplacizumab",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/caplacizumab/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/caplacizumab/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/caplacizumab/inference_samples/CD3__caplacizumab__P12"
+      },
+      "predictions": {
+        "apo": "pred_P12_caplacizumab_af3apo_01",
+        "on-target": "pred_P12_caplacizumab_af3ppi_01"
+      },
+      "run_id": "run_pilot_P12_caplacizumab"
+    },
+    "P12/h-NbBCII10": {
+      "config_id": "config_P12_h-NbBCII10",
+      "design_id": "design_P12_h-NbBCII10_rep01",
+      "evaluations": {
+        "apo": "eval_P12_h-NbBCII10_af3apo",
+        "on-target": "eval_P12_h-NbBCII10_af3ppi"
+      },
+      "input_id": "input_P12_h-NbBCII10",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/h-NbBCII10/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/h-NbBCII10/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/h-NbBCII10/inference_samples/CD3__h-NbBCII10__P12/CD3__h-NbBCII10__P12_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/h-NbBCII10/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/h-NbBCII10/CD3__h-NbBCII10__P12.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/h-NbBCII10/CD3__h-NbBCII10__P12.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/h-NbBCII10/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P12_h-NbBCII10.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/h-NbBCII10",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/h-NbBCII10/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/h-NbBCII10/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/h-NbBCII10/inference_samples/CD3__h-NbBCII10__P12"
+      },
+      "predictions": {
+        "apo": "pred_P12_h-NbBCII10_af3apo_01",
+        "on-target": "pred_P12_h-NbBCII10_af3ppi_01"
+      },
+      "run_id": "run_pilot_P12_h-NbBCII10"
+    },
+    "P12/ozoralizumab": {
+      "config_id": "config_P12_ozoralizumab",
+      "design_id": "design_P12_ozoralizumab_rep01",
+      "evaluations": {
+        "apo": "eval_P12_ozoralizumab_af3apo",
+        "on-target": "eval_P12_ozoralizumab_af3ppi"
+      },
+      "input_id": "input_P12_ozoralizumab",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ozoralizumab/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ozoralizumab/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ozoralizumab/inference_samples/CD3__ozoralizumab__P12/CD3__ozoralizumab__P12_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ozoralizumab/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ozoralizumab/CD3__ozoralizumab__P12.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ozoralizumab/CD3__ozoralizumab__P12.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ozoralizumab/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P12_ozoralizumab.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ozoralizumab",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ozoralizumab/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ozoralizumab/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/ozoralizumab/inference_samples/CD3__ozoralizumab__P12"
+      },
+      "predictions": {
+        "apo": "pred_P12_ozoralizumab_af3apo_01",
+        "on-target": "pred_P12_ozoralizumab_af3ppi_01"
+      },
+      "run_id": "run_pilot_P12_ozoralizumab"
+    },
+    "P12/vobarilizumab": {
+      "config_id": "config_P12_vobarilizumab",
+      "design_id": "design_P12_vobarilizumab_rep01",
+      "evaluations": {
+        "apo": "eval_P12_vobarilizumab_af3apo",
+        "on-target": "eval_P12_vobarilizumab_af3ppi"
+      },
+      "input_id": "input_P12_vobarilizumab",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/vobarilizumab/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/vobarilizumab/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/vobarilizumab/inference_samples/CD3__vobarilizumab__P12/CD3__vobarilizumab__P12_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/vobarilizumab/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/vobarilizumab/CD3__vobarilizumab__P12.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/vobarilizumab/CD3__vobarilizumab__P12.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/vobarilizumab/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P12_vobarilizumab.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/vobarilizumab",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/vobarilizumab/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/vobarilizumab/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P12/vobarilizumab/inference_samples/CD3__vobarilizumab__P12"
+      },
+      "predictions": {
+        "apo": "pred_P12_vobarilizumab_af3apo_01",
+        "on-target": "pred_P12_vobarilizumab_af3ppi_01"
+      },
+      "run_id": "run_pilot_P12_vobarilizumab"
+    },
+    "P123/60E11": {
+      "config_id": "config_P123_60E11",
+      "design_id": "design_P123_60E11_rep01",
+      "evaluations": {
+        "apo": "eval_P123_60E11_af3apo",
+        "on-target": "eval_P123_60E11_af3ppi"
+      },
+      "input_id": "input_P123_60E11",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/60E11/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/60E11/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/60E11/inference_samples/CD3__60E11__P123/CD3__60E11__P123_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/60E11/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/60E11/CD3__60E11__P123.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/60E11/CD3__60E11__P123.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/60E11/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P123_60E11.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/60E11",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/60E11/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/60E11/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/60E11/inference_samples/CD3__60E11__P123"
+      },
+      "predictions": {
+        "apo": "pred_P123_60E11_af3apo_01",
+        "on-target": "pred_P123_60E11_af3ppi_01"
+      },
+      "run_id": "run_pilot_P123_60E11"
+    },
+    "P123/ADI-98218": {
+      "config_id": "config_P123_ADI-98218",
+      "design_id": "design_P123_ADI-98218_rep01",
+      "evaluations": {
+        "apo": "eval_P123_ADI-98218_af3apo",
+        "on-target": "eval_P123_ADI-98218_af3ppi"
+      },
+      "input_id": "input_P123_ADI-98218",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98218/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98218/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98218/inference_samples/CD3__ADI-98218__P123/CD3__ADI-98218__P123_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98218/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98218/CD3__ADI-98218__P123.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98218/CD3__ADI-98218__P123.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98218/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P123_ADI-98218.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98218",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98218/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98218/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98218/inference_samples/CD3__ADI-98218__P123"
+      },
+      "predictions": {
+        "apo": "pred_P123_ADI-98218_af3apo_01",
+        "on-target": "pred_P123_ADI-98218_af3ppi_01"
+      },
+      "run_id": "run_pilot_P123_ADI-98218"
+    },
+    "P123/ADI-98226": {
+      "config_id": "config_P123_ADI-98226",
+      "design_id": "design_P123_ADI-98226_rep01",
+      "evaluations": {
+        "apo": "eval_P123_ADI-98226_af3apo",
+        "on-target": "eval_P123_ADI-98226_af3ppi"
+      },
+      "input_id": "input_P123_ADI-98226",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98226/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98226/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98226/inference_samples/CD3__ADI-98226__P123/CD3__ADI-98226__P123_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98226/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98226/CD3__ADI-98226__P123.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98226/CD3__ADI-98226__P123.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98226/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P123_ADI-98226.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98226",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98226/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98226/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98226/inference_samples/CD3__ADI-98226__P123"
+      },
+      "predictions": {
+        "apo": "pred_P123_ADI-98226_af3apo_01",
+        "on-target": "pred_P123_ADI-98226_af3ppi_01"
+      },
+      "run_id": "run_pilot_P123_ADI-98226"
+    },
+    "P123/caplacizumab": {
+      "config_id": "config_P123_caplacizumab",
+      "design_id": "design_P123_caplacizumab_rep01",
+      "evaluations": {
+        "apo": "eval_P123_caplacizumab_af3apo",
+        "on-target": "eval_P123_caplacizumab_af3ppi"
+      },
+      "input_id": "input_P123_caplacizumab",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/caplacizumab/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/caplacizumab/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/caplacizumab/inference_samples/CD3__caplacizumab__P123/CD3__caplacizumab__P123_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/caplacizumab/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/caplacizumab/CD3__caplacizumab__P123.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/caplacizumab/CD3__caplacizumab__P123.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/caplacizumab/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P123_caplacizumab.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/caplacizumab",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/caplacizumab/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/caplacizumab/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/caplacizumab/inference_samples/CD3__caplacizumab__P123"
+      },
+      "predictions": {
+        "apo": "pred_P123_caplacizumab_af3apo_01",
+        "on-target": "pred_P123_caplacizumab_af3ppi_01"
+      },
+      "run_id": "run_pilot_P123_caplacizumab"
+    },
+    "P123/h-NbBCII10": {
+      "config_id": "config_P123_h-NbBCII10",
+      "design_id": "design_P123_h-NbBCII10_rep01",
+      "evaluations": {
+        "apo": "eval_P123_h-NbBCII10_af3apo",
+        "on-target": "eval_P123_h-NbBCII10_af3ppi"
+      },
+      "input_id": "input_P123_h-NbBCII10",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/h-NbBCII10/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/h-NbBCII10/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/h-NbBCII10/inference_samples/CD3__h-NbBCII10__P123/CD3__h-NbBCII10__P123_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/h-NbBCII10/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/h-NbBCII10/CD3__h-NbBCII10__P123.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/h-NbBCII10/CD3__h-NbBCII10__P123.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/h-NbBCII10/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P123_h-NbBCII10.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/h-NbBCII10",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/h-NbBCII10/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/h-NbBCII10/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/h-NbBCII10/inference_samples/CD3__h-NbBCII10__P123"
+      },
+      "predictions": {
+        "apo": "pred_P123_h-NbBCII10_af3apo_01",
+        "on-target": "pred_P123_h-NbBCII10_af3ppi_01"
+      },
+      "run_id": "run_pilot_P123_h-NbBCII10"
+    },
+    "P123/ozoralizumab": {
+      "config_id": "config_P123_ozoralizumab",
+      "design_id": "design_P123_ozoralizumab_rep01",
+      "evaluations": {
+        "apo": "eval_P123_ozoralizumab_af3apo",
+        "on-target": "eval_P123_ozoralizumab_af3ppi"
+      },
+      "input_id": "input_P123_ozoralizumab",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ozoralizumab/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ozoralizumab/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ozoralizumab/inference_samples/CD3__ozoralizumab__P123/CD3__ozoralizumab__P123_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ozoralizumab/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/ozoralizumab/CD3__ozoralizumab__P123.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/ozoralizumab/CD3__ozoralizumab__P123.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ozoralizumab/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P123_ozoralizumab.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ozoralizumab",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ozoralizumab/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ozoralizumab/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/ozoralizumab/inference_samples/CD3__ozoralizumab__P123"
+      },
+      "predictions": {
+        "apo": "pred_P123_ozoralizumab_af3apo_01",
+        "on-target": "pred_P123_ozoralizumab_af3ppi_01"
+      },
+      "run_id": "run_pilot_P123_ozoralizumab"
+    },
+    "P123/vobarilizumab": {
+      "config_id": "config_P123_vobarilizumab",
+      "design_id": "design_P123_vobarilizumab_rep01",
+      "evaluations": {
+        "apo": "eval_P123_vobarilizumab_af3apo",
+        "on-target": "eval_P123_vobarilizumab_af3ppi"
+      },
+      "input_id": "input_P123_vobarilizumab",
+      "paths": {
+        "aggregated_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/vobarilizumab/inference_metrics/aggregated_metrics.csv",
+        "generate_log": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/vobarilizumab/generate.log",
+        "generated_cif": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/vobarilizumab/inference_samples/CD3__vobarilizumab__P123/CD3__vobarilizumab__P123_generated.cif",
+        "hotspot_sampling": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/vobarilizumab/hotspot_sampling.jsonl",
+        "input_cif": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/vobarilizumab/CD3__vobarilizumab__P123.cif",
+        "input_sidecar": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P123/vobarilizumab/CD3__vobarilizumab__P123.json",
+        "metrics_csv": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/vobarilizumab/inference_metrics/per_example_metrics.csv",
+        "resolved_config": "/home/usr001/CD3-VHH/3_small_generate_eval/_logs/config/P123_vobarilizumab.yaml",
+        "run_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/vobarilizumab",
+        "run_info": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/vobarilizumab/run_info.txt",
+        "run_status": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/vobarilizumab/run_status.tsv",
+        "sample_dir": "/home/usr001/CD3-VHH/3_small_generate_eval/P123/vobarilizumab/inference_samples/CD3__vobarilizumab__P123"
+      },
+      "predictions": {
+        "apo": "pred_P123_vobarilizumab_af3apo_01",
+        "on-target": "pred_P123_vobarilizumab_af3ppi_01"
+      },
+      "run_id": "run_pilot_P123_vobarilizumab"
+    }
+  },
+  "campaign_id": "campaign_cd3vhh_vhh_v1",
+  "criteria": {
+    "primary": "cd3vhh-antibody-v1",
+    "secondary": "cd3vhh-ppi-v1"
+  },
+  "database": "/home/usr001/CD3-VHH/0_campaign_ledger/campaign.sqlite",
+  "documents": {
+    "annotated_cif_prepare_script": "artifact_d6b1ff0232aa4ed1",
+    "annotated_cif_prepare_summary": "artifact_65b0110ed00d4fc7",
+    "campaign_definition": "artifact_b0e863474c6f4fde",
+    "criteria_antibody_v1": "artifact_60cf26ab62cc42e0",
+    "criteria_ppi_v1": "artifact_1fd084ce881446b1",
+    "environment_entry": "artifact_c4ad7c58b7e146d8",
+    "official_pass_criteria_yaml": "artifact_2e69fd676ce947bf",
+    "pilot_launcher": "artifact_791910158dbb4e78",
+    "pilot_summarizer": "artifact_08dd748136254b3c",
+    "pipeline_document": "artifact_17bc4d904e324713",
+    "project_design_spec": "artifact_2a22fe10cc554bbc",
+    "validation_report_P12": "artifact_74549e974c0b4600",
+    "validation_report_P123": "artifact_e90d2bcaae224451"
+  },
+  "generated_by": "campaign_init.py",
+  "ledger_status": "reused"
+}

@@ -1,0 +1,486 @@
+nohup: ignoring input
+
+=============== [STEP 0/6] 约束与前置条件自检 ===============
+  [ OK ] 仓库根: /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main
+  [ OK ] GPU 白名单已固定: CUDA_VISIBLE_DEVICES=0,1,2,3（4-7 不可见）
+  [info] 目标分区剩余空间: 62 GB
+  [ OK ] 磁盘余量满足 .venv 安装需求
+  [info] GPU 0, NVIDIA H200 NVL, 143771 MiB
+  [info] GPU 1, NVIDIA H200 NVL, 143771 MiB
+  [info] GPU 2, NVIDIA H200 NVL, 143771 MiB
+  [info] GPU 3, NVIDIA H200 NVL, 143771 MiB
+  [ OK ] 白名单内 GPU 数量: 4
+  [info] uv: uv 0.13.10 (x86_64-unknown-linux-gnu)
+
+=============== [STEP 1/6] 写入运行时配置 /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.env.local ===============
+  [ OK ] 已创建 .env.local
+  [info] DATA_PATH=/home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/data_path
+  [info] HF_ENDPOINT=https://hf-mirror.com
+  [info] HF_HOME=/home/usr001/tools/rfd4proteina003/install/hf_cache
+
+=============== [STEP 2/6] make setup（uv/Python 3.12 环境 + AtomWorks + 已发布权重） ===============
+  [info] 日志: /home/usr001/CD3-VHH/1_environment/logs/make_setup_20261129_182442.log
+bash setup.sh
+Keeping existing .env.local/.env settings.
+>>> uv already installed: uv 0.13.10 (x86_64-unknown-linux-gnu)
+>>> Creating .venv with Python (>=3.12,<=3.12.10)...
+Python >=3.12, <=3.12.10 is already installed
+Using CPython 3.12.10
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate
+Resolved 1 package in 1.92s
+Downloading uv (16.4MiB)
+ Downloaded uv
+Prepared 1 package in 248ms
+Installed 1 package in 138ms
+ + uv==0.13.4
+>>> Created custom metrics config at configs/metrics/custom_metrics/all_custom_metrics.yaml.
+>>> Installing dependencies...
+Resolved 209 packages in 28.54s
+   Building rfd4-proteina @ file:///home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main
+Downloading tokenizers (3.2MiB)
+Downloading nvidia-nvshmem-cu13 (57.6MiB)
+Downloading nvidia-cublas (386.1MiB)
+Downloading grpcio (7.0MiB)
+Downloading tmol (16.3MiB)
+Downloading nvidia-cudnn-cu13 (527.5MiB)
+Downloading ray (70.8MiB)
+Downloading pygments (1.2MiB)
+Downloading nvidia-nvjitlink (44.5MiB)
+Downloading anarcii (16.7MiB)
+Downloading virtualenv (5.5MiB)
+ Downloaded tokenizers
+Downloading pillow (6.8MiB)
+Downloading biotite (54.5MiB)
+Downloading pyarrow (52.5MiB)
+Downloading nvidia-nccl-cu13 (206.0MiB)
+Downloading bionemo-ir (55.2MiB)
+Downloading scikit-learn (8.7MiB)
+Downloading scipy (33.7MiB)
+Downloading tmol-ops-cu13 (51.6MiB)
+Downloading sympy (6.0MiB)
+Downloading beartype (1.5MiB)
+Downloading py-spy (2.8MiB)
+Downloading kiwisolver (1.4MiB)
+ Downloaded pygments
+Downloading cuda-core (6.3MiB)
+Downloading cytoolz (3.0MiB)
+ Downloaded beartype
+ Downloaded grpcio
+ Downloaded kiwisolver
+Downloading apache-tvm-ffi (3.4MiB)
+Downloading numpy (15.0MiB)
+Downloading nvidia-curand (57.2MiB)
+Downloading networkx (2.0MiB)
+Downloading nvidia-cuda-cupti (11.4MiB)
+Downloading cuda-bindings (8.0MiB)
+Downloading rdkit (35.0MiB)
+ Downloaded virtualenv
+Downloading zstandard (5.3MiB)
+Downloading biotraj (2.1MiB)
+Downloading fonttools (6.4MiB)
+Downloading transformers (12.9MiB)
+Downloading torch (533.3MiB)
+ Downloaded py-spy
+Downloading numba (3.7MiB)
+ Downloaded networkx
+Downloading pandas (11.8MiB)
+Downloading wandb (19.9MiB)
+Downloading nvidia-cufft (208.1MiB)
+Downloading cython (3.3MiB)
+ Downloaded cytoolz
+ Downloaded apache-tvm-ffi
+ Downloaded sympy
+ Downloaded pillow
+ Downloaded biotraj
+Downloading pydantic-core (2.2MiB)
+Downloading nvidia-cutlass-dsl-libs-base (71.1MiB)
+Downloading nvidia-cusolver (217.4MiB)
+ Downloaded zstandard
+Downloading gemmi (2.8MiB)
+ Downloaded numba
+ Downloaded scikit-learn
+ Downloaded cuda-core
+ Downloaded cython
+ Downloaded pydantic-core
+Downloading uvloop (4.5MiB)
+ Downloaded tmol
+ Downloaded fonttools
+Downloading hf-xet (4.1MiB)
+ Downloaded gemmi
+ Downloaded cuda-bindings
+   Building antlr4-python3-runtime==4.9.3
+Downloading nvidia-cufile (1.3MiB)
+Downloading botocore (16.1MiB)
+Downloading cuequivariance-ops-torch-cu13 (27.2MiB)
+Downloading nvidia-cuda-nvrtc (44.8MiB)
+Downloading nvidia-cusparselt-cu13 (162.3MiB)
+ Downloaded uvloop
+ Downloaded anarcii
+Downloading biopython (3.1MiB)
+Downloading triton (235.4MiB)
+Downloading aiohttp (1.8MiB)
+      Built antlr4-python3-runtime==4.9.3
+Downloading matplotlib (9.4MiB)
+ Downloaded hf-xet
+ Downloaded nvidia-cufile
+Downloading nvidia-cusparse (144.0MiB)
+Downloading openbabel-wheel (15.3MiB)
+Downloading nvidia-cuda-runtime (2.2MiB)
+ Downloaded pandas
+ Downloaded aiohttp
+Downloading cryptography (4.5MiB)
+ Downloaded biopython
+Downloading llvmlite (56.9MiB)
+Downloading cuequivariance-ops-cu13 (42.9MiB)
+ Downloaded nvidia-cuda-runtime
+ Downloaded transformers
+ Downloaded cryptography
+ Downloaded wandb
+ Downloaded matplotlib
+ Downloaded botocore
+ Downloaded nvidia-cuda-cupti
+ Downloaded numpy
+ Downloaded openbabel-wheel
+ Downloaded scipy
+ Downloaded rdkit
+ Downloaded cuequivariance-ops-torch-cu13
+ Downloaded tmol-ops-cu13
+ Downloaded nvidia-nvshmem-cu13
+ Downloaded pyarrow
+ Downloaded bionemo-ir
+ Downloaded nvidia-curand
+ Downloaded nvidia-nvjitlink
+ Downloaded nvidia-cuda-nvrtc
+ Downloaded cuequivariance-ops-cu13
+ Downloaded ray
+ Downloaded biotite
+      Built rfd4-proteina @ file:///home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main
+ Downloaded nvidia-cutlass-dsl-libs-base
+ Downloaded llvmlite
+ Downloaded nvidia-cusparse
+ Downloaded nvidia-cusparselt-cu13
+ Downloaded nvidia-nccl-cu13
+ Downloaded nvidia-cufft
+ Downloaded nvidia-cusolver
+ Downloaded nvidia-cublas
+ Downloaded nvidia-cudnn-cu13
+ Downloaded triton
+ Downloaded torch
+Prepared 208 packages in 1m 23s
+Installed 209 packages in 2.25s
+ + accelerate==1.16.0
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiohttp-cors==0.8.1
+ + aiosignal==1.4.0
+ + anarcii==2.0.8
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + antlr4-python3-runtime==4.9.3
+ + anyio==4.16.0
+ + apache-tvm-ffi==0.1.16
+ + assertpy==2.36.1
+ + astor==0.8.1
+ + atomworks==3.0.4
+ + attrs==26.1.0
+ + attrs-strict==1.0.1
+ + beartype==0.23.1
+ + bionemo-ir==0.2.2
+ + biopython==1.88
+ + biotite==1.6.0
+ + biotraj==1.2.2
+ + boto3==1.44.13
+ + botocore==1.44.13
+ + cattrs==26.2.1
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cloudpickle==3.1.3
+ + colorful==0.5.8
+ + contourpy==1.4.0
+ + cryptography==50.0.2
+ + cuda-bindings==13.5.0
+ + cuda-core==1.2.2
+ + cuda-pathfinder==1.9.1
+ + cuda-python==13.5.0
+ + cuda-toolkit==13.2.2
+ + cuequivariance==0.13.0
+ + cuequivariance-ops-cu13==0.13.0
+ + cuequivariance-ops-torch-cu13==0.13.0
+ + cuequivariance-torch==0.13.0
+ + cwevals==0.0.1b3
+ + cycler==0.12.1
+ + cython==3.3.2
+ + cytoolz==1.2.0
+ + decorator==5.3.2
+ + distlib==0.4.4
+ + distro==1.9.0
+ + einops==0.8.2
+ + environs==11.2.1
+ + fastapi==0.165.0
+ + filelock==3.32.7
+ + fire==0.7.1
+ + flexcache==0.3
+ + flexparser==0.4
+ + fonttools==4.69.1
+ + frozendict==2.5.1
+ + frozenlist==1.8.0
+ + fsspec==2026.9.0
+ + gemmi==0.7.5
+ + google-api-core==2.44.0
+ + google-auth==2.63.1
+ + googleapis-common-protos==1.76.0
+ + grpcio==1.85.4
+ + h11==0.16.0
+ + hf-xet==1.8.0
+ + httpcore==1.0.9
+ + httptools==0.9.0
+ + httpx==0.29.0
+ + huggingface-hub==1.33.0
+ + hydra-core==1.3.8
+ + idna==3.20
+ + ihm==2.13
+ + jaxtyping==0.3.11
+ + jinja2==3.1.6
+ + jmespath==1.1.0
+ + joblib==1.6.0
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + kalign-python==3.6.0
+ + kiwisolver==1.5.1
+ + lightning==2.6.6
+ + lightning-utilities==0.15.3
+ + llvmlite==0.50.0
+ + loguru==0.8.0
+ + lru-dict==1.4.1
+ + markdown-it-py==4.3.0
+ + markupsafe==3.0.4
+ + marshmallow==4.4.0
+ + matplotlib==3.11.2
+ + mdurl==0.1.2
+ + mmh3==5.3.1
+ + modelcif==1.6
+ + mpmath==1.3.0
+ + msgpack==1.2.4
+ + multidict==7.2.1
+ + mypy-extensions==1.2.0
+ + narwhals==2.29.0
+ + networkx==3.7
+ + numba==0.68.1
+ + numpy==2.5.5
+ + nvidia-cublas==13.4.1.3
+ + nvidia-cuda-cupti==13.2.86
+ + nvidia-cuda-nvrtc==13.2.86
+ + nvidia-cuda-runtime==13.2.86
+ + nvidia-cudnn-cu13==9.24.0.43
+ + nvidia-cufft==12.2.0.57
+ + nvidia-cufile==1.17.1.22
+ + nvidia-curand==10.4.2.66
+ + nvidia-cusolver==12.2.0.11
+ + nvidia-cusparse==12.7.10.12
+ + nvidia-cusparselt-cu13==0.8.1
+ + nvidia-cutlass-dsl==4.5.3
+ + nvidia-cutlass-dsl-libs-base==4.5.3
+ + nvidia-ml-py==13.615.71
+ + nvidia-nccl-cu13==2.30.7
+ + nvidia-nvjitlink==13.5.37
+ + nvidia-nvshmem-cu13==3.4.5
+ + nvidia-nvtx==13.2.86
+ + omegaconf==2.3.1
+ + openbabel-wheel==3.1.1.23
+ + opencensus==0.11.4
+ + opencensus-context==0.1.3
+ + opentelemetry-api==1.45.2
+ + opentelemetry-exporter-otlp-proto-common==1.45.2
+ + opentelemetry-exporter-prometheus==0.66b2
+ + opentelemetry-proto==1.45.2
+ + opentelemetry-sdk==1.45.2
+ + opentelemetry-semantic-conventions==0.66b2
+ + opt-einsum==3.4.0
+ + packaging==26.4
+ + pandas==2.3.3
+ + peft==0.21.3
+ + pillow==13.0.0
+ + pint==0.26.2
+ + platformdirs==4.14.9
+ + posebusters==0.6.5
+ + prometheus-client==0.26.0
+ + propcache==0.5.4
+ + proto-plus==1.29.0
+ + protobuf==7.36.2
+ + psutil==7.2.2
+ + py-spy==0.4.4
+ + py3dmol==3.0.0
+ + pyarrow==26.0.1
+ + pyasn1==0.6.5
+ + pyasn1-modules==0.4.2
+ + pycparser==3.12
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.0
+ + pymol-remote==1.1.0
+ + pyparsing==3.3.3
+ + python-dateutil==2.9.0.post0
+ + python-discovery==1.9.8
+ + python-dotenv==1.2.4
+ + pytorch-lightning==2.6.6
+ + pytz==2026.6
+ + pyyaml==6.0.4
+ + ray==2.56.1
+ + rdkit==2025.9.6
+ + referencing==0.37.0
+ + regex==2026.11.25
+ + requests==2.34.2
+ + rfd4-proteina==0.0.3 (from file:///home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main)
+ + rich==15.0.0
+ + rootutils==1.0.7
+ + rpds-py==2026.9.1
+ + s3transfer==0.19.3
+ + safetensors==0.8.0
+ + scikit-learn==1.9.1
+ + scipy==1.18.1
+ + setuptools==84.2.1
+ + shellingham==1.5.4
+ + six==1.17.0
+ + smart-open==10.0.1
+ + sniffio==1.3.1
+ + sortedcontainers==2.4.0
+ + sparse==0.19.3
+ + starlette==1.10.0
+ + sympy==1.14.0
+ + termcolor==3.3.0
+ + threadpoolctl==3.8.0
+ + tmol==0.2.0
+ + tmol-ops-cu13==0.2.0
+ + tokenizers==0.23.3
+ + toolz==1.2.0
+ + torch==2.14.1+cu132
+ + torchmetrics==1.9.0
+ + tqdm==4.70.1
+ + transformers==5.24.1
+ + triton==3.8.0
+ + typer==0.29.3
+ + typing-extensions==4.16.0
+ + typing-inspect==0.9.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + uvicorn==0.55.0
+ + uvloop==0.21.0
+ + virtualenv==21.15.14
+ + wadler-lindig==0.1.8
+ + wandb==0.31.2
+ + watchfiles==1.3.0
+ + websockets==17.4
+ + wrapt==2.5.2
+ + xxhash==4.1.0
+ + yarl==1.25.1
+ + zstandard==0.25.0
+Checked 210 packages in 4ms
+All installed packages are compatible
+>>> Native CUDA 13 environment ready: source /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv/bin/activate
+>>> Caching the released model from Hugging Face (nvidia/RFD4-Proteina; HF_HOME controls the cache location)...
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 230.15it/s]
+[32m✓ Downloaded[0m
+  path: /home/usr001/tools/rfd4proteina003/install/hf_cache/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502
+>>> Downloading the validation benchmarks from Hugging Face (nvidia/RFD4-Proteina, about 63 MB) into data/benchmarks/...
+Fetching 641 files:   0%|          | 0/641 [00:00<?, ?it/s]Fetching 641 files:   2%|▏         | 12/641 [00:00<00:05, 118.24it/s]Fetching 641 files:   5%|▍         | 31/641 [00:00<00:03, 154.66it/s]Fetching 641 files:   9%|▊         | 56/641 [00:00<00:03, 194.00it/s]Fetching 641 files:  13%|█▎        | 81/641 [00:00<00:02, 212.28it/s]Fetching 641 files:  16%|█▋        | 105/641 [00:00<00:02, 219.63it/s]Fetching 641 files:  20%|█▉        | 127/641 [00:00<00:02, 219.23it/s]Fetching 641 files:  23%|██▎       | 149/641 [00:00<00:02, 208.41it/s]Fetching 641 files:  27%|██▋       | 170/641 [00:00<00:02, 203.76it/s]Fetching 641 files:  30%|██▉       | 192/641 [00:00<00:02, 190.59it/s]Fetching 641 files:  34%|███▍      | 220/641 [00:01<00:01, 213.57it/s]Fetching 641 files:  38%|███▊      | 244/641 [00:01<00:01, 215.18it/s]Fetching 641 files:  42%|████▏     | 267/641 [00:01<00:01, 217.06it/s]Fetching 641 files:  45%|████▌     | 289/641 [00:01<00:01, 210.27it/s]Fetching 641 files:  49%|████▊     | 311/641 [00:01<00:01, 212.83it/s]Fetching 641 files:  52%|█████▏    | 333/641 [00:01<00:01, 213.68it/s]Fetching 641 files:  56%|█████▌    | 358/641 [00:01<00:01, 222.65it/s]Fetching 641 files:  60%|█████▉    | 382/641 [00:01<00:01, 225.48it/s]Fetching 641 files:  63%|██████▎   | 406/641 [00:01<00:01, 224.62it/s]Fetching 641 files:  68%|██████▊   | 433/641 [00:02<00:00, 232.66it/s]Fetching 641 files:  71%|███████▏  | 457/641 [00:02<00:00, 220.67it/s]Fetching 641 files:  75%|███████▍  | 480/641 [00:02<00:00, 180.59it/s]Fetching 641 files:  80%|███████▉  | 510/641 [00:02<00:00, 209.28it/s]Fetching 641 files:  85%|████████▍ | 542/641 [00:02<00:00, 235.27it/s]Fetching 641 files:  89%|████████▉ | 569/641 [00:02<00:00, 240.48it/s]Fetching 641 files:  94%|█████████▍| 603/641 [00:02<00:00, 264.75it/s]Fetching 641 files:  99%|█████████▊| 632/641 [00:02<00:00, 270.88it/s]Fetching 641 files: 100%|██████████| 641/641 [00:02<00:00, 223.79it/s]
+[32m✓ Downloaded[0m
+  path: /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/data
+Fetching 160 files:   0%|          | 0/160 [00:00<?, ?it/s]Fetching 160 files:   6%|▌         | 9/160 [00:00<00:01, 79.45it/s]Fetching 160 files:  22%|██▎       | 36/160 [00:00<00:00, 182.52it/s]Fetching 160 files:  41%|████▏     | 66/160 [00:00<00:00, 231.64it/s]Fetching 160 files:  56%|█████▋    | 90/160 [00:00<00:00, 230.63it/s]Fetching 160 files:  71%|███████▏  | 114/160 [00:00<00:00, 224.01it/s]Fetching 160 files:  86%|████████▌ | 137/160 [00:00<00:00, 220.26it/s]Fetching 160 files: 100%|██████████| 160/160 [00:00<00:00, 201.19it/s]Fetching 160 files: 100%|██████████| 160/160 [00:00<00:00, 204.71it/s]
+[32m✓ Downloaded[0m
+  path: /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/data
+>>> Caching the CDR torsion reference data for the antibody metric (Hugging Face cache)...
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 614.62it/s]
+[32m✓ Downloaded[0m
+  path: /home/usr001/tools/rfd4proteina003/install/hf_cache/hub/datasets--nvidia--RFD4-Proteina/snapshots/95a7d244d64343de40784ecb9238ef9de4e0db37
+>>> Skipping OpenFold3 download (oracle image configured or --skip-of3).
+>>> Done. Now: export DATA_PATH=/home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/data_path
+Configured released model is ready.
+
+>>> Search and refolding environments (optional)
+    Reward-guided search and the refolding metrics score designs with AlphaFold 2 (protein only)
+    or AlphaFold 3 / OpenFold3. They run in their own containers, separate from .venv.
+    No terminal attached, so nothing was requested. Re-run with flags, for example:
+      bash scripts/setup_search_envs.sh --af3 --of3-weights --arch amd64 --cuda 13
+Next: source /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv/bin/activate
+Run: rfd4-generate inputs=data/benchmarks/monomer subset_to_examples=monomer-short num_replicates=1 out_dir=./runs/smoke
+  [ OK ] .venv 已就绪
+
+=============== [STEP 3/6] 激活 .venv 并校验依赖 ===============
+  [ OK ] 已激活: /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+/home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+  [info] python      : 3.12.10 (/home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv/bin/python)
+  [info] torch       : 2.14.1+cu132
+  [info] atomworks   : 3.0.4 -> /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv/lib/python3.12/site-packages/atomworks/__init__.py
+  [info] rfproteina  : 0.0.3 -> /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/src/rfproteina/conditions.py
+  [info] hub         : 1.33.0
+  [info] rfd4-generate: /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv/bin/rfd4-generate
+  [info] rfd4-evaluate: /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv/bin/rfd4-evaluate
+  [info] rfd4-train  : /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv/bin/rfd4-train
+  [info] hf          : /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv/bin/hf
+  [ OK ] 依赖导入与版本校验通过
+  [ OK ] AtomWorks 依赖（PyPI 版本 pin >=3.0.4,<3.1）已安装
+
+=============== [STEP 4/6] CUDA 可见性校验（仅 0-3） ===============
+  [info] torch 可见设备数: 4 (CUDA_VISIBLE_DEVICES=0,1,2,3)
+  [info] cuda:0 -> NVIDIA H200 NVL (140 GiB)
+  [info] cuda:1 -> NVIDIA H200 NVL (140 GiB)
+  [info] cuda:2 -> NVIDIA H200 NVL (140 GiB)
+  [info] cuda:3 -> NVIDIA H200 NVL (140 GiB)
+  [info] cuda:0 算力冒烟: matmul sum = 134217728.0
+  [ OK ] 仅 4 张卡可见，4-7 无法被探测
+
+=============== [STEP 5/6] 模型检查点完整性（flow + autoencoder 配对） ===============
+  [info] bundle    : nvidia/RFD4-Proteina @ a06e2509c7033b010fc43614e9fd840303588502
+  [info] 本地目录  : /home/usr001/tools/rfd4proteina003/install/hf_cache/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502
+  [info] model.safetensors: 1.62 GiB
+  [info] sha256    : 5b549dd61adb2f6c6b5cb95bda13f40f5e31556b4e6c755edc0ca6f011c68fb0
+  [info] sha256 与 bundle config.json 内 weights_sha256 一致
+  [info] bundle 内含 autoencoder_config：flow 与 AE 为同一发布的配对权重
+  [ OK ] 检查点完整性校验通过
+
+=============== [STEP 6/6] skill 预检 skills/rfd4-proteina-setup/scripts/preflight.sh ===============
+  [info] 日志: /home/usr001/CD3-VHH/1_environment/logs/preflight_20261129_182442.log
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+/home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+AtomWorks: /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv/lib/python3.12/site-packages/atomworks/__init__.py
+RFProteina: /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/src/rfproteina/conditions.py
+GPU: NVIDIA H200 NVL
+PASS: /home/usr001/tools/rfd4proteina003/install/hf_cache/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502/config.json
+PASS: /home/usr001/tools/rfd4proteina003/install/hf_cache/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502/model.safetensors
+PREFLIGHT PASSED
+  [ OK ] PREFLIGHT PASSED
+
+=============== 完成：RFD4-Proteina 已可执行推理 ===============
+  仓库根     : /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main
+  虚拟环境   : /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.venv (Python 3.12)
+  环境文件   : /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/.env.local
+  DATA_PATH  : /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/data_path
+  HF_HOME    : /home/usr001/tools/rfd4proteina003/install/hf_cache
+  GPU 白名单 : 0,1,2,3（4-7 禁用）
+  日志       : /home/usr001/CD3-VHH/1_environment/logs/make_setup_20261129_182442.log
+               /home/usr001/CD3-VHH/1_environment/logs/preflight_20261129_182442.log
+
+后续使用:
+  cd /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main && source .venv/bin/activate
+  CUDA_VISIBLE_DEVICES=0,1,2,3 rfd4-generate inputs=... out_dir=... 

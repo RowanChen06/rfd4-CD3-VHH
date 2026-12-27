@@ -1,0 +1,2527 @@
+{
+  "n_parents": 12,
+  "n_children": 432,
+  "parent_lengths": [
+    118
+  ],
+  "child_lengths": [
+    118
+  ],
+  "parent_sequence_groups": [
+    [
+      "p151",
+      "p481"
+    ],
+    [
+      "p365",
+      "p194"
+    ],
+    [
+      "p412"
+    ],
+    [
+      "p116"
+    ],
+    [
+      "p017"
+    ],
+    [
+      "p445"
+    ],
+    [
+      "p496"
+    ],
+    [
+      "p358"
+    ],
+    [
+      "p467"
+    ],
+    [
+      "p124"
+    ]
+  ],
+  "identical_parent_pairs": [
+    [
+      "p151",
+      "p481"
+    ],
+    [
+      "p365",
+      "p194"
+    ]
+  ],
+  "unique_parent_sequences": 10,
+  "child_sequence_groups": {
+    "n_unique_vhh_sequences": 255,
+    "sizes": [
+      23,
+      20,
+      15,
+      15,
+      14,
+      14,
+      14,
+      13,
+      11,
+      7,
+      5,
+      5,
+      4,
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "largest_group": [
+      "design_P12_ADI-98218_rep194",
+      "design_P12_ADI-98218_rep194",
+      "design_P12_ADI-98218_rep194",
+      "design_P12_ADI-98218_rep194",
+      "design_P12_ADI-98218_rep194",
+      "design_P12_ADI-98218_rep194",
+      "design_P12_ADI-98218_rep194",
+      "design_P12_ADI-98218_rep194",
+      "design_P12_ADI-98218_rep194",
+      "design_P12_ADI-98218_rep194",
+      "design_P12_ADI-98218_rep194",
+      "design_P12_ADI-98218_rep194",
+      "design_P12_ADI-98218_rep365",
+      "design_P12_ADI-98218_rep365",
+      "design_P12_ADI-98218_rep365",
+      "design_P12_ADI-98218_rep365",
+      "design_P12_ADI-98218_rep365",
+      "design_P12_ADI-98218_rep365",
+      "design_P12_ADI-98218_rep365",
+      "design_P12_ADI-98218_rep365",
+      "design_P12_ADI-98218_rep365",
+      "design_P12_ADI-98218_rep365",
+      "design_P12_ADI-98218_rep365"
+    ]
+  },
+  "children_vs_parent": {
+    "n_identical": 145,
+    "n_changed": 287,
+    "identical_rate": 0.3356,
+    "n_diff_distribution": {
+      "0": 145,
+      "1": 132,
+      "2": 72,
+      "3": 57,
+      "4": 18,
+      "5": 7,
+      "6": 1
+    },
+    "per_parent": {
+      "p151": {
+        "design_id": "design_P12_ADI-98218_rep151",
+        "n_children": 36,
+        "n_identical": 11,
+        "n_changed": 25,
+        "identical_children": [
+          "f015_rep0",
+          "f015_rep1",
+          "f015_rep10",
+          "f015_rep2",
+          "f015_rep3",
+          "f015_rep5",
+          "f015_rep6",
+          "f015_rep7",
+          "f015_rep8",
+          "f015_rep9",
+          "f025_rep11"
+        ],
+        "n_diff_distribution": {
+          "1": 9,
+          "2": 8,
+          "3": 6,
+          "4": 1,
+          "5": 1
+        },
+        "min_identity": 0.9576271186440678,
+        "max_diff": 5,
+        "changed_detail": [
+          {
+            "child": "f015_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f015_rep4",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27V"
+          },
+          {
+            "child": "f025_rep10",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27N"
+          },
+          {
+            "child": "f025_rep6",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S103T"
+          },
+          {
+            "child": "f025_rep8",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S105N"
+          },
+          {
+            "child": "f035_rep6",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S101T"
+          },
+          {
+            "child": "f035_rep7",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S30N"
+          },
+          {
+            "child": "f035_rep9",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep0",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S30N;S105D"
+          },
+          {
+            "child": "f025_rep1",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "I51V;D58N"
+          },
+          {
+            "child": "f025_rep2",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;S103D"
+          },
+          {
+            "child": "f025_rep4",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;S103N"
+          },
+          {
+            "child": "f025_rep5",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S30D;D31S"
+          },
+          {
+            "child": "f025_rep9",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27N;R99K"
+          },
+          {
+            "child": "f035_rep1",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "T100S;S103F"
+          },
+          {
+            "child": "f035_rep2",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S103V;S105D"
+          },
+          {
+            "child": "f025_rep7",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S103T;S105D"
+          },
+          {
+            "child": "f035_rep0",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27T;S103A;S105D"
+          },
+          {
+            "child": "f035_rep11",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S103I;S105D"
+          },
+          {
+            "child": "f035_rep3",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S103T;S105A"
+          },
+          {
+            "child": "f035_rep5",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27N;A28S;S103T"
+          },
+          {
+            "child": "f035_rep8",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S103T;S105A"
+          },
+          {
+            "child": "f035_rep10",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "A28G;T52D;D56W;S103T"
+          },
+          {
+            "child": "f035_rep4",
+            "n_diff": 5,
+            "identity": 0.9576,
+            "diff": "S27L;Y32F;D56S;S103D;S105L"
+          }
+        ]
+      },
+      "p481": {
+        "design_id": "design_P12_ADI-98218_rep481",
+        "n_children": 36,
+        "n_identical": 9,
+        "n_changed": 27,
+        "identical_children": [
+          "f015_rep0",
+          "f015_rep10",
+          "f015_rep11",
+          "f015_rep4",
+          "f015_rep5",
+          "f015_rep7",
+          "f015_rep8",
+          "f015_rep9",
+          "f025_rep8"
+        ],
+        "n_diff_distribution": {
+          "1": 9,
+          "2": 5,
+          "3": 8,
+          "4": 4,
+          "5": 1
+        },
+        "min_identity": 0.9576271186440678,
+        "max_diff": 5,
+        "changed_detail": [
+          {
+            "child": "f015_rep1",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "V98S"
+          },
+          {
+            "child": "f015_rep2",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27H"
+          },
+          {
+            "child": "f015_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "Y32F"
+          },
+          {
+            "child": "f015_rep6",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27T"
+          },
+          {
+            "child": "f025_rep2",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "D56A"
+          },
+          {
+            "child": "f025_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S103T"
+          },
+          {
+            "child": "f025_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep7",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S105D"
+          },
+          {
+            "child": "f035_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep0",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;S103T"
+          },
+          {
+            "child": "f025_rep4",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27T;S103A"
+          },
+          {
+            "child": "f025_rep6",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "A28S;S105H"
+          },
+          {
+            "child": "f035_rep0",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27T;S103T"
+          },
+          {
+            "child": "f035_rep4",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;S103A"
+          },
+          {
+            "child": "f025_rep1",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27T;S30N;S103T"
+          },
+          {
+            "child": "f025_rep11",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27N;S103D;S105H"
+          },
+          {
+            "child": "f025_rep9",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27T;S53A;T100S"
+          },
+          {
+            "child": "f035_rep2",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27N;S103T;S105H"
+          },
+          {
+            "child": "f035_rep5",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;T100M;S103A"
+          },
+          {
+            "child": "f035_rep6",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27Q;S103V;S105D"
+          },
+          {
+            "child": "f035_rep8",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;V98S;T100S"
+          },
+          {
+            "child": "f035_rep9",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27L;S103A;S105D"
+          },
+          {
+            "child": "f025_rep10",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S30N;D31E;S101A;S103T"
+          },
+          {
+            "child": "f035_rep1",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27D;G54A;S103V;S105D"
+          },
+          {
+            "child": "f035_rep10",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27E;S101A;S103A;S105D"
+          },
+          {
+            "child": "f035_rep7",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27D;A28S;S103T;S105D"
+          },
+          {
+            "child": "f035_rep11",
+            "n_diff": 5,
+            "identity": 0.9576,
+            "diff": "S27D;T52D;S53G;S103T;S105D"
+          }
+        ]
+      },
+      "p412": {
+        "design_id": "design_P12_ADI-98218_rep412",
+        "n_children": 36,
+        "n_identical": 14,
+        "n_changed": 22,
+        "identical_children": [
+          "f015_rep1",
+          "f015_rep10",
+          "f015_rep11",
+          "f015_rep2",
+          "f015_rep3",
+          "f015_rep4",
+          "f015_rep6",
+          "f015_rep7",
+          "f015_rep8",
+          "f015_rep9",
+          "f025_rep3",
+          "f025_rep6",
+          "f025_rep9",
+          "f035_rep5"
+        ],
+        "n_diff_distribution": {
+          "1": 13,
+          "2": 4,
+          "3": 3,
+          "4": 2
+        },
+        "min_identity": 0.9661016949152542,
+        "max_diff": 4,
+        "changed_detail": [
+          {
+            "child": "f015_rep0",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "T52S"
+          },
+          {
+            "child": "f015_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "D58E"
+          },
+          {
+            "child": "f025_rep0",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27N"
+          },
+          {
+            "child": "f025_rep10",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "V98S"
+          },
+          {
+            "child": "f025_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep2",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S103T"
+          },
+          {
+            "child": "f025_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "T52D"
+          },
+          {
+            "child": "f025_rep7",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "A28S"
+          },
+          {
+            "child": "f025_rep8",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S103V"
+          },
+          {
+            "child": "f035_rep1",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S103F"
+          },
+          {
+            "child": "f035_rep2",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31D"
+          },
+          {
+            "child": "f035_rep6",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S103A"
+          },
+          {
+            "child": "f035_rep9",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep1",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;S103H"
+          },
+          {
+            "child": "f025_rep4",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S31T;S103V"
+          },
+          {
+            "child": "f035_rep10",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "G54E;S103H"
+          },
+          {
+            "child": "f035_rep11",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27N;S103T"
+          },
+          {
+            "child": "f035_rep3",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S30N;S31D"
+          },
+          {
+            "child": "f035_rep7",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27N;A28N;S103H"
+          },
+          {
+            "child": "f035_rep8",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27H;S103V;A104P"
+          },
+          {
+            "child": "f035_rep0",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27N;S31D;S103A;D105Q"
+          },
+          {
+            "child": "f035_rep4",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27D;S31N;S101K;S103F"
+          }
+        ]
+      },
+      "p116": {
+        "design_id": "design_P12_ADI-98218_rep116",
+        "n_children": 36,
+        "n_identical": 7,
+        "n_changed": 29,
+        "identical_children": [
+          "f015_rep1",
+          "f015_rep2",
+          "f015_rep3",
+          "f015_rep4",
+          "f015_rep5",
+          "f015_rep6",
+          "f015_rep8"
+        ],
+        "n_diff_distribution": {
+          "1": 12,
+          "2": 6,
+          "3": 8,
+          "4": 3
+        },
+        "min_identity": 0.9661016949152542,
+        "max_diff": 4,
+        "changed_detail": [
+          {
+            "child": "f015_rep0",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S28D"
+          },
+          {
+            "child": "f015_rep10",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S102N"
+          },
+          {
+            "child": "f015_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f015_rep7",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31D"
+          },
+          {
+            "child": "f015_rep9",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27T"
+          },
+          {
+            "child": "f025_rep0",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31D"
+          },
+          {
+            "child": "f025_rep10",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "T52S"
+          },
+          {
+            "child": "f025_rep4",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27P"
+          },
+          {
+            "child": "f025_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f035_rep10",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f035_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27T"
+          },
+          {
+            "child": "f025_rep9",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27T;S102P"
+          },
+          {
+            "child": "f035_rep2",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27T;S102A"
+          },
+          {
+            "child": "f035_rep4",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S30N;S105A"
+          },
+          {
+            "child": "f035_rep7",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27T;S28N"
+          },
+          {
+            "child": "f035_rep8",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S31D;S105H"
+          },
+          {
+            "child": "f035_rep9",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S102T;S105N"
+          },
+          {
+            "child": "f025_rep1",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27T;I51V;S102T"
+          },
+          {
+            "child": "f025_rep3",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27A;S102D;A103S"
+          },
+          {
+            "child": "f025_rep8",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27N;S31D;S105D"
+          },
+          {
+            "child": "f035_rep0",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27L;S102V;S105D"
+          },
+          {
+            "child": "f035_rep1",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S31D;S102D"
+          },
+          {
+            "child": "f035_rep11",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S30D;S105A"
+          },
+          {
+            "child": "f035_rep5",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S31D;S102N;S105E"
+          },
+          {
+            "child": "f035_rep6",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S28A;S105D"
+          },
+          {
+            "child": "f025_rep2",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27T;S28N;S30N;S31L"
+          },
+          {
+            "child": "f025_rep6",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S30N;S31D;S102N;S105A"
+          },
+          {
+            "child": "f025_rep7",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27D;S28T;S102D;S105N"
+          }
+        ]
+      },
+      "p017": {
+        "design_id": "design_P12_ADI-98218_rep017",
+        "n_children": 36,
+        "n_identical": 14,
+        "n_changed": 22,
+        "identical_children": [
+          "f015_rep0",
+          "f015_rep1",
+          "f015_rep10",
+          "f015_rep11",
+          "f015_rep2",
+          "f015_rep4",
+          "f015_rep5",
+          "f015_rep6",
+          "f015_rep7",
+          "f015_rep9",
+          "f025_rep0",
+          "f025_rep1",
+          "f025_rep10",
+          "f025_rep9"
+        ],
+        "n_diff_distribution": {
+          "1": 11,
+          "2": 8,
+          "3": 3
+        },
+        "min_identity": 0.9745762711864406,
+        "max_diff": 3,
+        "changed_detail": [
+          {
+            "child": "f015_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f015_rep8",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "V98T"
+          },
+          {
+            "child": "f025_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "A28S"
+          },
+          {
+            "child": "f025_rep4",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27N"
+          },
+          {
+            "child": "f025_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27T"
+          },
+          {
+            "child": "f025_rep7",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "D58Q"
+          },
+          {
+            "child": "f025_rep8",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "A28S"
+          },
+          {
+            "child": "f035_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "T100V"
+          },
+          {
+            "child": "f035_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "A28S"
+          },
+          {
+            "child": "f035_rep7",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep2",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;S30D"
+          },
+          {
+            "child": "f025_rep6",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;D31S"
+          },
+          {
+            "child": "f035_rep0",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;V98T"
+          },
+          {
+            "child": "f035_rep1",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27N;T52D"
+          },
+          {
+            "child": "f035_rep11",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;T100V"
+          },
+          {
+            "child": "f035_rep4",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "V29I;S101Y"
+          },
+          {
+            "child": "f035_rep6",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;D58E"
+          },
+          {
+            "child": "f035_rep9",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27N;V103D"
+          },
+          {
+            "child": "f035_rep10",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27T;V29I;V103Y"
+          },
+          {
+            "child": "f035_rep2",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S30D;D31Q"
+          },
+          {
+            "child": "f035_rep8",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;V103H;D105A"
+          }
+        ]
+      },
+      "p365": {
+        "design_id": "design_P12_ADI-98218_rep365",
+        "n_children": 36,
+        "n_identical": 11,
+        "n_changed": 25,
+        "identical_children": [
+          "f015_rep10",
+          "f015_rep11",
+          "f015_rep2",
+          "f015_rep3",
+          "f015_rep4",
+          "f015_rep5",
+          "f015_rep7",
+          "f015_rep8",
+          "f015_rep9",
+          "f025_rep3",
+          "f025_rep4"
+        ],
+        "n_diff_distribution": {
+          "1": 14,
+          "2": 5,
+          "3": 6
+        },
+        "min_identity": 0.9745762711864406,
+        "max_diff": 3,
+        "changed_detail": [
+          {
+            "child": "f015_rep0",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27L"
+          },
+          {
+            "child": "f015_rep6",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S28D"
+          },
+          {
+            "child": "f025_rep10",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S28N"
+          },
+          {
+            "child": "f025_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31N"
+          },
+          {
+            "child": "f025_rep2",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S28N"
+          },
+          {
+            "child": "f025_rep7",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31N"
+          },
+          {
+            "child": "f025_rep8",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31D"
+          },
+          {
+            "child": "f025_rep9",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31N"
+          },
+          {
+            "child": "f035_rep0",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31D"
+          },
+          {
+            "child": "f035_rep10",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27Q"
+          },
+          {
+            "child": "f035_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27F"
+          },
+          {
+            "child": "f035_rep2",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "T98V"
+          },
+          {
+            "child": "f035_rep7",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S30N"
+          },
+          {
+            "child": "f025_rep1",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;A103S"
+          },
+          {
+            "child": "f025_rep6",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S31D;D105Q"
+          },
+          {
+            "child": "f035_rep3",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S28A;D105F"
+          },
+          {
+            "child": "f035_rep8",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "T52N;A103S"
+          },
+          {
+            "child": "f035_rep9",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;A103N"
+          },
+          {
+            "child": "f015_rep1",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S28D;S31H"
+          },
+          {
+            "child": "f025_rep0",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S31N;A103S"
+          },
+          {
+            "child": "f035_rep1",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27L;S31D;N102T"
+          },
+          {
+            "child": "f035_rep4",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;G101D;A103D"
+          },
+          {
+            "child": "f035_rep5",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27E;S28N;T98I"
+          },
+          {
+            "child": "f035_rep6",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S31N;A103G"
+          }
+        ]
+      },
+      "p445": {
+        "design_id": "design_P12_ADI-98218_rep445",
+        "n_children": 36,
+        "n_identical": 15,
+        "n_changed": 21,
+        "identical_children": [
+          "f015_rep0",
+          "f015_rep10",
+          "f015_rep11",
+          "f015_rep2",
+          "f015_rep3",
+          "f015_rep4",
+          "f015_rep5",
+          "f015_rep6",
+          "f015_rep7",
+          "f015_rep8",
+          "f015_rep9",
+          "f025_rep1",
+          "f025_rep2",
+          "f025_rep6",
+          "f025_rep8"
+        ],
+        "n_diff_distribution": {
+          "1": 10,
+          "2": 6,
+          "3": 5
+        },
+        "min_identity": 0.9745762711864406,
+        "max_diff": 3,
+        "changed_detail": [
+          {
+            "child": "f015_rep1",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "Y101N"
+          },
+          {
+            "child": "f025_rep0",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "D31E"
+          },
+          {
+            "child": "f025_rep10",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "D31S"
+          },
+          {
+            "child": "f025_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27T"
+          },
+          {
+            "child": "f025_rep4",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S103N"
+          },
+          {
+            "child": "f025_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep9",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27L"
+          },
+          {
+            "child": "f035_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27T"
+          },
+          {
+            "child": "f035_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "A28T"
+          },
+          {
+            "child": "f025_rep7",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;T52D"
+          },
+          {
+            "child": "f035_rep0",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27N;S103T"
+          },
+          {
+            "child": "f035_rep10",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;S103T"
+          },
+          {
+            "child": "f035_rep3",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "Y101N;S103A"
+          },
+          {
+            "child": "f035_rep4",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;T52D"
+          },
+          {
+            "child": "f035_rep6",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "P104A;S105D"
+          },
+          {
+            "child": "f035_rep1",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27T;S103T;S105N"
+          },
+          {
+            "child": "f035_rep2",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27E;S30L;A50G"
+          },
+          {
+            "child": "f035_rep7",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;T52D;S105D"
+          },
+          {
+            "child": "f035_rep8",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "A28S;V100T;S105N"
+          },
+          {
+            "child": "f035_rep9",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S30N;S103T"
+          }
+        ]
+      },
+      "p194": {
+        "design_id": "design_P12_ADI-98218_rep194",
+        "n_children": 36,
+        "n_identical": 12,
+        "n_changed": 24,
+        "identical_children": [
+          "f015_rep0",
+          "f015_rep1",
+          "f015_rep10",
+          "f015_rep11",
+          "f015_rep5",
+          "f015_rep6",
+          "f015_rep7",
+          "f025_rep0",
+          "f025_rep3",
+          "f025_rep4",
+          "f025_rep8",
+          "f035_rep10"
+        ],
+        "n_diff_distribution": {
+          "1": 12,
+          "2": 5,
+          "3": 6,
+          "4": 1
+        },
+        "min_identity": 0.9661016949152542,
+        "max_diff": 4,
+        "changed_detail": [
+          {
+            "child": "f015_rep2",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "T98S"
+          },
+          {
+            "child": "f015_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S30D"
+          },
+          {
+            "child": "f015_rep4",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31D"
+          },
+          {
+            "child": "f015_rep8",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31N"
+          },
+          {
+            "child": "f015_rep9",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "Y99F"
+          },
+          {
+            "child": "f025_rep1",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31N"
+          },
+          {
+            "child": "f025_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "A103S"
+          },
+          {
+            "child": "f025_rep2",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "D105S"
+          },
+          {
+            "child": "f025_rep9",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31D"
+          },
+          {
+            "child": "f035_rep2",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27Q"
+          },
+          {
+            "child": "f035_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "N102I"
+          },
+          {
+            "child": "f035_rep8",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27Y"
+          },
+          {
+            "child": "f025_rep5",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27T;I51V"
+          },
+          {
+            "child": "f025_rep6",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27T;S28N"
+          },
+          {
+            "child": "f025_rep7",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S31D;I51V"
+          },
+          {
+            "child": "f035_rep3",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27N;T98V"
+          },
+          {
+            "child": "f035_rep4",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27L;S28N"
+          },
+          {
+            "child": "f025_rep10",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S31D;I51V;A103S"
+          },
+          {
+            "child": "f035_rep0",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S28N;T52N"
+          },
+          {
+            "child": "f035_rep1",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27E;S28G;S31D"
+          },
+          {
+            "child": "f035_rep11",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S28N;S31D;T98V"
+          },
+          {
+            "child": "f035_rep7",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S30Q;S31N"
+          },
+          {
+            "child": "f035_rep9",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27F;N102I;D105A"
+          },
+          {
+            "child": "f035_rep6",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27D;S28N;S31N;T52D"
+          }
+        ]
+      },
+      "p496": {
+        "design_id": "design_P12_ADI-98218_rep496",
+        "n_children": 36,
+        "n_identical": 13,
+        "n_changed": 23,
+        "identical_children": [
+          "f015_rep0",
+          "f015_rep1",
+          "f015_rep11",
+          "f015_rep3",
+          "f015_rep6",
+          "f015_rep7",
+          "f015_rep8",
+          "f015_rep9",
+          "f025_rep2",
+          "f025_rep5",
+          "f025_rep9",
+          "f035_rep11",
+          "f035_rep9"
+        ],
+        "n_diff_distribution": {
+          "1": 13,
+          "2": 6,
+          "3": 3,
+          "4": 1
+        },
+        "min_identity": 0.9661016949152542,
+        "max_diff": 4,
+        "changed_detail": [
+          {
+            "child": "f015_rep10",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27T"
+          },
+          {
+            "child": "f015_rep2",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S103D"
+          },
+          {
+            "child": "f015_rep4",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "D58N"
+          },
+          {
+            "child": "f015_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27T"
+          },
+          {
+            "child": "f025_rep0",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S101T"
+          },
+          {
+            "child": "f025_rep1",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27N"
+          },
+          {
+            "child": "f025_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27T"
+          },
+          {
+            "child": "f025_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27L"
+          },
+          {
+            "child": "f025_rep4",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f035_rep10",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27Y"
+          },
+          {
+            "child": "f035_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27E"
+          },
+          {
+            "child": "f035_rep6",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "D31S"
+          },
+          {
+            "child": "f035_rep8",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27A"
+          },
+          {
+            "child": "f025_rep10",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;S101A"
+          },
+          {
+            "child": "f025_rep6",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;A28S"
+          },
+          {
+            "child": "f025_rep7",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27N;S103N"
+          },
+          {
+            "child": "f035_rep0",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;S30H"
+          },
+          {
+            "child": "f035_rep3",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;A28S"
+          },
+          {
+            "child": "f035_rep7",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27E;S30N"
+          },
+          {
+            "child": "f035_rep1",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27L;T52D;V100T"
+          },
+          {
+            "child": "f035_rep2",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S101T;S103D"
+          },
+          {
+            "child": "f035_rep4",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;A28S;G54A"
+          },
+          {
+            "child": "f025_rep8",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27D;D31E;S101T;S103N"
+          }
+        ]
+      },
+      "p358": {
+        "design_id": "design_P12_ADI-98218_rep358",
+        "n_children": 36,
+        "n_identical": 11,
+        "n_changed": 25,
+        "identical_children": [
+          "f015_rep10",
+          "f015_rep11",
+          "f015_rep2",
+          "f015_rep3",
+          "f015_rep5",
+          "f015_rep6",
+          "f015_rep7",
+          "f025_rep3",
+          "f025_rep5",
+          "f025_rep6",
+          "f025_rep9"
+        ],
+        "n_diff_distribution": {
+          "1": 11,
+          "2": 6,
+          "3": 4,
+          "4": 2,
+          "5": 1,
+          "6": 1
+        },
+        "min_identity": 0.9491525423728814,
+        "max_diff": 6,
+        "changed_detail": [
+          {
+            "child": "f015_rep0",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S102N"
+          },
+          {
+            "child": "f015_rep1",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31L"
+          },
+          {
+            "child": "f015_rep4",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S102T"
+          },
+          {
+            "child": "f015_rep8",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S102N"
+          },
+          {
+            "child": "f015_rep9",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S30D"
+          },
+          {
+            "child": "f025_rep2",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27T"
+          },
+          {
+            "child": "f025_rep7",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f035_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27N"
+          },
+          {
+            "child": "f035_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S102D"
+          },
+          {
+            "child": "f035_rep6",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S53A"
+          },
+          {
+            "child": "f035_rep8",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27T"
+          },
+          {
+            "child": "f025_rep0",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27T;D105S"
+          },
+          {
+            "child": "f025_rep10",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S31L;S102V"
+          },
+          {
+            "child": "f025_rep11",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S56D;S102L"
+          },
+          {
+            "child": "f025_rep4",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S53P;S102T"
+          },
+          {
+            "child": "f025_rep8",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S31D;S56D"
+          },
+          {
+            "child": "f035_rep7",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27T;S31N"
+          },
+          {
+            "child": "f025_rep1",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S28N;S31N"
+          },
+          {
+            "child": "f035_rep2",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27T;S31N;S102T"
+          },
+          {
+            "child": "f035_rep5",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27T;S28A;S102T"
+          },
+          {
+            "child": "f035_rep9",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27N;S30N;D105A"
+          },
+          {
+            "child": "f035_rep0",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27D;S31N;S56D;S102T"
+          },
+          {
+            "child": "f035_rep4",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27T;S28N;Y99H;S102T"
+          },
+          {
+            "child": "f035_rep1",
+            "n_diff": 5,
+            "identity": 0.9576,
+            "diff": "S27T;S31D;S56D;S102N;D105S"
+          },
+          {
+            "child": "f035_rep10",
+            "n_diff": 6,
+            "identity": 0.9492,
+            "diff": "S27D;S30N;S31R;Y99L;S102T;D105S"
+          }
+        ]
+      },
+      "p467": {
+        "design_id": "design_P12_ADI-98218_rep467",
+        "n_children": 36,
+        "n_identical": 14,
+        "n_changed": 22,
+        "identical_children": [
+          "f015_rep0",
+          "f015_rep1",
+          "f015_rep10",
+          "f015_rep11",
+          "f015_rep2",
+          "f015_rep3",
+          "f015_rep4",
+          "f015_rep5",
+          "f015_rep6",
+          "f015_rep8",
+          "f015_rep9",
+          "f025_rep1",
+          "f025_rep8",
+          "f035_rep9"
+        ],
+        "n_diff_distribution": {
+          "1": 9,
+          "2": 6,
+          "3": 1,
+          "4": 4,
+          "5": 2
+        },
+        "min_identity": 0.9576271186440678,
+        "max_diff": 5,
+        "changed_detail": [
+          {
+            "child": "f025_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S102N"
+          },
+          {
+            "child": "f025_rep2",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31D"
+          },
+          {
+            "child": "f025_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "Y99F"
+          },
+          {
+            "child": "f025_rep6",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31D"
+          },
+          {
+            "child": "f025_rep7",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S56T"
+          },
+          {
+            "child": "f035_rep0",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S31D"
+          },
+          {
+            "child": "f035_rep10",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S28N"
+          },
+          {
+            "child": "f035_rep8",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "N103D"
+          },
+          {
+            "child": "f015_rep7",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S28N;S102D"
+          },
+          {
+            "child": "f025_rep0",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S102N;S105D"
+          },
+          {
+            "child": "f025_rep10",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S31D;S56V"
+          },
+          {
+            "child": "f025_rep9",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27L;S102V"
+          },
+          {
+            "child": "f035_rep1",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S31D;S105T"
+          },
+          {
+            "child": "f035_rep4",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;S105A"
+          },
+          {
+            "child": "f035_rep6",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27P;S28A;S105E"
+          },
+          {
+            "child": "f035_rep11",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27T;S28D;Y99L;S105D"
+          },
+          {
+            "child": "f035_rep3",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27T;S28D;Y99R;S102N"
+          },
+          {
+            "child": "f035_rep5",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27T;S28N;S31D;S102T"
+          },
+          {
+            "child": "f035_rep7",
+            "n_diff": 4,
+            "identity": 0.9661,
+            "diff": "S27D;S30K;S31D;S102N"
+          },
+          {
+            "child": "f025_rep4",
+            "n_diff": 5,
+            "identity": 0.9576,
+            "diff": "S27T;S28T;S31D;S56D;S102N"
+          },
+          {
+            "child": "f035_rep2",
+            "n_diff": 5,
+            "identity": 0.9576,
+            "diff": "S28N;T52D;S56N;V98T;S105D"
+          }
+        ]
+      },
+      "p124": {
+        "design_id": "design_P12_ADI-98218_rep124",
+        "n_children": 36,
+        "n_identical": 14,
+        "n_changed": 22,
+        "identical_children": [
+          "f015_rep0",
+          "f015_rep1",
+          "f015_rep10",
+          "f015_rep2",
+          "f015_rep3",
+          "f015_rep4",
+          "f015_rep5",
+          "f015_rep6",
+          "f015_rep7",
+          "f015_rep8",
+          "f015_rep9",
+          "f025_rep4",
+          "f035_rep8",
+          "f035_rep9"
+        ],
+        "n_diff_distribution": {
+          "1": 9,
+          "2": 7,
+          "3": 4,
+          "5": 2
+        },
+        "min_identity": 0.9576271186440678,
+        "max_diff": 5,
+        "changed_detail": [
+          {
+            "child": "f015_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S56D"
+          },
+          {
+            "child": "f025_rep0",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S56D"
+          },
+          {
+            "child": "f025_rep10",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27A"
+          },
+          {
+            "child": "f025_rep11",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S103A"
+          },
+          {
+            "child": "f025_rep2",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f025_rep6",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S103N"
+          },
+          {
+            "child": "f025_rep9",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S103N"
+          },
+          {
+            "child": "f035_rep3",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S27D"
+          },
+          {
+            "child": "f035_rep5",
+            "n_diff": 1,
+            "identity": 0.9915,
+            "diff": "S103A"
+          },
+          {
+            "child": "f025_rep1",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27F;S56D"
+          },
+          {
+            "child": "f025_rep7",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "D31S;S103N"
+          },
+          {
+            "child": "f025_rep8",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27L;S103T"
+          },
+          {
+            "child": "f035_rep0",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27T;S103T"
+          },
+          {
+            "child": "f035_rep11",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "G54S;D105E"
+          },
+          {
+            "child": "f035_rep2",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27D;S103A"
+          },
+          {
+            "child": "f035_rep7",
+            "n_diff": 2,
+            "identity": 0.9831,
+            "diff": "S27L;T98V"
+          },
+          {
+            "child": "f025_rep3",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27N;S30N;D31S"
+          },
+          {
+            "child": "f025_rep5",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;S53E;S103T"
+          },
+          {
+            "child": "f035_rep1",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27N;Y101S;S103V"
+          },
+          {
+            "child": "f035_rep4",
+            "n_diff": 3,
+            "identity": 0.9746,
+            "diff": "S27D;T52D;S56D"
+          },
+          {
+            "child": "f035_rep10",
+            "n_diff": 5,
+            "identity": 0.9576,
+            "diff": "S27D;V29I;T52D;S56D;S103N"
+          },
+          {
+            "child": "f035_rep6",
+            "n_diff": 5,
+            "identity": 0.9576,
+            "diff": "S27D;A28H;S30D;S53Y;S103D"
+          }
+        ]
+      }
+    }
+  },
+  "parents": [
+    {
+      "parent_id": "p151",
+      "design_id": "design_P12_ADI-98218_rep151",
+      "batch": "b02",
+      "length": 118,
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPSPSVSWGQGTLVTVSS"
+    },
+    {
+      "parent_id": "p481",
+      "design_id": "design_P12_ADI-98218_rep481",
+      "batch": "b05",
+      "length": 118,
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPSPSVSWGQGTLVTVSS"
+    },
+    {
+      "parent_id": "p412",
+      "design_id": "design_P12_ADI-98218_rep412",
+      "batch": "b05",
+      "length": 118,
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPSADVSWGQGTLVTVSS"
+    },
+    {
+      "parent_id": "p116",
+      "design_id": "design_P12_ADI-98218_rep116",
+      "batch": "b02",
+      "length": 118,
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGSAPSVSWGQGTLVTVSS"
+    },
+    {
+      "parent_id": "p017",
+      "design_id": "design_P12_ADI-98218_rep017",
+      "batch": "b01",
+      "length": 118,
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPVPDVSWGQGTLVTVSS"
+    },
+    {
+      "parent_id": "p365",
+      "design_id": "design_P12_ADI-98218_rep365",
+      "batch": "b04",
+      "length": 118,
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPDVSWGQGTLVTVSS"
+    },
+    {
+      "parent_id": "p445",
+      "design_id": "design_P12_ADI-98218_rep445",
+      "batch": "b05",
+      "length": 118,
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVYPSPSVSWGQGTLVTVSS"
+    },
+    {
+      "parent_id": "p194",
+      "design_id": "design_P12_ADI-98218_rep194",
+      "batch": "b02",
+      "length": 118,
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPDVSWGQGTLVTVSS"
+    },
+    {
+      "parent_id": "p496",
+      "design_id": "design_P12_ADI-98218_rep496",
+      "batch": "b05",
+      "length": 118,
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVSPSPDVSWGQGTLVTVSS"
+    },
+    {
+      "parent_id": "p358",
+      "design_id": "design_P12_ADI-98218_rep358",
+      "batch": "b04",
+      "length": 118,
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSSYVMGWYRQAPGKQREFVSAITSGGSTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGSAPDVSWGQGTLVTVSS"
+    },
+    {
+      "parent_id": "p467",
+      "design_id": "design_P12_ADI-98218_rep467",
+      "batch": "b05",
+      "length": 118,
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSSYVMGWYRQAPGKQREFVSAITSGGSTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVYVGSNPSVSWGQGTLVTVSS"
+    },
+    {
+      "parent_id": "p124",
+      "design_id": "design_P12_ADI-98218_rep124",
+      "batch": "b02",
+      "length": 118,
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGSTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVYPSPDVSWGQGTLVTVSS"
+    }
+  ]
+}

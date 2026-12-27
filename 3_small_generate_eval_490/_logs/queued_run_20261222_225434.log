@@ -1,0 +1,901 @@
+[2026-12-22T22:54:34+08:00] queued; waiting for ysy run_stage8.py and its pmemd.cuda jobs
+[2026-12-22T22:54:34+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T22:55:34+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T22:56:34+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T22:57:34+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T22:58:34+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T22:59:34+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:00:34+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:01:34+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:02:34+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:03:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:04:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:05:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:06:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:07:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:08:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:09:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:10:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:11:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:12:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:13:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:14:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:15:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:16:35+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:17:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:18:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:19:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:20:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:21:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:22:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:23:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:24:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:25:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:26:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:27:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:28:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:29:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:30:36+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:31:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:32:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:33:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:34:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:35:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:36:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:37:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:38:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:39:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:40:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:41:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:42:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:43:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:44:37+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:45:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:46:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:47:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:48:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:49:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:50:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:51:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:52:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:53:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:54:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:55:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:56:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:57:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:58:38+08:00] waiting: ysy run_stage8.py still running
+[2026-12-22T23:59:39+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:00:39+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:01:39+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:02:39+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:03:39+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:04:39+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:05:39+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:06:39+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:07:39+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:08:39+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:09:39+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:10:39+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:11:39+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:12:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:13:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:14:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:15:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:16:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:17:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:18:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:19:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:20:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:21:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:22:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:23:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:24:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:25:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:26:40+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:27:41+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:28:41+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:29:41+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:30:41+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:31:41+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:32:41+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:33:41+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:34:41+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:35:41+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:36:41+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:37:41+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:38:41+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:39:41+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:40:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:41:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:42:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:43:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:44:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:45:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:46:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:47:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:48:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:49:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:50:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:51:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:52:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:53:42+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:54:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:55:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:56:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:57:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:58:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T00:59:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:00:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:01:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:02:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:03:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:04:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:05:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:06:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:07:43+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:08:44+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:09:44+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:10:44+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:11:44+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:12:44+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:13:44+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:14:44+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:15:44+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:16:44+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:17:44+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:18:44+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:19:44+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:20:44+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:21:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:22:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:23:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:24:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:25:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:26:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:27:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:28:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:29:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:30:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:31:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:32:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:33:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:34:45+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:35:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:36:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:37:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:38:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:39:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:40:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:41:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:42:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:43:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:44:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:45:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:46:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:47:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:48:46+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:49:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:50:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:51:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:52:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:53:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:54:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:55:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:56:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:57:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:58:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T01:59:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:00:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:01:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:02:47+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:03:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:04:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:05:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:06:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:07:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:08:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:09:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:10:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:11:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:12:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:13:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:14:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:15:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:16:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:17:48+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:18:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:19:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:20:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:21:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:22:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:23:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:24:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:25:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:26:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:27:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:28:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:29:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:30:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:31:49+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:32:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:33:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:34:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:35:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:36:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:37:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:38:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:39:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:40:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:41:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:42:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:43:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:44:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:45:50+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:46:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:47:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:48:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:49:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:50:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:51:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:52:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:53:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:54:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:55:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:56:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:57:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:58:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T02:59:51+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:00:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:01:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:02:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:03:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:04:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:05:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:06:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:07:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:08:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:09:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:10:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:11:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:12:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:13:52+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:14:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:15:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:16:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:17:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:18:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:19:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:20:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:21:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:22:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:23:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:24:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:25:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:26:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:27:53+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:28:54+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:29:54+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:30:54+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:31:54+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:32:54+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:33:54+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:34:54+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:35:54+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:36:54+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:37:54+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:38:54+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:39:54+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:40:54+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:41:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:42:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:43:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:44:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:45:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:46:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:47:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:48:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:49:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:50:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:51:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:52:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:53:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:54:55+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:55:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:56:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:57:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:58:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T03:59:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:00:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:01:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:02:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:03:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:04:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:05:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:06:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:07:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:08:56+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:09:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:10:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:11:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:12:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:13:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:14:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:15:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:16:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:17:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:18:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:19:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:20:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:21:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:22:57+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:23:58+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:24:58+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:25:58+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:26:58+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:27:58+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:28:58+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:29:58+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:30:58+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:31:58+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:32:58+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:33:58+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:34:58+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:35:58+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:36:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:37:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:38:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:39:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:40:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:41:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:42:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:43:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:44:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:45:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:46:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:47:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:48:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:49:59+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:51:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:52:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:53:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:54:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:55:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:56:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:57:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:58:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T04:59:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:00:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:01:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:02:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:03:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:04:00+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:05:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:06:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:07:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:08:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:09:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:10:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:11:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:12:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:13:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:14:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:15:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:16:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:17:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:18:01+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:19:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:20:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:21:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:22:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:23:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:24:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:25:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:26:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:27:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:28:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:29:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:30:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:31:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:32:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:33:02+08:00] waiting: ysy run_stage8.py still running
+[2026-12-23T05:34:03+08:00] GPU free; starting 490-design run
+
+任务状态汇总:
+  P12   60E11          seed_43    0
+  P12   60E11          seed_44    0
+  P12   60E11          seed_45    0
+  P12   60E11          seed_46    0
+  P12   60E11          seed_47    0
+  P12   60E11          seed_48    0
+  P12   60E11          seed_49    0
+  P12   60E11          seed_50    0
+  P12   60E11          seed_51    0
+  P12   60E11          seed_52    0
+  P12   60E11          seed_53    0
+  P12   60E11          seed_54    0
+  P12   60E11          seed_55    0
+  P12   60E11          seed_56    0
+  P12   60E11          seed_57    0
+  P12   60E11          seed_58    0
+  P12   60E11          seed_59    0
+  P12   60E11          seed_60    0
+  P12   60E11          seed_61    0
+  P12   60E11          seed_62    0
+  P12   60E11          seed_63    0
+  P12   60E11          seed_64    0
+  P12   60E11          seed_65    0
+  P12   60E11          seed_66    0
+  P12   60E11          seed_67    0
+  P12   60E11          seed_68    0
+  P12   60E11          seed_69    0
+  P12   60E11          seed_70    0
+  P12   60E11          seed_71    0
+  P12   60E11          seed_72    0
+  P12   60E11          seed_73    0
+  P12   60E11          seed_74    0
+  P12   60E11          seed_75    0
+  P12   60E11          seed_76    0
+  P12   60E11          seed_77    0
+  P12   ADI-98218      seed_43    0
+  P12   ADI-98218      seed_44    0
+  P12   ADI-98218      seed_45    0
+  P12   ADI-98218      seed_46    0
+  P12   ADI-98218      seed_47    0
+  P12   ADI-98218      seed_48    0
+  P12   ADI-98218      seed_49    0
+  P12   ADI-98218      seed_50    0
+  P12   ADI-98218      seed_51    0
+  P12   ADI-98218      seed_52    0
+  P12   ADI-98218      seed_53    0
+  P12   ADI-98218      seed_54    0
+  P12   ADI-98218      seed_55    0
+  P12   ADI-98218      seed_56    0
+  P12   ADI-98218      seed_57    0
+  P12   ADI-98218      seed_58    0
+  P12   ADI-98218      seed_59    0
+  P12   ADI-98218      seed_60    0
+  P12   ADI-98218      seed_61    0
+  P12   ADI-98218      seed_62    0
+  P12   ADI-98218      seed_63    0
+  P12   ADI-98218      seed_64    0
+  P12   ADI-98218      seed_65    0
+  P12   ADI-98218      seed_66    0
+  P12   ADI-98218      seed_67    0
+  P12   ADI-98218      seed_68    0
+  P12   ADI-98218      seed_69    0
+  P12   ADI-98218      seed_70    0
+  P12   ADI-98218      seed_71    0
+  P12   ADI-98218      seed_72    0
+  P12   ADI-98218      seed_73    0
+  P12   ADI-98218      seed_74    0
+  P12   ADI-98218      seed_75    0
+  P12   ADI-98218      seed_76    0
+  P12   ADI-98218      seed_77    0
+  P12   ADI-98226      seed_43    0
+  P12   ADI-98226      seed_44    0
+  P12   ADI-98226      seed_45    0
+  P12   ADI-98226      seed_46    0
+  P12   ADI-98226      seed_47    0
+  P12   ADI-98226      seed_48    0
+  P12   ADI-98226      seed_49    0
+  P12   ADI-98226      seed_50    0
+  P12   ADI-98226      seed_51    0
+  P12   ADI-98226      seed_52    0
+  P12   ADI-98226      seed_53    0
+  P12   ADI-98226      seed_54    0
+  P12   ADI-98226      seed_55    0
+  P12   ADI-98226      seed_56    0
+  P12   ADI-98226      seed_57    0
+  P12   ADI-98226      seed_58    0
+  P12   ADI-98226      seed_59    0
+  P12   ADI-98226      seed_60    0
+  P12   ADI-98226      seed_61    0
+  P12   ADI-98226      seed_62    0
+  P12   ADI-98226      seed_63    0
+  P12   ADI-98226      seed_64    0
+  P12   ADI-98226      seed_65    0
+  P12   ADI-98226      seed_66    0
+  P12   ADI-98226      seed_67    0
+  P12   ADI-98226      seed_68    0
+  P12   ADI-98226      seed_69    0
+  P12   ADI-98226      seed_70    0
+  P12   ADI-98226      seed_71    0
+  P12   ADI-98226      seed_72    0
+  P12   ADI-98226      seed_73    0
+  P12   ADI-98226      seed_74    0
+  P12   ADI-98226      seed_75    0
+  P12   ADI-98226      seed_76    0
+  P12   ADI-98226      seed_77    0
+  P12   caplacizumab   seed_43    0
+  P12   caplacizumab   seed_44    0
+  P12   caplacizumab   seed_45    0
+  P12   caplacizumab   seed_46    0
+  P12   caplacizumab   seed_47    0
+  P12   caplacizumab   seed_48    0
+  P12   caplacizumab   seed_49    0
+  P12   caplacizumab   seed_50    0
+  P12   caplacizumab   seed_51    0
+  P12   caplacizumab   seed_52    0
+  P12   caplacizumab   seed_53    0
+  P12   caplacizumab   seed_54    0
+  P12   caplacizumab   seed_55    0
+  P12   caplacizumab   seed_56    0
+  P12   caplacizumab   seed_57    0
+  P12   caplacizumab   seed_58    0
+  P12   caplacizumab   seed_59    0
+  P12   caplacizumab   seed_60    0
+  P12   caplacizumab   seed_61    0
+  P12   caplacizumab   seed_62    0
+  P12   caplacizumab   seed_63    0
+  P12   caplacizumab   seed_64    0
+  P12   caplacizumab   seed_65    0
+  P12   caplacizumab   seed_66    0
+  P12   caplacizumab   seed_67    0
+  P12   caplacizumab   seed_68    0
+  P12   caplacizumab   seed_69    0
+  P12   caplacizumab   seed_70    0
+  P12   caplacizumab   seed_71    0
+  P12   caplacizumab   seed_72    0
+  P12   caplacizumab   seed_73    0
+  P12   caplacizumab   seed_74    0
+  P12   caplacizumab   seed_75    0
+  P12   caplacizumab   seed_76    0
+  P12   caplacizumab   seed_77    0
+  P12   h-NbBCII10     seed_43    0
+  P12   h-NbBCII10     seed_44    0
+  P12   h-NbBCII10     seed_45    0
+  P12   h-NbBCII10     seed_46    0
+  P12   h-NbBCII10     seed_47    0
+  P12   h-NbBCII10     seed_48    0
+  P12   h-NbBCII10     seed_49    0
+  P12   h-NbBCII10     seed_50    0
+  P12   h-NbBCII10     seed_51    0
+  P12   h-NbBCII10     seed_52    0
+  P12   h-NbBCII10     seed_53    0
+  P12   h-NbBCII10     seed_54    0
+  P12   h-NbBCII10     seed_55    0
+  P12   h-NbBCII10     seed_56    0
+  P12   h-NbBCII10     seed_57    0
+  P12   h-NbBCII10     seed_58    0
+  P12   h-NbBCII10     seed_59    0
+  P12   h-NbBCII10     seed_60    0
+  P12   h-NbBCII10     seed_61    0
+  P12   h-NbBCII10     seed_62    0
+  P12   h-NbBCII10     seed_63    0
+  P12   h-NbBCII10     seed_64    0
+  P12   h-NbBCII10     seed_65    0
+  P12   h-NbBCII10     seed_66    0
+  P12   h-NbBCII10     seed_67    0
+  P12   h-NbBCII10     seed_68    0
+  P12   h-NbBCII10     seed_69    0
+  P12   h-NbBCII10     seed_70    0
+  P12   h-NbBCII10     seed_71    0
+  P12   h-NbBCII10     seed_72    0
+  P12   h-NbBCII10     seed_73    0
+  P12   h-NbBCII10     seed_74    0
+  P12   h-NbBCII10     seed_75    0
+  P12   h-NbBCII10     seed_76    0
+  P12   h-NbBCII10     seed_77    0
+  P12   ozoralizumab   seed_43    0
+  P12   ozoralizumab   seed_44    0
+  P12   ozoralizumab   seed_45    0
+  P12   ozoralizumab   seed_46    0
+  P12   ozoralizumab   seed_47    0
+  P12   ozoralizumab   seed_48    0
+  P12   ozoralizumab   seed_49    0
+  P12   ozoralizumab   seed_50    0
+  P12   ozoralizumab   seed_51    0
+  P12   ozoralizumab   seed_52    0
+  P12   ozoralizumab   seed_53    0
+  P12   ozoralizumab   seed_54    0
+  P12   ozoralizumab   seed_55    0
+  P12   ozoralizumab   seed_56    0
+  P12   ozoralizumab   seed_57    0
+  P12   ozoralizumab   seed_58    0
+  P12   ozoralizumab   seed_59    0
+  P12   ozoralizumab   seed_60    0
+  P12   ozoralizumab   seed_61    0
+  P12   ozoralizumab   seed_62    0
+  P12   ozoralizumab   seed_63    0
+  P12   ozoralizumab   seed_64    0
+  P12   ozoralizumab   seed_65    0
+  P12   ozoralizumab   seed_66    0
+  P12   ozoralizumab   seed_67    0
+  P12   ozoralizumab   seed_68    0
+  P12   ozoralizumab   seed_69    0
+  P12   ozoralizumab   seed_70    0
+  P12   ozoralizumab   seed_71    0
+  P12   ozoralizumab   seed_72    0
+  P12   ozoralizumab   seed_73    0
+  P12   ozoralizumab   seed_74    0
+  P12   ozoralizumab   seed_75    0
+  P12   ozoralizumab   seed_76    0
+  P12   ozoralizumab   seed_77    0
+  P12   vobarilizumab  seed_43    0
+  P12   vobarilizumab  seed_44    0
+  P12   vobarilizumab  seed_45    0
+  P12   vobarilizumab  seed_46    0
+  P12   vobarilizumab  seed_47    0
+  P12   vobarilizumab  seed_48    0
+  P12   vobarilizumab  seed_49    0
+  P12   vobarilizumab  seed_50    0
+  P12   vobarilizumab  seed_51    0
+  P12   vobarilizumab  seed_52    0
+  P12   vobarilizumab  seed_53    0
+  P12   vobarilizumab  seed_54    0
+  P12   vobarilizumab  seed_55    0
+  P12   vobarilizumab  seed_56    0
+  P12   vobarilizumab  seed_57    0
+  P12   vobarilizumab  seed_58    0
+  P12   vobarilizumab  seed_59    0
+  P12   vobarilizumab  seed_60    0
+  P12   vobarilizumab  seed_61    0
+  P12   vobarilizumab  seed_62    0
+  P12   vobarilizumab  seed_63    0
+  P12   vobarilizumab  seed_64    0
+  P12   vobarilizumab  seed_65    0
+  P12   vobarilizumab  seed_66    0
+  P12   vobarilizumab  seed_67    0
+  P12   vobarilizumab  seed_68    0
+  P12   vobarilizumab  seed_69    0
+  P12   vobarilizumab  seed_70    0
+  P12   vobarilizumab  seed_71    0
+  P12   vobarilizumab  seed_72    0
+  P12   vobarilizumab  seed_73    0
+  P12   vobarilizumab  seed_74    0
+  P12   vobarilizumab  seed_75    0
+  P12   vobarilizumab  seed_76    0
+  P12   vobarilizumab  seed_77    0
+  P123  60E11          seed_43    0
+  P123  60E11          seed_44    0
+  P123  60E11          seed_45    0
+  P123  60E11          seed_46    0
+  P123  60E11          seed_47    0
+  P123  60E11          seed_48    0
+  P123  60E11          seed_49    0
+  P123  60E11          seed_50    0
+  P123  60E11          seed_51    0
+  P123  60E11          seed_52    0
+  P123  60E11          seed_53    0
+  P123  60E11          seed_54    0
+  P123  60E11          seed_55    0
+  P123  60E11          seed_56    0
+  P123  60E11          seed_57    0
+  P123  60E11          seed_58    0
+  P123  60E11          seed_59    0
+  P123  60E11          seed_60    0
+  P123  60E11          seed_61    0
+  P123  60E11          seed_62    0
+  P123  60E11          seed_63    0
+  P123  60E11          seed_64    0
+  P123  60E11          seed_65    0
+  P123  60E11          seed_66    0
+  P123  60E11          seed_67    0
+  P123  60E11          seed_68    0
+  P123  60E11          seed_69    0
+  P123  60E11          seed_70    0
+  P123  60E11          seed_71    0
+  P123  60E11          seed_72    0
+  P123  60E11          seed_73    0
+  P123  60E11          seed_74    0
+  P123  60E11          seed_75    0
+  P123  60E11          seed_76    0
+  P123  60E11          seed_77    0
+  P123  ADI-98218      seed_43    0
+  P123  ADI-98218      seed_44    0
+  P123  ADI-98218      seed_45    0
+  P123  ADI-98218      seed_46    0
+  P123  ADI-98218      seed_47    0
+  P123  ADI-98218      seed_48    0
+  P123  ADI-98218      seed_49    0
+  P123  ADI-98218      seed_50    0
+  P123  ADI-98218      seed_51    0
+  P123  ADI-98218      seed_52    0
+  P123  ADI-98218      seed_53    0
+  P123  ADI-98218      seed_54    0
+  P123  ADI-98218      seed_55    0
+  P123  ADI-98218      seed_56    0
+  P123  ADI-98218      seed_57    0
+  P123  ADI-98218      seed_58    0
+  P123  ADI-98218      seed_59    0
+  P123  ADI-98218      seed_60    0
+  P123  ADI-98218      seed_61    0
+  P123  ADI-98218      seed_62    0
+  P123  ADI-98218      seed_63    0
+  P123  ADI-98218      seed_64    0
+  P123  ADI-98218      seed_65    0
+  P123  ADI-98218      seed_66    0
+  P123  ADI-98218      seed_67    0
+  P123  ADI-98218      seed_68    0
+  P123  ADI-98218      seed_69    0
+  P123  ADI-98218      seed_70    0
+  P123  ADI-98218      seed_71    0
+  P123  ADI-98218      seed_72    0
+  P123  ADI-98218      seed_73    0
+  P123  ADI-98218      seed_74    0
+  P123  ADI-98218      seed_75    0
+  P123  ADI-98218      seed_76    0
+  P123  ADI-98218      seed_77    0
+  P123  ADI-98226      seed_43    0
+  P123  ADI-98226      seed_44    0
+  P123  ADI-98226      seed_45    0
+  P123  ADI-98226      seed_46    0
+  P123  ADI-98226      seed_47    0
+  P123  ADI-98226      seed_48    0
+  P123  ADI-98226      seed_49    0
+  P123  ADI-98226      seed_50    0
+  P123  ADI-98226      seed_51    0
+  P123  ADI-98226      seed_52    0
+  P123  ADI-98226      seed_53    0
+  P123  ADI-98226      seed_54    0
+  P123  ADI-98226      seed_55    0
+  P123  ADI-98226      seed_56    0
+  P123  ADI-98226      seed_57    0
+  P123  ADI-98226      seed_58    0
+  P123  ADI-98226      seed_59    0
+  P123  ADI-98226      seed_60    0
+  P123  ADI-98226      seed_61    0
+  P123  ADI-98226      seed_62    0
+  P123  ADI-98226      seed_63    0
+  P123  ADI-98226      seed_64    0
+  P123  ADI-98226      seed_65    0
+  P123  ADI-98226      seed_66    0
+  P123  ADI-98226      seed_67    0
+  P123  ADI-98226      seed_68    0
+  P123  ADI-98226      seed_69    0
+  P123  ADI-98226      seed_70    0
+  P123  ADI-98226      seed_71    0
+  P123  ADI-98226      seed_72    0
+  P123  ADI-98226      seed_73    0
+  P123  ADI-98226      seed_74    0
+  P123  ADI-98226      seed_75    0
+  P123  ADI-98226      seed_76    0
+  P123  ADI-98226      seed_77    0
+  P123  caplacizumab   seed_43    0
+  P123  caplacizumab   seed_44    0
+  P123  caplacizumab   seed_45    0
+  P123  caplacizumab   seed_46    0
+  P123  caplacizumab   seed_47    0
+  P123  caplacizumab   seed_48    0
+  P123  caplacizumab   seed_49    0
+  P123  caplacizumab   seed_50    0
+  P123  caplacizumab   seed_51    0
+  P123  caplacizumab   seed_52    0
+  P123  caplacizumab   seed_53    0
+  P123  caplacizumab   seed_54    0
+  P123  caplacizumab   seed_55    0
+  P123  caplacizumab   seed_56    0
+  P123  caplacizumab   seed_57    0
+  P123  caplacizumab   seed_58    0
+  P123  caplacizumab   seed_59    0
+  P123  caplacizumab   seed_60    0
+  P123  caplacizumab   seed_61    0
+  P123  caplacizumab   seed_62    0
+  P123  caplacizumab   seed_63    0
+  P123  caplacizumab   seed_64    0
+  P123  caplacizumab   seed_65    0
+  P123  caplacizumab   seed_66    0
+  P123  caplacizumab   seed_67    0
+  P123  caplacizumab   seed_68    0
+  P123  caplacizumab   seed_69    0
+  P123  caplacizumab   seed_70    0
+  P123  caplacizumab   seed_71    0
+  P123  caplacizumab   seed_72    0
+  P123  caplacizumab   seed_73    0
+  P123  caplacizumab   seed_74    0
+  P123  caplacizumab   seed_75    0
+  P123  caplacizumab   seed_76    0
+  P123  caplacizumab   seed_77    0
+  P123  h-NbBCII10     seed_43    0
+  P123  h-NbBCII10     seed_44    0
+  P123  h-NbBCII10     seed_45    0
+  P123  h-NbBCII10     seed_46    0
+  P123  h-NbBCII10     seed_47    0
+  P123  h-NbBCII10     seed_48    0
+  P123  h-NbBCII10     seed_49    0
+  P123  h-NbBCII10     seed_50    0
+  P123  h-NbBCII10     seed_51    0
+  P123  h-NbBCII10     seed_52    0
+  P123  h-NbBCII10     seed_53    0
+  P123  h-NbBCII10     seed_54    0
+  P123  h-NbBCII10     seed_55    0
+  P123  h-NbBCII10     seed_56    0
+  P123  h-NbBCII10     seed_57    0
+  P123  h-NbBCII10     seed_58    0
+  P123  h-NbBCII10     seed_59    0
+  P123  h-NbBCII10     seed_60    0
+  P123  h-NbBCII10     seed_61    0
+  P123  h-NbBCII10     seed_62    0
+  P123  h-NbBCII10     seed_63    0
+  P123  h-NbBCII10     seed_64    0
+  P123  h-NbBCII10     seed_65    0
+  P123  h-NbBCII10     seed_66    0
+  P123  h-NbBCII10     seed_67    0
+  P123  h-NbBCII10     seed_68    0
+  P123  h-NbBCII10     seed_69    0
+  P123  h-NbBCII10     seed_70    0
+  P123  h-NbBCII10     seed_71    0
+  P123  h-NbBCII10     seed_72    0
+  P123  h-NbBCII10     seed_73    0
+  P123  h-NbBCII10     seed_74    0
+  P123  h-NbBCII10     seed_75    0
+  P123  h-NbBCII10     seed_76    0
+  P123  h-NbBCII10     seed_77    0
+  P123  ozoralizumab   seed_43    0
+  P123  ozoralizumab   seed_44    0
+  P123  ozoralizumab   seed_45    0
+  P123  ozoralizumab   seed_46    0
+  P123  ozoralizumab   seed_47    0
+  P123  ozoralizumab   seed_48    0
+  P123  ozoralizumab   seed_49    0
+  P123  ozoralizumab   seed_50    0
+  P123  ozoralizumab   seed_51    0
+  P123  ozoralizumab   seed_52    0
+  P123  ozoralizumab   seed_53    0
+  P123  ozoralizumab   seed_54    0
+  P123  ozoralizumab   seed_55    0
+  P123  ozoralizumab   seed_56    0
+  P123  ozoralizumab   seed_57    0
+  P123  ozoralizumab   seed_58    0
+  P123  ozoralizumab   seed_59    0
+  P123  ozoralizumab   seed_60    0
+  P123  ozoralizumab   seed_61    0
+  P123  ozoralizumab   seed_62    0
+  P123  ozoralizumab   seed_63    0
+  P123  ozoralizumab   seed_64    0
+  P123  ozoralizumab   seed_65    0
+  P123  ozoralizumab   seed_66    0
+  P123  ozoralizumab   seed_67    0
+  P123  ozoralizumab   seed_68    0
+  P123  ozoralizumab   seed_69    0
+  P123  ozoralizumab   seed_70    0
+  P123  ozoralizumab   seed_71    0
+  P123  ozoralizumab   seed_72    0
+  P123  ozoralizumab   seed_73    0
+  P123  ozoralizumab   seed_74    0
+  P123  ozoralizumab   seed_75    0
+  P123  ozoralizumab   seed_76    0
+  P123  ozoralizumab   seed_77    0
+  P123  vobarilizumab  seed_43    0
+  P123  vobarilizumab  seed_44    0
+  P123  vobarilizumab  seed_45    0
+  P123  vobarilizumab  seed_46    0
+  P123  vobarilizumab  seed_47    0
+  P123  vobarilizumab  seed_48    0
+  P123  vobarilizumab  seed_49    0
+  P123  vobarilizumab  seed_50    0
+  P123  vobarilizumab  seed_51    0
+  P123  vobarilizumab  seed_52    0
+  P123  vobarilizumab  seed_53    0
+  P123  vobarilizumab  seed_54    0
+  P123  vobarilizumab  seed_55    0
+  P123  vobarilizumab  seed_56    0
+  P123  vobarilizumab  seed_57    0
+  P123  vobarilizumab  seed_58    0
+  P123  vobarilizumab  seed_59    0
+  P123  vobarilizumab  seed_60    0
+  P123  vobarilizumab  seed_61    0
+  P123  vobarilizumab  seed_62    0
+  P123  vobarilizumab  seed_63    0
+  P123  vobarilizumab  seed_64    0
+  P123  vobarilizumab  seed_65    0
+  P123  vobarilizumab  seed_66    0
+  P123  vobarilizumab  seed_67    0
+  P123  vobarilizumab  seed_68    0
+  P123  vobarilizumab  seed_69    0
+  P123  vobarilizumab  seed_70    0
+  P123  vobarilizumab  seed_71    0
+  P123  vobarilizumab  seed_72    0
+  P123  vobarilizumab  seed_73    0
+  P123  vobarilizumab  seed_74    0
+  P123  vobarilizumab  seed_75    0
+  P123  vobarilizumab  seed_76    0
+  P123  vobarilizumab  seed_77    0
+全部 490 个任务完成: /data1/cyx/CD3-VHH/3_small_generate_eval_490
+
+[2026-12-23T07:31:24+08:00] 初筛: 判定 pass 候选 -> /data1/cyx/CD3-VHH/3_small_generate_eval_490/pass_candidates.json
+[gate=both] 任务 490 个 / 候选 490 个
+  pass=0  review=2  exclude=488  去重输入=0
+写出 /data1/cyx/CD3-VHH/3_small_generate_eval_490/pass_candidates.json
+[2026-12-23T07:31:24+08:00] 初筛完成: 0 个输入可进入扩大生产
+[2026-12-23T07:31:24+08:00] 490-design run finished rc=0

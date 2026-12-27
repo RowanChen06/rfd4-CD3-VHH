@@ -1,0 +1,24 @@
+{
+  "artifact_bytes": 43664374,
+  "artifacts": 188,
+  "campaign_documents": 13,
+  "campaigns": 1,
+  "config_snapshots": 14,
+  "criteria": 5,
+  "criteria_sets": 2,
+  "criterion_results": 70,
+  "designs": 14,
+  "imported_events": 154,
+  "input_attributes": 168,
+  "inputs": 14,
+  "metric_observations": 1477,
+  "oracle_evaluations": 28,
+  "oracle_predictions": 28,
+  "passer_evaluations": 28,
+  "run_artifacts": 77,
+  "run_gpu_hours": 0.598,
+  "run_statuses": {
+    "completed": 14
+  },
+  "runs": 14
+}

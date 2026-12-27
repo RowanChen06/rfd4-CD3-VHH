@@ -1,0 +1,62 @@
+{
+  "id": "cd3vhh-af3dual-v1",
+  "name": "CD3-VHH AF3 dual-threshold passer criteria v1",
+  "role": "primary",
+  "frozen_at": "2026-11-30T03:10:00+08:00",
+  "version": "v1",
+  "immutable": true,
+  "supersedes": null,
+  "source_note": "AF3 双阈值（pAE + pLDDT）是 VHH/CDR 设计文献中的通用口径；Rfantibody 与 Zhang et al. 采用 pAE < 5 且 pLDDT > 0.9 作为 cut-off。本文件把该口径版本化为账本可注册的 criteria_set。",
+  "definition_note": "基准合格线（passer）：AF3 重折叠后的整体 pAE < 5.0 A 且整体 pLDDT > 0.9（本项目指标为 0-100 尺度，等价于 > 90.0），且设计链界面 min ipae_coi <= 2.0 A（‘落在合理范围’取账本已冻结的 cd3vhh-antibody-v1:c1 阈值，不另立新数）。高质量带：pAE < 4.0 且 pLDDT > 0.9。灰色区间 4 <= pAE < 7 记为 reserve 备用池，不计入 passer。缺失指标按 missing 处理，既不算 pass 也不算 fail，不得按 0 计。",
+  "metric_scale": {
+    "oracle_ppi.overall_pae": "angstrom (A), lower is better",
+    "oracle_ppi.overall_plddt": "0-100 scale, higher is better; pLDDT>0.9 文献口径等价于 >90.0",
+    "oracle_ppi.min_ipae_coi": "angstrom (A), lower is better"
+  },
+  "tiers": {
+    "high_quality": "oracle_ppi.overall_pae < 4.0 AND oracle_ppi.overall_plddt > 90.0",
+    "baseline_pass": "oracle_ppi.overall_pae < 5.0 AND oracle_ppi.overall_plddt > 90.0 AND oracle_ppi.min_ipae_coi <= 2.0",
+    "gray_zone_reserve": "4.0 <= oracle_ppi.overall_pae < 7.0 (备用池；不计入 passer，也不计入 fail)",
+    "fail": "未落入以上任何一档",
+    "missing": "任一必需指标缺失"
+  },
+  "criteria": [
+    {
+      "id": "cd3vhh-af3dual-v1:c1",
+      "label": "oracle_ppi.overall_pae < 5.0",
+      "metric": "oracle_ppi.overall_pae",
+      "oracle_role": "on-target",
+      "operator": "<",
+      "threshold": 5.0,
+      "missing": "missing"
+    },
+    {
+      "id": "cd3vhh-af3dual-v1:c2",
+      "label": "oracle_ppi.overall_plddt > 90.0 (文献口径 pLDDT > 0.9)",
+      "metric": "oracle_ppi.overall_plddt",
+      "oracle_role": "on-target",
+      "operator": ">",
+      "threshold": 90.0,
+      "missing": "missing"
+    },
+    {
+      "id": "cd3vhh-af3dual-v1:c3",
+      "label": "oracle_ppi.min_ipae_coi <= 2.0",
+      "metric": "oracle_ppi.min_ipae_coi",
+      "oracle_role": "on-target",
+      "operator": "<=",
+      "threshold": 2.0,
+      "missing": "missing"
+    }
+  ],
+  "companion_criteria_set": {
+    "id": "cd3vhh-antibody-v1",
+    "relation": "并行口径，不互相替代",
+    "rationale": "cd3vhh-antibody-v1 是账本在 2026-11-29 已冻结的官方 antibody 判据（界面 min ipae_coi <= 2.0 且对齐抗原后 VHH 全原子 RMSD <= 2.0 A），衡量界面是否成立；cd3vhh-af3dual-v1 衡量绝对置信度（整体 pAE/pLDDT）。两者同时报告，剔除决策以两份口径的并集/交集显式标注。"
+  },
+  "versioning_policy": [
+    "本 criteria_set 一经注册不得原地修改阈值。",
+    "如需收紧或放宽（例如 pAE < 4 的严格版、或 pLDDT > 0.85 的宽松版），创建 cd3vhh-af3dual-v2 并保留 v1 的历史判定。",
+    "每条 passer 判定必须同时记录 criteria_set_id 与评估时的设计指标快照，便于事后复核。"
+  ]
+}

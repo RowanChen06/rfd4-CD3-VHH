@@ -1,0 +1,9 @@
+[2026-12-25T16:19:12+08:00] START GPUs 0: P123/h-NbBCII10/seed_43_rep0/seed_43 (replicates=200, batch=8, jobs=1, attempt=1, seed=43)
+[2026-12-25T16:19:12+08:00]   job 0 -> GPU 0 (pid 3325712)
+[2026-12-25T17:43:40+08:00] DONE GPUs 0: P123/h-NbBCII10/seed_43_rep0/seed_43, 200 CIF(s), 5068 s
+[2026-12-25T17:43:40+08:00] START GPUs 0: P123/h-NbBCII10/seed_43_rep0/seed_47 (replicates=200, batch=8, jobs=1, attempt=1, seed=47)
+[2026-12-25T17:43:40+08:00]   job 0 -> GPU 0 (pid 3343058)
+[2026-12-25T19:08:19+08:00] DONE GPUs 0: P123/h-NbBCII10/seed_43_rep0/seed_47, 200 CIF(s), 5079 s
+[2026-12-25T19:08:19+08:00] START GPUs 0: P123/h-NbBCII10/seed_45_rep4/seed_51 (replicates=200, batch=8, jobs=1, attempt=1, seed=51)
+[2026-12-25T19:08:19+08:00]   job 0 -> GPU 0 (pid 3359115)
+[2026-12-25T20:32:32+08:00] DONE GPUs 0: P123/h-NbBCII10/seed_45_rep4/seed_51, 200 CIF(s), 5053 s

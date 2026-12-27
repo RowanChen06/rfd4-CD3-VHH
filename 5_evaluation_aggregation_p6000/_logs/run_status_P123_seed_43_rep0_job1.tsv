@@ -1,0 +1,2 @@
+mode	arm	job	gpu	started	finished	exit_code	rows	elapsed_seconds	log
+P123	seed_43_rep0	1	1	2026-12-26T18:11:37+08:00	2026-12-26T18:33:43+08:00	0	125	1326	/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job1_P123_seed_43_rep0_20261226_181038.log

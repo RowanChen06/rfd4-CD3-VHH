@@ -1,0 +1,25 @@
+{
+  "artifacts": {
+    "design_index": "artifact_15856d8db20745aa",
+    "generate_log": "artifact_783c9607e71b4176",
+    "hotspot_audit": "artifact_17e658554eb9451e",
+    "run_info": "artifact_292f6a3a375c4b4f",
+    "run_status": "artifact_b9489ece57434910",
+    "sample_manifest.tsv": "artifact_52c1c3fbeb83467e",
+    "verify_report": "artifact_26ef413739a7443c"
+  },
+  "batch": "b02",
+  "designs_in_ledger": 100,
+  "event_file": "/home/usr001/CD3-VHH/0_campaign_ledger/runs/run_scale_P12_ADI-98218_b02/events.jsonl",
+  "events": 201,
+  "ingest": {
+    "imported": 201,
+    "skipped": 0
+  },
+  "metric_observations": 800,
+  "problems": [],
+  "reconcile_ok": true,
+  "run_id": "run_scale_P12_ADI-98218_b02",
+  "run_status": "completed",
+  "write_state": "written"
+}

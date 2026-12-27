@@ -1,0 +1,35 @@
+{
+  "id": "unique_v1",
+  "status": "FROZEN",
+  "frozen_at": "2026-11-29T23:55:00+08:00",
+  "scope": "campaign_cd3vhh_vhh_v1：pilot 14 设计与 scale P12/ADI-98218 全局 rep0..499；仅对已生成并完成 AF3 评估的设计计算簇",
+  "sequence_source": "generated CIF 中 VHH 链（chain H）的 one-letter 序列",
+  "levels": {
+    "L0_exact_duplicate": {
+      "method": "sha256 of one-letter VHH sequence",
+      "threshold": "identical",
+      "purpose": "剔除逐位重复设计"
+    },
+    "L1_sequence_cluster": {
+      "method": "global pairwise alignment + single-linkage connected components",
+      "identity_threshold": 0.95,
+      "aligner": "Biopython PairwiseAligner",
+      "substitution_matrix": "BLOSUM62",
+      "gap_open": -10.0,
+      "gap_extend": -0.5,
+      "tool_versions": {
+        "biopython": "1.88",
+        "gemmi": "0.7.5"
+      }
+    }
+  },
+  "representative_rule": "评估前取簇内最小 global_rep；评估后优先最低 oracle_ppi.min_ipae_coi，其次最低 refolded_target_aligned_binder_rmsd.rmsd，最后最小 global_rep",
+  "structural_uniqueness": "NOT_INCLUDED：结构/表位聚类（FoldSeek 等）未安装，留待 unique_v2；本轮不得声称结构唯一",
+  "execution_status": "NOT_YET_COMPUTED",
+  "artifact_contract": "AF3 评估完成后输出 reports/unique_v1_clusters.tsv（列：design_id, sequence_sha256, cluster_id, is_representative），并注册为账本 artifact",
+  "prohibitions": [
+    "不得在评估完成前声称 unique passers",
+    "不得把 missing 指标当作通过或失败参与聚类代表选择",
+    "不得修改本文件；如需变更，新建 unique_v2 并重新计算全量设计"
+  ]
+}

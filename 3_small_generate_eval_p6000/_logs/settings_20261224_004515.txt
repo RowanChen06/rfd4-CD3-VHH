@@ -1,0 +1,8 @@
+input_root=/data1/cyx/CD3-VHH/2_annotated-cif/inputs
+out_root=/data1/cyx/CD3-VHH/3_small_generate_eval_p6000
+frameworks=17 (117G03_seed_101 50A11_seed_101 60E11 60E11_seed_101 ADI-96831_seed_10024 ADI-98211_seed_101 ADI-98214_seed_42 ADI-98218 ADI-98218_seed_10086 ADI-98220_seed_10024 ADI-98224_seed_42 ADI-98226 ADI-98226_seed_42 caplacizumab h-NbBCII10 ozoralizumab vobarilizumab)
+batches=P12 P123
+num_replicates=7
+seeds=47
+n_tasks=34
+metrics_mode=enabled (af3_ppi+af3_apo; all refolding oracles AF3)

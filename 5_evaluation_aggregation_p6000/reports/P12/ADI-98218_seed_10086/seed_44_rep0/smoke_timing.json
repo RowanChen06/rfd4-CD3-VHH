@@ -1,0 +1,13 @@
+{
+  "mode": "P12",
+  "arm": "seed_44_rep0",
+  "smoke_elapsed_seconds": 90,
+  "smoke_rows": 2,
+  "seconds_per_design_single_gpu": 45.0,
+  "expected_designs": 1000,
+  "projected_gpu_hours": 12.5,
+  "projected_wall_hours": 1.56,
+  "gpu_hours_cap": 40.0,
+  "split_threshold": 32.0,
+  "decision": "SINGLE_PASS"
+}

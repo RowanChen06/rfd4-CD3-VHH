@@ -1,0 +1,67 @@
+{
+  "resource_filename": "CD3__ozoralizumab__P12.cif",
+  "resource_sha256": "7ecfa2716c4f2dd35b0658f9a07bc0cb611dba8b1a18dea4ce66e50c7762f059",
+  "source": {
+    "path": "/home/usr001/CD3-VHH/VHH/ozoralizumab/mzb1_7AAH__VHH_ozoralizumab_cdr123.cif.zst",
+    "sha256": "5790383600b09be030690ba0032b41b963c6f26156bdf086a1e8517171ace9f6",
+    "selection_reason": "官方 annotated 模板",
+    "converted_from": null,
+    "parse_preset": "ANNOTATED_CIF",
+    "assembly": "1",
+    "path_kind": "annotated_template"
+  },
+  "fixed_target_chains": [
+    "D",
+    "E"
+  ],
+  "framework_ranges": [
+    {
+      "sentinel_res_id": 23,
+      "min": 13,
+      "max": 13
+    },
+    {
+      "sentinel_res_id": 38,
+      "min": 9,
+      "max": 10
+    },
+    {
+      "sentinel_res_id": 76,
+      "min": 12,
+      "max": 21
+    }
+  ],
+  "hotspot_atoms": 2,
+  "parse_presets": {
+    "antigen": "DISTILLATION",
+    "framework": "ANNOTATED_CIF"
+  },
+  "versions": {
+    "rfd4-proteina": "0.0.3",
+    "atomworks": "3.0.4",
+    "biotite": "1.6.0",
+    "torch": "2.14.1+cu132"
+  },
+  "pre_save_validation": "passed",
+  "post_reload_validation": "passed",
+  "exported_entity_sequence_references": "passed",
+  "atom_identity_bonds_charge_segments_conditions_roundtrip": "passed",
+  "check_annotated_cif": {
+    "script": "/home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/skills/rfd4-proteina-annotated-cif/scripts/check_annotated_cif.sh",
+    "returncode": 0,
+    "errors": 0,
+    "warnings": 3,
+    "notes": 0
+  },
+  "regression_compare": {
+    "status": "equivalent",
+    "old_file": "/home/usr001/CD3-VHH/CD3_VHH_8_inputs/inputs/CD3__VHH_ozoralizumab__P12.cif",
+    "detail": "原子身份/坐标/条件注解/键图一致（仅文件级时间戳除外）"
+  },
+  "framework_sequences": {
+    "framework_sequence": "EVQLVESGGGLVQPGGSLRLSCWVRQAPGKGLEWVSYPDSVKGRFTISRDNAKNTLYLQMNSLRPEDTAVYYCRGQGTLVTVS",
+    "cdr_sequences": null
+  },
+  "default_cdr_lengths": null,
+  "reference_alignment_ca_rmsd_A": null
+}

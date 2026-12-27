@@ -1,0 +1,1606 @@
+{
+  "cdr_table": {
+    "p151": {
+      "CDR1": {
+        "range": "25-32",
+        "seq": "SGSAVSDY"
+      },
+      "CDR2": {
+        "range": "50-59",
+        "seq": "AITSGGDTDY"
+      },
+      "CDR3": {
+        "range": "95-106",
+        "seq": "CNAVRTSPSPSV"
+      }
+    },
+    "p481": {
+      "CDR1": {
+        "range": "25-32",
+        "seq": "SGSAVSDY"
+      },
+      "CDR2": {
+        "range": "50-59",
+        "seq": "AITSGGDTDY"
+      },
+      "CDR3": {
+        "range": "95-106",
+        "seq": "CNAVRTSPSPSV"
+      }
+    },
+    "p412": {
+      "CDR1": {
+        "range": "25-32",
+        "seq": "SGSAVSSY"
+      },
+      "CDR2": {
+        "range": "50-59",
+        "seq": "AITSGGDTDY"
+      },
+      "CDR3": {
+        "range": "95-106",
+        "seq": "CNAVRTSPSADV"
+      }
+    },
+    "p116": {
+      "CDR1": {
+        "range": "25-32",
+        "seq": "SGSSVSSY"
+      },
+      "CDR2": {
+        "range": "50-59",
+        "seq": "AITSGGDTDY"
+      },
+      "CDR3": {
+        "range": "95-106",
+        "seq": "CNATYVGSAPSV"
+      }
+    },
+    "p017": {
+      "CDR1": {
+        "range": "25-32",
+        "seq": "SGSAVSDY"
+      },
+      "CDR2": {
+        "range": "50-59",
+        "seq": "AITSGGDTDY"
+      },
+      "CDR3": {
+        "range": "95-106",
+        "seq": "CNAVRTSPVPDV"
+      }
+    },
+    "p365": {
+      "CDR1": {
+        "range": "25-32",
+        "seq": "SGSSVSSY"
+      },
+      "CDR2": {
+        "range": "50-59",
+        "seq": "AITSGGDTDY"
+      },
+      "CDR3": {
+        "range": "95-106",
+        "seq": "CNATYVGNAPDV"
+      }
+    },
+    "p445": {
+      "CDR1": {
+        "range": "25-32",
+        "seq": "SGSAVSDY"
+      },
+      "CDR2": {
+        "range": "50-59",
+        "seq": "AITSGGDTDY"
+      },
+      "CDR3": {
+        "range": "95-106",
+        "seq": "CNATRVYPSPSV"
+      }
+    },
+    "p194": {
+      "CDR1": {
+        "range": "25-32",
+        "seq": "SGSSVSSY"
+      },
+      "CDR2": {
+        "range": "50-59",
+        "seq": "AITSGGDTDY"
+      },
+      "CDR3": {
+        "range": "95-106",
+        "seq": "CNATYVGNAPDV"
+      }
+    },
+    "p496": {
+      "CDR1": {
+        "range": "25-32",
+        "seq": "SGSAVSDY"
+      },
+      "CDR2": {
+        "range": "50-59",
+        "seq": "AITSGGDTDY"
+      },
+      "CDR3": {
+        "range": "95-106",
+        "seq": "CNATRVSPSPDV"
+      }
+    },
+    "p358": {
+      "CDR1": {
+        "range": "25-32",
+        "seq": "SGSSVSSY"
+      },
+      "CDR2": {
+        "range": "50-59",
+        "seq": "AITSGGSTDY"
+      },
+      "CDR3": {
+        "range": "95-106",
+        "seq": "CNATYVGSAPDV"
+      }
+    },
+    "p467": {
+      "CDR1": {
+        "range": "25-32",
+        "seq": "SGSSVSSY"
+      },
+      "CDR2": {
+        "range": "50-59",
+        "seq": "AITSGGSTDY"
+      },
+      "CDR3": {
+        "range": "95-106",
+        "seq": "CNAVYVGSNPSV"
+      }
+    },
+    "p124": {
+      "CDR1": {
+        "range": "25-32",
+        "seq": "SGSAVSDY"
+      },
+      "CDR2": {
+        "range": "50-59",
+        "seq": "AITSGGSTDY"
+      },
+      "CDR3": {
+        "range": "95-106",
+        "seq": "CNATRVYPSPDV"
+      }
+    }
+  },
+  "mutation_region_counts": {
+    "CDR1": 304,
+    "CDR2": 53,
+    "CDR3": 203
+  },
+  "children_by_touched_regions": {
+    "IDENTICAL": 145,
+    "CDR1": 105,
+    "CDR2": 12,
+    "CDR3": 41,
+    "CDR1+CDR3": 94,
+    "CDR1+CDR2": 14,
+    "CDR1+CDR2+CDR3": 16,
+    "CDR2+CDR3": 5
+  },
+  "mutation_positions": {
+    "27": {
+      "region": "CDR1",
+      "count": 171
+    },
+    "28": {
+      "region": "CDR1",
+      "count": 43
+    },
+    "29": {
+      "region": "CDR1",
+      "count": 3
+    },
+    "30": {
+      "region": "CDR1",
+      "count": 25
+    },
+    "31": {
+      "region": "CDR1",
+      "count": 60
+    },
+    "32": {
+      "region": "CDR1",
+      "count": 2
+    },
+    "50": {
+      "region": "CDR2",
+      "count": 1
+    },
+    "51": {
+      "region": "CDR2",
+      "count": 5
+    },
+    "52": {
+      "region": "CDR2",
+      "count": 16
+    },
+    "53": {
+      "region": "CDR2",
+      "count": 6
+    },
+    "54": {
+      "region": "CDR2",
+      "count": 4
+    },
+    "56": {
+      "region": "CDR2",
+      "count": 16
+    },
+    "58": {
+      "region": "CDR2",
+      "count": 5
+    },
+    "98": {
+      "region": "CDR3",
+      "count": 12
+    },
+    "99": {
+      "region": "CDR3",
+      "count": 7
+    },
+    "100": {
+      "region": "CDR3",
+      "count": 8
+    },
+    "101": {
+      "region": "CDR3",
+      "count": 13
+    },
+    "102": {
+      "region": "CDR3",
+      "count": 35
+    },
+    "103": {
+      "region": "CDR3",
+      "count": 76
+    },
+    "104": {
+      "region": "CDR3",
+      "count": 2
+    },
+    "105": {
+      "region": "CDR3",
+      "count": 50
+    }
+  },
+  "mutation_positions_per_parent": {
+    "p017": {
+      "27": 15,
+      "28": 3,
+      "29": 2,
+      "30": 2,
+      "31": 2,
+      "52": 1,
+      "58": 2,
+      "98": 2,
+      "100": 2,
+      "101": 1,
+      "103": 3,
+      "105": 1
+    },
+    "p116": {
+      "27": 19,
+      "28": 5,
+      "30": 4,
+      "31": 8,
+      "51": 1,
+      "52": 1,
+      "102": 11,
+      "103": 1,
+      "105": 10
+    },
+    "p124": {
+      "27": 14,
+      "28": 1,
+      "29": 1,
+      "30": 2,
+      "31": 2,
+      "52": 2,
+      "53": 2,
+      "54": 1,
+      "56": 5,
+      "98": 1,
+      "101": 1,
+      "103": 12,
+      "105": 1
+    },
+    "p151": {
+      "27": 15,
+      "28": 2,
+      "30": 3,
+      "31": 1,
+      "32": 1,
+      "51": 1,
+      "52": 1,
+      "56": 2,
+      "58": 1,
+      "99": 1,
+      "100": 1,
+      "101": 1,
+      "103": 13,
+      "105": 9
+    },
+    "p194": {
+      "27": 11,
+      "28": 6,
+      "30": 2,
+      "31": 10,
+      "51": 3,
+      "52": 2,
+      "98": 3,
+      "99": 1,
+      "102": 2,
+      "103": 2,
+      "105": 2
+    },
+    "p358": {
+      "27": 14,
+      "28": 3,
+      "30": 3,
+      "31": 9,
+      "53": 2,
+      "56": 4,
+      "99": 2,
+      "102": 13,
+      "105": 4
+    },
+    "p365": {
+      "27": 12,
+      "28": 6,
+      "30": 1,
+      "31": 10,
+      "52": 1,
+      "98": 2,
+      "101": 1,
+      "102": 1,
+      "103": 6,
+      "105": 2
+    },
+    "p412": {
+      "27": 10,
+      "28": 2,
+      "30": 1,
+      "31": 5,
+      "52": 2,
+      "54": 1,
+      "58": 1,
+      "98": 1,
+      "101": 1,
+      "103": 12,
+      "104": 1,
+      "105": 1
+    },
+    "p445": {
+      "27": 13,
+      "28": 2,
+      "30": 2,
+      "31": 2,
+      "50": 1,
+      "52": 3,
+      "100": 1,
+      "101": 2,
+      "103": 6,
+      "104": 1,
+      "105": 4
+    },
+    "p467": {
+      "27": 9,
+      "28": 8,
+      "30": 1,
+      "31": 8,
+      "52": 1,
+      "56": 4,
+      "98": 1,
+      "99": 3,
+      "102": 8,
+      "103": 1,
+      "105": 6
+    },
+    "p481": {
+      "27": 20,
+      "28": 2,
+      "30": 2,
+      "31": 1,
+      "32": 1,
+      "52": 1,
+      "53": 2,
+      "54": 1,
+      "56": 1,
+      "98": 2,
+      "100": 3,
+      "101": 2,
+      "103": 16,
+      "105": 10
+    },
+    "p496": {
+      "27": 19,
+      "28": 3,
+      "30": 2,
+      "31": 2,
+      "52": 1,
+      "54": 1,
+      "58": 1,
+      "100": 1,
+      "101": 4,
+      "103": 4
+    }
+  },
+  "children_identical_to_other_parent": [
+    {
+      "child": "design_P12_ADI-98218_rep151__f015_rep0",
+      "parent_id": "p151",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep151__f015_rep1",
+      "parent_id": "p151",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep151__f015_rep2",
+      "parent_id": "p151",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep151__f015_rep3",
+      "parent_id": "p151",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep151__f015_rep5",
+      "parent_id": "p151",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep151__f015_rep6",
+      "parent_id": "p151",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep151__f015_rep7",
+      "parent_id": "p151",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep151__f015_rep8",
+      "parent_id": "p151",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep151__f015_rep9",
+      "parent_id": "p151",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep151__f015_rep10",
+      "parent_id": "p151",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep151__f025_rep11",
+      "parent_id": "p151",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep151__f035_rep2",
+      "parent_id": "p151",
+      "equals_parents": [
+        "p017"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep194__f015_rep0",
+      "parent_id": "p194",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep194__f015_rep1",
+      "parent_id": "p194",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep194__f015_rep5",
+      "parent_id": "p194",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep194__f015_rep6",
+      "parent_id": "p194",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep194__f015_rep7",
+      "parent_id": "p194",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep194__f015_rep10",
+      "parent_id": "p194",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep194__f015_rep11",
+      "parent_id": "p194",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep194__f025_rep0",
+      "parent_id": "p194",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep194__f025_rep3",
+      "parent_id": "p194",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep194__f025_rep4",
+      "parent_id": "p194",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep194__f025_rep8",
+      "parent_id": "p194",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep194__f035_rep10",
+      "parent_id": "p194",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep365__f015_rep2",
+      "parent_id": "p365",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep365__f015_rep3",
+      "parent_id": "p365",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep365__f015_rep4",
+      "parent_id": "p365",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep365__f015_rep5",
+      "parent_id": "p365",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep365__f015_rep7",
+      "parent_id": "p365",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep365__f015_rep8",
+      "parent_id": "p365",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep365__f015_rep9",
+      "parent_id": "p365",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep365__f015_rep10",
+      "parent_id": "p365",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep365__f015_rep11",
+      "parent_id": "p365",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep365__f025_rep3",
+      "parent_id": "p365",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep365__f025_rep4",
+      "parent_id": "p365",
+      "equals_parents": [
+        "p365",
+        "p194"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep481__f015_rep0",
+      "parent_id": "p481",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep481__f015_rep4",
+      "parent_id": "p481",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep481__f015_rep5",
+      "parent_id": "p481",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep481__f015_rep7",
+      "parent_id": "p481",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep481__f015_rep8",
+      "parent_id": "p481",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep481__f015_rep9",
+      "parent_id": "p481",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep481__f015_rep10",
+      "parent_id": "p481",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep481__f015_rep11",
+      "parent_id": "p481",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    },
+    {
+      "child": "design_P12_ADI-98218_rep481__f025_rep8",
+      "parent_id": "p481",
+      "equals_parents": [
+        "p151",
+        "p481"
+      ]
+    }
+  ],
+  "duplicate_child_sequences": [
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPDVSWGQGTLVTVSS",
+      "n": 23,
+      "children": [
+        "design_P12_ADI-98218_rep194__f015_rep0",
+        "design_P12_ADI-98218_rep194__f015_rep1",
+        "design_P12_ADI-98218_rep194__f015_rep5",
+        "design_P12_ADI-98218_rep194__f015_rep6",
+        "design_P12_ADI-98218_rep194__f015_rep7",
+        "design_P12_ADI-98218_rep194__f015_rep10",
+        "design_P12_ADI-98218_rep194__f015_rep11",
+        "design_P12_ADI-98218_rep194__f025_rep0",
+        "design_P12_ADI-98218_rep194__f025_rep3",
+        "design_P12_ADI-98218_rep194__f025_rep4",
+        "design_P12_ADI-98218_rep194__f025_rep8",
+        "design_P12_ADI-98218_rep194__f035_rep10",
+        "design_P12_ADI-98218_rep365__f015_rep2",
+        "design_P12_ADI-98218_rep365__f015_rep3",
+        "design_P12_ADI-98218_rep365__f015_rep4",
+        "design_P12_ADI-98218_rep365__f015_rep5",
+        "design_P12_ADI-98218_rep365__f015_rep7",
+        "design_P12_ADI-98218_rep365__f015_rep8",
+        "design_P12_ADI-98218_rep365__f015_rep9",
+        "design_P12_ADI-98218_rep365__f015_rep10",
+        "design_P12_ADI-98218_rep365__f015_rep11",
+        "design_P12_ADI-98218_rep365__f025_rep3",
+        "design_P12_ADI-98218_rep365__f025_rep4"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPSPSVSWGQGTLVTVSS",
+      "n": 20,
+      "children": [
+        "design_P12_ADI-98218_rep151__f015_rep0",
+        "design_P12_ADI-98218_rep151__f015_rep1",
+        "design_P12_ADI-98218_rep151__f015_rep2",
+        "design_P12_ADI-98218_rep151__f015_rep3",
+        "design_P12_ADI-98218_rep151__f015_rep5",
+        "design_P12_ADI-98218_rep151__f015_rep6",
+        "design_P12_ADI-98218_rep151__f015_rep7",
+        "design_P12_ADI-98218_rep151__f015_rep8",
+        "design_P12_ADI-98218_rep151__f015_rep9",
+        "design_P12_ADI-98218_rep151__f015_rep10",
+        "design_P12_ADI-98218_rep151__f025_rep11",
+        "design_P12_ADI-98218_rep481__f015_rep0",
+        "design_P12_ADI-98218_rep481__f015_rep4",
+        "design_P12_ADI-98218_rep481__f015_rep5",
+        "design_P12_ADI-98218_rep481__f015_rep7",
+        "design_P12_ADI-98218_rep481__f015_rep8",
+        "design_P12_ADI-98218_rep481__f015_rep9",
+        "design_P12_ADI-98218_rep481__f015_rep10",
+        "design_P12_ADI-98218_rep481__f015_rep11",
+        "design_P12_ADI-98218_rep481__f025_rep8"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPVPDVSWGQGTLVTVSS",
+      "n": 15,
+      "children": [
+        "design_P12_ADI-98218_rep017__f015_rep0",
+        "design_P12_ADI-98218_rep017__f015_rep1",
+        "design_P12_ADI-98218_rep017__f015_rep2",
+        "design_P12_ADI-98218_rep017__f015_rep4",
+        "design_P12_ADI-98218_rep017__f015_rep5",
+        "design_P12_ADI-98218_rep017__f015_rep6",
+        "design_P12_ADI-98218_rep017__f015_rep7",
+        "design_P12_ADI-98218_rep017__f015_rep9",
+        "design_P12_ADI-98218_rep017__f015_rep10",
+        "design_P12_ADI-98218_rep017__f015_rep11",
+        "design_P12_ADI-98218_rep017__f025_rep0",
+        "design_P12_ADI-98218_rep017__f025_rep1",
+        "design_P12_ADI-98218_rep017__f025_rep9",
+        "design_P12_ADI-98218_rep017__f025_rep10",
+        "design_P12_ADI-98218_rep151__f035_rep2"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVYPSPSVSWGQGTLVTVSS",
+      "n": 15,
+      "children": [
+        "design_P12_ADI-98218_rep445__f015_rep0",
+        "design_P12_ADI-98218_rep445__f015_rep2",
+        "design_P12_ADI-98218_rep445__f015_rep3",
+        "design_P12_ADI-98218_rep445__f015_rep4",
+        "design_P12_ADI-98218_rep445__f015_rep5",
+        "design_P12_ADI-98218_rep445__f015_rep6",
+        "design_P12_ADI-98218_rep445__f015_rep7",
+        "design_P12_ADI-98218_rep445__f015_rep8",
+        "design_P12_ADI-98218_rep445__f015_rep9",
+        "design_P12_ADI-98218_rep445__f015_rep10",
+        "design_P12_ADI-98218_rep445__f015_rep11",
+        "design_P12_ADI-98218_rep445__f025_rep1",
+        "design_P12_ADI-98218_rep445__f025_rep2",
+        "design_P12_ADI-98218_rep445__f025_rep6",
+        "design_P12_ADI-98218_rep445__f025_rep8"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGSTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVYPSPDVSWGQGTLVTVSS",
+      "n": 14,
+      "children": [
+        "design_P12_ADI-98218_rep124__f015_rep0",
+        "design_P12_ADI-98218_rep124__f015_rep1",
+        "design_P12_ADI-98218_rep124__f015_rep2",
+        "design_P12_ADI-98218_rep124__f015_rep3",
+        "design_P12_ADI-98218_rep124__f015_rep4",
+        "design_P12_ADI-98218_rep124__f015_rep5",
+        "design_P12_ADI-98218_rep124__f015_rep6",
+        "design_P12_ADI-98218_rep124__f015_rep7",
+        "design_P12_ADI-98218_rep124__f015_rep8",
+        "design_P12_ADI-98218_rep124__f015_rep9",
+        "design_P12_ADI-98218_rep124__f015_rep10",
+        "design_P12_ADI-98218_rep124__f025_rep4",
+        "design_P12_ADI-98218_rep124__f035_rep8",
+        "design_P12_ADI-98218_rep124__f035_rep9"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPSADVSWGQGTLVTVSS",
+      "n": 14,
+      "children": [
+        "design_P12_ADI-98218_rep412__f015_rep1",
+        "design_P12_ADI-98218_rep412__f015_rep2",
+        "design_P12_ADI-98218_rep412__f015_rep3",
+        "design_P12_ADI-98218_rep412__f015_rep4",
+        "design_P12_ADI-98218_rep412__f015_rep6",
+        "design_P12_ADI-98218_rep412__f015_rep7",
+        "design_P12_ADI-98218_rep412__f015_rep8",
+        "design_P12_ADI-98218_rep412__f015_rep9",
+        "design_P12_ADI-98218_rep412__f015_rep10",
+        "design_P12_ADI-98218_rep412__f015_rep11",
+        "design_P12_ADI-98218_rep412__f025_rep3",
+        "design_P12_ADI-98218_rep412__f025_rep6",
+        "design_P12_ADI-98218_rep412__f025_rep9",
+        "design_P12_ADI-98218_rep412__f035_rep5"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSSYVMGWYRQAPGKQREFVSAITSGGSTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVYVGSNPSVSWGQGTLVTVSS",
+      "n": 14,
+      "children": [
+        "design_P12_ADI-98218_rep467__f015_rep0",
+        "design_P12_ADI-98218_rep467__f015_rep1",
+        "design_P12_ADI-98218_rep467__f015_rep2",
+        "design_P12_ADI-98218_rep467__f015_rep3",
+        "design_P12_ADI-98218_rep467__f015_rep4",
+        "design_P12_ADI-98218_rep467__f015_rep5",
+        "design_P12_ADI-98218_rep467__f015_rep6",
+        "design_P12_ADI-98218_rep467__f015_rep8",
+        "design_P12_ADI-98218_rep467__f015_rep9",
+        "design_P12_ADI-98218_rep467__f015_rep10",
+        "design_P12_ADI-98218_rep467__f015_rep11",
+        "design_P12_ADI-98218_rep467__f025_rep1",
+        "design_P12_ADI-98218_rep467__f025_rep8",
+        "design_P12_ADI-98218_rep467__f035_rep9"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVSPSPDVSWGQGTLVTVSS",
+      "n": 13,
+      "children": [
+        "design_P12_ADI-98218_rep496__f015_rep0",
+        "design_P12_ADI-98218_rep496__f015_rep1",
+        "design_P12_ADI-98218_rep496__f015_rep3",
+        "design_P12_ADI-98218_rep496__f015_rep6",
+        "design_P12_ADI-98218_rep496__f015_rep7",
+        "design_P12_ADI-98218_rep496__f015_rep8",
+        "design_P12_ADI-98218_rep496__f015_rep9",
+        "design_P12_ADI-98218_rep496__f015_rep11",
+        "design_P12_ADI-98218_rep496__f025_rep2",
+        "design_P12_ADI-98218_rep496__f025_rep5",
+        "design_P12_ADI-98218_rep496__f025_rep9",
+        "design_P12_ADI-98218_rep496__f035_rep9",
+        "design_P12_ADI-98218_rep496__f035_rep11"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSSYVMGWYRQAPGKQREFVSAITSGGSTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGSAPDVSWGQGTLVTVSS",
+      "n": 11,
+      "children": [
+        "design_P12_ADI-98218_rep358__f015_rep2",
+        "design_P12_ADI-98218_rep358__f015_rep3",
+        "design_P12_ADI-98218_rep358__f015_rep5",
+        "design_P12_ADI-98218_rep358__f015_rep6",
+        "design_P12_ADI-98218_rep358__f015_rep7",
+        "design_P12_ADI-98218_rep358__f015_rep10",
+        "design_P12_ADI-98218_rep358__f015_rep11",
+        "design_P12_ADI-98218_rep358__f025_rep3",
+        "design_P12_ADI-98218_rep358__f025_rep5",
+        "design_P12_ADI-98218_rep358__f025_rep6",
+        "design_P12_ADI-98218_rep358__f025_rep9"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGSAPSVSWGQGTLVTVSS",
+      "n": 7,
+      "children": [
+        "design_P12_ADI-98218_rep116__f015_rep1",
+        "design_P12_ADI-98218_rep116__f015_rep2",
+        "design_P12_ADI-98218_rep116__f015_rep3",
+        "design_P12_ADI-98218_rep116__f015_rep4",
+        "design_P12_ADI-98218_rep116__f015_rep5",
+        "design_P12_ADI-98218_rep116__f015_rep6",
+        "design_P12_ADI-98218_rep116__f015_rep8"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGDAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPSPSVSWGQGTLVTVSS",
+      "n": 5,
+      "children": [
+        "design_P12_ADI-98218_rep151__f015_rep11",
+        "design_P12_ADI-98218_rep151__f025_rep10",
+        "design_P12_ADI-98218_rep151__f035_rep9",
+        "design_P12_ADI-98218_rep481__f025_rep5",
+        "design_P12_ADI-98218_rep481__f035_rep3"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSNYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPDVSWGQGTLVTVSS",
+      "n": 5,
+      "children": [
+        "design_P12_ADI-98218_rep194__f015_rep8",
+        "design_P12_ADI-98218_rep194__f025_rep1",
+        "design_P12_ADI-98218_rep365__f025_rep7",
+        "design_P12_ADI-98218_rep365__f025_rep9",
+        "design_P12_ADI-98218_rep365__f025_rep11"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGDSVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGSAPSVSWGQGTLVTVSS",
+      "n": 4,
+      "children": [
+        "design_P12_ADI-98218_rep116__f015_rep11",
+        "design_P12_ADI-98218_rep116__f025_rep5",
+        "design_P12_ADI-98218_rep116__f025_rep10",
+        "design_P12_ADI-98218_rep116__f035_rep10"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPDVSWGQGTLVTVSS",
+      "n": 4,
+      "children": [
+        "design_P12_ADI-98218_rep194__f015_rep4",
+        "design_P12_ADI-98218_rep194__f025_rep9",
+        "design_P12_ADI-98218_rep365__f025_rep8",
+        "design_P12_ADI-98218_rep365__f035_rep0"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGDAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPVPDVSWGQGTLVTVSS",
+      "n": 3,
+      "children": [
+        "design_P12_ADI-98218_rep017__f015_rep3",
+        "design_P12_ADI-98218_rep017__f015_rep8",
+        "design_P12_ADI-98218_rep017__f035_rep7"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPVPDVSWGQGTLVTVSS",
+      "n": 3,
+      "children": [
+        "design_P12_ADI-98218_rep017__f025_rep3",
+        "design_P12_ADI-98218_rep017__f025_rep8",
+        "design_P12_ADI-98218_rep017__f035_rep5"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSDYVMGWYRQAPGKQREFVSAITSGGSTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVYVGSNPSVSWGQGTLVTVSS",
+      "n": 3,
+      "children": [
+        "design_P12_ADI-98218_rep467__f025_rep3",
+        "design_P12_ADI-98218_rep467__f025_rep6",
+        "design_P12_ADI-98218_rep467__f035_rep0"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGTAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVSPSPDVSWGQGTLVTVSS",
+      "n": 3,
+      "children": [
+        "design_P12_ADI-98218_rep496__f015_rep5",
+        "design_P12_ADI-98218_rep496__f015_rep10",
+        "design_P12_ADI-98218_rep496__f025_rep11"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGSAPSVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep116__f015_rep7",
+        "design_P12_ADI-98218_rep116__f025_rep0"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGTSVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGSAPSVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep116__f015_rep9",
+        "design_P12_ADI-98218_rep116__f035_rep3"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPSVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep116__f015_rep10",
+        "design_P12_ADI-98218_rep194__f025_rep2"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVYPSPDVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep124__f015_rep11",
+        "design_P12_ADI-98218_rep124__f025_rep0"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGDAVSDYVMGWYRQAPGKQREFVSAITSGGSTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVYPSPDVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep124__f025_rep2",
+        "design_P12_ADI-98218_rep124__f035_rep3"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGSTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVYPNPDVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep124__f025_rep6",
+        "design_P12_ADI-98218_rep124__f025_rep9"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGSTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVYPAPDVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep124__f025_rep11",
+        "design_P12_ADI-98218_rep124__f035_rep5"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGDAVSDYVMGWYRQAPGKQREFVSAIDSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVYPSPDVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep124__f035_rep4",
+        "design_P12_ADI-98218_rep445__f035_rep7"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPTPSVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep151__f025_rep6",
+        "design_P12_ADI-98218_rep481__f025_rep3"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGDAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPTPAVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep151__f035_rep3",
+        "design_P12_ADI-98218_rep151__f035_rep8"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGQSVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPDVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep194__f035_rep2",
+        "design_P12_ADI-98218_rep365__f035_rep10"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSSYVMGWYRQAPGKQREFVSAITSGGSTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPDVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep358__f015_rep0",
+        "design_P12_ADI-98218_rep358__f015_rep8"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGTSVSSYVMGWYRQAPGKQREFVSAITSGGSTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGSAPDVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep358__f025_rep2",
+        "design_P12_ADI-98218_rep358__f035_rep8"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSNVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPDVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep365__f025_rep5",
+        "design_P12_ADI-98218_rep365__f025_rep10"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGDAVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPSADVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep412__f025_rep11",
+        "design_P12_ADI-98218_rep412__f035_rep9"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGTAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVYPSPSVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep445__f025_rep3",
+        "design_P12_ADI-98218_rep445__f035_rep11"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGDAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVYPSPSVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep445__f025_rep5",
+        "design_P12_ADI-98218_rep445__f025_rep11"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGDAVSDYVMGWYRQAPGKQREFVSAIDSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVYPSPSVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep445__f025_rep7",
+        "design_P12_ADI-98218_rep445__f035_rep4"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGDSVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVSPSPDVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep496__f025_rep6",
+        "design_P12_ADI-98218_rep496__f035_rep3"
+      ]
+    }
+  ],
+  "duplicate_cross_parent": [
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPDVSWGQGTLVTVSS",
+      "n": 23,
+      "children": [
+        "design_P12_ADI-98218_rep194__f015_rep0",
+        "design_P12_ADI-98218_rep194__f015_rep1",
+        "design_P12_ADI-98218_rep194__f015_rep5",
+        "design_P12_ADI-98218_rep194__f015_rep6",
+        "design_P12_ADI-98218_rep194__f015_rep7",
+        "design_P12_ADI-98218_rep194__f015_rep10",
+        "design_P12_ADI-98218_rep194__f015_rep11",
+        "design_P12_ADI-98218_rep194__f025_rep0",
+        "design_P12_ADI-98218_rep194__f025_rep3",
+        "design_P12_ADI-98218_rep194__f025_rep4",
+        "design_P12_ADI-98218_rep194__f025_rep8",
+        "design_P12_ADI-98218_rep194__f035_rep10",
+        "design_P12_ADI-98218_rep365__f015_rep2",
+        "design_P12_ADI-98218_rep365__f015_rep3",
+        "design_P12_ADI-98218_rep365__f015_rep4",
+        "design_P12_ADI-98218_rep365__f015_rep5",
+        "design_P12_ADI-98218_rep365__f015_rep7",
+        "design_P12_ADI-98218_rep365__f015_rep8",
+        "design_P12_ADI-98218_rep365__f015_rep9",
+        "design_P12_ADI-98218_rep365__f015_rep10",
+        "design_P12_ADI-98218_rep365__f015_rep11",
+        "design_P12_ADI-98218_rep365__f025_rep3",
+        "design_P12_ADI-98218_rep365__f025_rep4"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPSPSVSWGQGTLVTVSS",
+      "n": 20,
+      "children": [
+        "design_P12_ADI-98218_rep151__f015_rep0",
+        "design_P12_ADI-98218_rep151__f015_rep1",
+        "design_P12_ADI-98218_rep151__f015_rep2",
+        "design_P12_ADI-98218_rep151__f015_rep3",
+        "design_P12_ADI-98218_rep151__f015_rep5",
+        "design_P12_ADI-98218_rep151__f015_rep6",
+        "design_P12_ADI-98218_rep151__f015_rep7",
+        "design_P12_ADI-98218_rep151__f015_rep8",
+        "design_P12_ADI-98218_rep151__f015_rep9",
+        "design_P12_ADI-98218_rep151__f015_rep10",
+        "design_P12_ADI-98218_rep151__f025_rep11",
+        "design_P12_ADI-98218_rep481__f015_rep0",
+        "design_P12_ADI-98218_rep481__f015_rep4",
+        "design_P12_ADI-98218_rep481__f015_rep5",
+        "design_P12_ADI-98218_rep481__f015_rep7",
+        "design_P12_ADI-98218_rep481__f015_rep8",
+        "design_P12_ADI-98218_rep481__f015_rep9",
+        "design_P12_ADI-98218_rep481__f015_rep10",
+        "design_P12_ADI-98218_rep481__f015_rep11",
+        "design_P12_ADI-98218_rep481__f025_rep8"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPVPDVSWGQGTLVTVSS",
+      "n": 15,
+      "children": [
+        "design_P12_ADI-98218_rep017__f015_rep0",
+        "design_P12_ADI-98218_rep017__f015_rep1",
+        "design_P12_ADI-98218_rep017__f015_rep2",
+        "design_P12_ADI-98218_rep017__f015_rep4",
+        "design_P12_ADI-98218_rep017__f015_rep5",
+        "design_P12_ADI-98218_rep017__f015_rep6",
+        "design_P12_ADI-98218_rep017__f015_rep7",
+        "design_P12_ADI-98218_rep017__f015_rep9",
+        "design_P12_ADI-98218_rep017__f015_rep10",
+        "design_P12_ADI-98218_rep017__f015_rep11",
+        "design_P12_ADI-98218_rep017__f025_rep0",
+        "design_P12_ADI-98218_rep017__f025_rep1",
+        "design_P12_ADI-98218_rep017__f025_rep9",
+        "design_P12_ADI-98218_rep017__f025_rep10",
+        "design_P12_ADI-98218_rep151__f035_rep2"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGDAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPSPSVSWGQGTLVTVSS",
+      "n": 5,
+      "children": [
+        "design_P12_ADI-98218_rep151__f015_rep11",
+        "design_P12_ADI-98218_rep151__f025_rep10",
+        "design_P12_ADI-98218_rep151__f035_rep9",
+        "design_P12_ADI-98218_rep481__f025_rep5",
+        "design_P12_ADI-98218_rep481__f035_rep3"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSNYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPDVSWGQGTLVTVSS",
+      "n": 5,
+      "children": [
+        "design_P12_ADI-98218_rep194__f015_rep8",
+        "design_P12_ADI-98218_rep194__f025_rep1",
+        "design_P12_ADI-98218_rep365__f025_rep7",
+        "design_P12_ADI-98218_rep365__f025_rep9",
+        "design_P12_ADI-98218_rep365__f025_rep11"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPDVSWGQGTLVTVSS",
+      "n": 4,
+      "children": [
+        "design_P12_ADI-98218_rep194__f015_rep4",
+        "design_P12_ADI-98218_rep194__f025_rep9",
+        "design_P12_ADI-98218_rep365__f025_rep8",
+        "design_P12_ADI-98218_rep365__f035_rep0"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSSVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPSVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep116__f015_rep10",
+        "design_P12_ADI-98218_rep194__f025_rep2"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGDAVSDYVMGWYRQAPGKQREFVSAIDSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATRVYPSPDVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep124__f035_rep4",
+        "design_P12_ADI-98218_rep445__f035_rep7"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGSAVSDYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNAVRTSPTPSVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep151__f025_rep6",
+        "design_P12_ADI-98218_rep481__f025_rep3"
+      ]
+    },
+    {
+      "seq": "EVQLLESGGGLVQPGGSLRLSCAASGQSVSSYVMGWYRQAPGKQREFVSAITSGGDTDYGDFVKGRFTISRDNSKNTVYLQMNSLRAEDTAVYYCNATYVGNAPDVSWGQGTLVTVSS",
+      "n": 2,
+      "children": [
+        "design_P12_ADI-98218_rep194__f035_rep2",
+        "design_P12_ADI-98218_rep365__f035_rep10"
+      ]
+    }
+  ],
+  "parent_distance_matrix": {
+    "p151": {
+      "p151": 0,
+      "p481": 0,
+      "p412": 3,
+      "p116": 8,
+      "p017": 2,
+      "p365": 9,
+      "p445": 3,
+      "p194": 9,
+      "p496": 3,
+      "p358": 10,
+      "p467": 8,
+      "p124": 5
+    },
+    "p481": {
+      "p151": 0,
+      "p481": 0,
+      "p412": 3,
+      "p116": 8,
+      "p017": 2,
+      "p365": 9,
+      "p445": 3,
+      "p194": 9,
+      "p496": 3,
+      "p358": 10,
+      "p467": 8,
+      "p124": 5
+    },
+    "p412": {
+      "p151": 3,
+      "p481": 3,
+      "p412": 0,
+      "p116": 9,
+      "p017": 3,
+      "p365": 8,
+      "p445": 6,
+      "p194": 8,
+      "p496": 4,
+      "p358": 9,
+      "p467": 9,
+      "p124": 6
+    },
+    "p116": {
+      "p151": 8,
+      "p481": 8,
+      "p412": 9,
+      "p116": 0,
+      "p017": 9,
+      "p365": 2,
+      "p445": 6,
+      "p194": 2,
+      "p496": 7,
+      "p358": 2,
+      "p467": 3,
+      "p124": 8
+    },
+    "p017": {
+      "p151": 2,
+      "p481": 2,
+      "p412": 3,
+      "p116": 9,
+      "p017": 0,
+      "p365": 8,
+      "p445": 5,
+      "p194": 8,
+      "p496": 3,
+      "p358": 9,
+      "p467": 9,
+      "p124": 5
+    },
+    "p365": {
+      "p151": 9,
+      "p481": 9,
+      "p412": 8,
+      "p116": 2,
+      "p017": 8,
+      "p365": 0,
+      "p445": 7,
+      "p194": 0,
+      "p496": 6,
+      "p358": 2,
+      "p467": 5,
+      "p124": 7
+    },
+    "p445": {
+      "p151": 3,
+      "p481": 3,
+      "p412": 6,
+      "p116": 6,
+      "p017": 5,
+      "p365": 7,
+      "p445": 0,
+      "p194": 7,
+      "p496": 2,
+      "p358": 8,
+      "p467": 8,
+      "p124": 2
+    },
+    "p194": {
+      "p151": 9,
+      "p481": 9,
+      "p412": 8,
+      "p116": 2,
+      "p017": 8,
+      "p365": 0,
+      "p445": 7,
+      "p194": 0,
+      "p496": 6,
+      "p358": 2,
+      "p467": 5,
+      "p124": 7
+    },
+    "p496": {
+      "p151": 3,
+      "p481": 3,
+      "p412": 4,
+      "p116": 7,
+      "p017": 3,
+      "p365": 6,
+      "p445": 2,
+      "p194": 6,
+      "p496": 0,
+      "p358": 7,
+      "p467": 9,
+      "p124": 2
+    },
+    "p358": {
+      "p151": 10,
+      "p481": 10,
+      "p412": 9,
+      "p116": 2,
+      "p017": 9,
+      "p365": 2,
+      "p445": 8,
+      "p194": 2,
+      "p496": 7,
+      "p358": 0,
+      "p467": 3,
+      "p124": 6
+    },
+    "p467": {
+      "p151": 8,
+      "p481": 8,
+      "p412": 9,
+      "p116": 3,
+      "p017": 9,
+      "p365": 5,
+      "p445": 8,
+      "p194": 5,
+      "p496": 9,
+      "p358": 3,
+      "p467": 0,
+      "p124": 8
+    },
+    "p124": {
+      "p151": 5,
+      "p481": 5,
+      "p412": 6,
+      "p116": 8,
+      "p017": 5,
+      "p365": 7,
+      "p445": 2,
+      "p194": 7,
+      "p496": 2,
+      "p358": 6,
+      "p467": 8,
+      "p124": 0
+    }
+  },
+  "parent_pair_detail": {
+    "p151|p481": "",
+    "p151|p412": "D31S;P104A;S105D;",
+    "p151|p116": "A28S;D31S;V98T;R99Y;T100V;S101G;P102S;S103A;",
+    "p151|p017": "S103V;S105D;",
+    "p151|p365": "A28S;D31S;V98T;R99Y;T100V;S101G;P102N;S103A;S105D;",
+    "p151|p445": "V98T;T100V;S101Y;",
+    "p151|p194": "A28S;D31S;V98T;R99Y;T100V;S101G;P102N;S103A;S105D;",
+    "p151|p496": "V98T;T100V;S105D;",
+    "p151|p358": "A28S;D31S;D56S;V98T;R99Y;T100V;S101G;P102S;S103A;S105D;",
+    "p151|p467": "A28S;D31S;D56S;R99Y;T100V;S101G;P102S;S103N;",
+    "p151|p124": "D56S;V98T;T100V;S101Y;S105D;",
+    "p481|p412": "D31S;P104A;S105D;",
+    "p481|p116": "A28S;D31S;V98T;R99Y;T100V;S101G;P102S;S103A;",
+    "p481|p017": "S103V;S105D;",
+    "p481|p365": "A28S;D31S;V98T;R99Y;T100V;S101G;P102N;S103A;S105D;",
+    "p481|p445": "V98T;T100V;S101Y;",
+    "p481|p194": "A28S;D31S;V98T;R99Y;T100V;S101G;P102N;S103A;S105D;",
+    "p481|p496": "V98T;T100V;S105D;",
+    "p481|p358": "A28S;D31S;D56S;V98T;R99Y;T100V;S101G;P102S;S103A;S105D;",
+    "p481|p467": "A28S;D31S;D56S;R99Y;T100V;S101G;P102S;S103N;",
+    "p481|p124": "D56S;V98T;T100V;S101Y;S105D;",
+    "p412|p116": "A28S;V98T;R99Y;T100V;S101G;P102S;S103A;A104P;D105S;",
+    "p412|p017": "S31D;S103V;A104P;",
+    "p412|p365": "A28S;V98T;R99Y;T100V;S101G;P102N;S103A;A104P;",
+    "p412|p445": "S31D;V98T;T100V;S101Y;A104P;D105S;",
+    "p412|p194": "A28S;V98T;R99Y;T100V;S101G;P102N;S103A;A104P;",
+    "p412|p496": "S31D;V98T;T100V;A104P;",
+    "p412|p358": "A28S;D56S;V98T;R99Y;T100V;S101G;P102S;S103A;A104P;",
+    "p412|p467": "A28S;D56S;R99Y;T100V;S101G;P102S;S103N;A104P;D105S;",
+    "p412|p124": "S31D;D56S;V98T;T100V;S101Y;A104P;",
+    "p116|p017": "S28A;S31D;T98V;Y99R;V100T;G101S;S102P;A103V;S105D;",
+    "p116|p365": "S102N;S105D;",
+    "p116|p445": "S28A;S31D;Y99R;G101Y;S102P;A103S;",
+    "p116|p194": "S102N;S105D;",
+    "p116|p496": "S28A;S31D;Y99R;G101S;S102P;A103S;S105D;",
+    "p116|p358": "D56S;S105D;",
+    "p116|p467": "D56S;T98V;A103N;",
+    "p116|p124": "S28A;S31D;D56S;Y99R;G101Y;S102P;A103S;S105D;",
+    "p017|p365": "A28S;D31S;V98T;R99Y;T100V;S101G;P102N;V103A;",
+    "p017|p445": "V98T;T100V;S101Y;V103S;D105S;",
+    "p017|p194": "A28S;D31S;V98T;R99Y;T100V;S101G;P102N;V103A;",
+    "p017|p496": "V98T;T100V;V103S;",
+    "p017|p358": "A28S;D31S;D56S;V98T;R99Y;T100V;S101G;P102S;V103A;",
+    "p017|p467": "A28S;D31S;D56S;R99Y;T100V;S101G;P102S;V103N;D105S;",
+    "p017|p124": "D56S;V98T;T100V;S101Y;V103S;",
+    "p365|p445": "S28A;S31D;Y99R;G101Y;N102P;A103S;D105S;",
+    "p365|p194": "",
+    "p365|p496": "S28A;S31D;Y99R;G101S;N102P;A103S;",
+    "p365|p358": "D56S;N102S;",
+    "p365|p467": "D56S;T98V;N102S;A103N;D105S;",
+    "p365|p124": "S28A;S31D;D56S;Y99R;G101Y;N102P;A103S;",
+    "p445|p194": "A28S;D31S;R99Y;Y101G;P102N;S103A;S105D;",
+    "p445|p496": "Y101S;S105D;",
+    "p445|p358": "A28S;D31S;D56S;R99Y;Y101G;P102S;S103A;S105D;",
+    "p445|p467": "A28S;D31S;D56S;T98V;R99Y;Y101G;P102S;S103N;",
+    "p445|p124": "D56S;S105D;",
+    "p194|p496": "S28A;S31D;Y99R;G101S;N102P;A103S;",
+    "p194|p358": "D56S;N102S;",
+    "p194|p467": "D56S;T98V;N102S;A103N;D105S;",
+    "p194|p124": "S28A;S31D;D56S;Y99R;G101Y;N102P;A103S;",
+    "p496|p358": "A28S;D31S;D56S;R99Y;S101G;P102S;S103A;",
+    "p496|p467": "A28S;D31S;D56S;T98V;R99Y;S101G;P102S;S103N;D105S;",
+    "p496|p124": "D56S;S101Y;",
+    "p358|p467": "T98V;A103N;D105S;",
+    "p358|p124": "S28A;S31D;Y99R;G101Y;S102P;A103S;",
+    "p467|p124": "S28A;S31D;V98T;Y99R;G101Y;S102P;N103S;S105D;"
+  }
+}

@@ -1,0 +1,33 @@
+  OK seed_53 ADI-98218_seed_10086/seed_44_rep0/seed_53 reps=0..199 n=200
+  OK seed_54 ADI-98218_seed_10086/seed_44_rep0/seed_54 reps=0..199 n=200
+  OK seed_55 ADI-98218_seed_10086/seed_44_rep0/seed_55 reps=0..199 n=200
+  OK seed_56 ADI-98218_seed_10086/seed_44_rep0/seed_56 reps=0..199 n=200
+  OK seed_57 ADI-98218_seed_10086/seed_44_rep0/seed_57 reps=0..199 n=200
+OK  mode=P12 arm=seed_44_rep0 designs=1000  created_links=0  retargeted_links=0  existing_links=1000
+    framework=ADI-98218_seed_10086  arm=seed_44_rep0  farm=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0
+    manifest=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0/_manifest.tsv  sequence_meta=1000/1000
+    seed 分布={'seed_53': 200, 'seed_54': 200, 'seed_55': 200, 'seed_56': 200, 'seed_57': 200}
+[2026-12-26T17:54:40+08:00] Hydra 解析（零 GPU）→ /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/resolved_evaluate.yaml
+  OK   oracle_ppi.oracle_name = af3_ppi
+  OK   oracle_apo.oracle_name = af3_apo
+  OK   未混入 of3 oracle
+  OK   metrics_tags 解析出 9 个标签（预期 9）
+  OK   标签不含 unconditional_refolding
+  OK   标签不含 motif_scaffold_refolding
+  OK   标签不含 sm_binder_refolding
+  OK   标签不含 ame_refolding
+  OK   标签不含 disco_refolding
+  OK   标签不含 dna_refolding
+  OK   标签不含 developability
+  OK   标签含 design
+  OK   标签含 antibody
+  OK   标签含 ppi_refolding
+  OK   标签含 apo_refolding
+  OK   pre_oracle_filters 已移除
+  OK   delete_failing_pre_oracle = false
+  OK   农场 CIF 计数 1000 == 1000
+  OK   AF3_IMAGE 存在
+  OK   AF3 权重 af3.bin(.zst) 存在
+  OK   FOLDSEEK_EXEC 可执行
+[2026-12-26T17:54:49+08:00] check PASS（mode=P12 arm=seed_44_rep0, GPU 0 1 2 3 4 5 6 7 空闲, /data1 3308 GiB 可用）
+[2026-12-26T17:54:50+08:00] 分片评估：mode=P12 arm=seed_44_rep0 njobs=8 expected=1000 gpus=0 1 2 3 4 5 6 7

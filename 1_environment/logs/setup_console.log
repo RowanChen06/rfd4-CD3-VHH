@@ -1,0 +1,313 @@
+nohup: ignoring input
+CD3-VHH 独立环境搭建开始: 2026-11-29T19:08:29+08:00
+日志: /home/usr001/CD3-VHH/1_environment/logs/setup_20261129_190829.log
+
+=== [0/9] 约束自检（GPU 0-3 / 磁盘 / upstream） ===
+  [info] GPU 白名单: CUDA_VISIBLE_DEVICES=0,1,2,3（4-7 不可见）
+  [info] 0, NVIDIA H200 NVL, 143771 MiB
+  [info] 1, NVIDIA H200 NVL, 143771 MiB
+  [info] 2, NVIDIA H200 NVL, 143771 MiB
+  [info] 3, NVIDIA H200 NVL, 143771 MiB
+  [ OK ] 磁盘可用 53 GiB
+  [ OK ] upstream 播种来源齐全
+
+=== [1/9] 建立 CD3 自有 RFD4 源码副本 ===
+  [ OK ] 源码副本创建: /home/usr001/CD3-VHH/1_environment/src/RFD4-Proteina-main
+
+=== [2/9] 建立 CD3 自有 Python 解释器（uv 托管 3.12.10） ===
+  [ OK ] CPython 3.12.10 硬链接就位: /home/usr001/CD3-VHH/1_environment/python/cpython-3.12.10-linux-x86_64-gnu
+  [info] Python 3.12.10
+
+=== [3/9] 准备 uv 构建缓存（供离线/快速安装） ===
+  [ OK ] uv 缓存 硬链接就位: /home/usr001/CD3-VHH/1_environment/uv_cache
+
+=== [4/9] 创建 CD3 自有 venv 并安装依赖（atomworks[ml,openbabel] + all-cuda13） ===
+[env][FATAL] CD3 venv 不存在: /home/usr001/CD3-VHH/1_environment/.venv
+            先运行: bash /home/usr001/CD3-VHH/1_environment/setup_and_preflight.sh
+Using CPython 3.12.10 interpreter at: python/cpython-3.12.10-linux-x86_64-gnu/bin/python3.12
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate
+  [ OK ] venv 创建: /home/usr001/CD3-VHH/1_environment/.venv
+Resolved 1 package in 218ms
+Installed 1 package in 137ms
+ + uv==0.13.4
+  [info] torch 约束: torch>=2.11,<3
+  [info] 索引配置: /etc/uv/uv.toml（内网 nexus pypi 代理）
+Using Python 3.12.10 environment at: /home/usr001/CD3-VHH/1_environment/.venv
+Resolved 209 packages in 1.61s
+   Building rfd4-proteina @ file:///home/usr001/CD3-VHH/1_environment/src/RFD4-Proteina-main
+      Built rfd4-proteina @ file:///home/usr001/CD3-VHH/1_environment/src/RFD4-Proteina-main
+Prepared 3 packages in 701ms
+Installed 209 packages in 617ms
+ + accelerate==1.16.0
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiohttp-cors==0.8.1
+ + aiosignal==1.4.0
+ + anarcii==2.0.8
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + antlr4-python3-runtime==4.9.3
+ + anyio==4.16.0
+ + apache-tvm-ffi==0.1.16
+ + assertpy==2.36.1
+ + astor==0.8.1
+ + atomworks==3.0.4
+ + attrs==26.1.0
+ + attrs-strict==1.0.1
+ + beartype==0.23.1
+ + bionemo-ir==0.2.2
+ + biopython==1.88
+ + biotite==1.6.0
+ + biotraj==1.2.2
+ + boto3==1.44.13
+ + botocore==1.44.13
+ + cattrs==26.2.1
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cloudpickle==3.1.3
+ + colorful==0.5.8
+ + contourpy==1.4.0
+ + cryptography==50.0.2
+ + cuda-bindings==13.5.0
+ + cuda-core==1.2.2
+ + cuda-pathfinder==1.9.1
+ + cuda-python==13.5.0
+ + cuda-toolkit==13.2.2
+ + cuequivariance==0.13.0
+ + cuequivariance-ops-cu13==0.13.0
+ + cuequivariance-ops-torch-cu13==0.13.0
+ + cuequivariance-torch==0.13.0
+ + cwevals==0.0.1b3
+ + cycler==0.12.1
+ + cython==3.3.2
+ + cytoolz==1.2.0
+ + decorator==5.3.2
+ + distlib==0.4.4
+ + distro==1.9.0
+ + einops==0.8.2
+ + environs==11.2.1
+ + fastapi==0.165.0
+ + filelock==3.32.7
+ + fire==0.7.1
+ + flexcache==0.3
+ + flexparser==0.4
+ + fonttools==4.69.1
+ + frozendict==2.5.1
+ + frozenlist==1.8.0
+ + fsspec==2026.9.0
+ + gemmi==0.7.5
+ + google-api-core==2.44.0
+ + google-auth==2.63.1
+ + googleapis-common-protos==1.76.0
+ + grpcio==1.85.4
+ + h11==0.16.0
+ + hf-xet==1.8.0
+ + httpcore==1.0.9
+ + httptools==0.9.0
+ + httpx==0.29.0
+ + huggingface-hub==1.33.0
+ + hydra-core==1.3.8
+ + idna==3.20
+ + ihm==2.13
+ + jaxtyping==0.3.11
+ + jinja2==3.1.6
+ + jmespath==1.1.0
+ + joblib==1.6.0
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + kalign-python==3.6.0
+ + kiwisolver==1.5.1
+ + lightning==2.6.6
+ + lightning-utilities==0.15.3
+ + llvmlite==0.50.0
+ + loguru==0.8.0
+ + lru-dict==1.4.1
+ + markdown-it-py==4.3.0
+ + markupsafe==3.0.4
+ + marshmallow==4.4.0
+ + matplotlib==3.11.2
+ + mdurl==0.1.2
+ + mmh3==5.3.1
+ + modelcif==1.6
+ + mpmath==1.3.0
+ + msgpack==1.2.4
+ + multidict==7.2.1
+ + mypy-extensions==1.2.0
+ + narwhals==2.29.0
+ + networkx==3.7
+ + numba==0.68.1
+ + numpy==2.5.5
+ + nvidia-cublas==13.4.1.3
+ + nvidia-cuda-cupti==13.2.86
+ + nvidia-cuda-nvrtc==13.2.86
+ + nvidia-cuda-runtime==13.2.86
+ + nvidia-cudnn-cu13==9.24.0.43
+ + nvidia-cufft==12.2.0.57
+ + nvidia-cufile==1.17.1.22
+ + nvidia-curand==10.4.2.66
+ + nvidia-cusolver==12.2.0.11
+ + nvidia-cusparse==12.7.10.12
+ + nvidia-cusparselt-cu13==0.8.1
+ + nvidia-cutlass-dsl==4.5.3
+ + nvidia-cutlass-dsl-libs-base==4.5.3
+ + nvidia-ml-py==13.615.71
+ + nvidia-nccl-cu13==2.30.7
+ + nvidia-nvjitlink==13.5.37
+ + nvidia-nvshmem-cu13==3.4.5
+ + nvidia-nvtx==13.2.86
+ + omegaconf==2.3.1
+ + openbabel-wheel==3.1.1.23
+ + opencensus==0.11.4
+ + opencensus-context==0.1.3
+ + opentelemetry-api==1.45.2
+ + opentelemetry-exporter-otlp-proto-common==1.45.2
+ + opentelemetry-exporter-prometheus==0.66b2
+ + opentelemetry-proto==1.45.2
+ + opentelemetry-sdk==1.45.2
+ + opentelemetry-semantic-conventions==0.66b2
+ + opt-einsum==3.4.0
+ + packaging==26.4
+ + pandas==2.3.3
+ + peft==0.21.3
+ + pillow==13.0.0
+ + pint==0.26.2
+ + platformdirs==4.14.9
+ + posebusters==0.6.5
+ + prometheus-client==0.26.0
+ + propcache==0.5.4
+ + proto-plus==1.29.0
+ + protobuf==7.36.2
+ + psutil==7.2.2
+ + py-spy==0.4.4
+ + py3dmol==3.0.0
+ + pyarrow==26.0.1
+ + pyasn1==0.6.5
+ + pyasn1-modules==0.4.2
+ + pycparser==3.12
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.0
+ + pymol-remote==1.1.0
+ + pyparsing==3.3.3
+ + python-dateutil==2.9.0.post0
+ + python-discovery==1.9.8
+ + python-dotenv==1.2.4
+ + pytorch-lightning==2.6.6
+ + pytz==2026.6
+ + pyyaml==6.0.4
+ + ray==2.56.1
+ + rdkit==2025.9.6
+ + referencing==0.37.0
+ + regex==2026.11.25
+ + requests==2.34.2
+ + rfd4-proteina==0.0.3 (from file:///home/usr001/CD3-VHH/1_environment/src/RFD4-Proteina-main)
+ + rich==15.0.0
+ + rootutils==1.0.7
+ + rpds-py==2026.9.1
+ + s3transfer==0.19.3
+ + safetensors==0.8.0
+ + scikit-learn==1.9.1
+ + scipy==1.18.1
+ + setuptools==84.2.1
+ + shellingham==1.5.4
+ + six==1.17.0
+ + smart-open==10.0.1
+ + sniffio==1.3.1
+ + sortedcontainers==2.4.0
+ + sparse==0.19.3
+ + starlette==1.10.0
+ + sympy==1.14.0
+ + termcolor==3.3.0
+ + threadpoolctl==3.8.0
+ + tmol==0.2.0
+ + tmol-ops-cu13==0.2.0
+ + tokenizers==0.23.3
+ + toolz==1.2.0
+ + torch==2.14.1+cu132
+ + torchmetrics==1.9.0
+ + tqdm==4.70.1
+ + transformers==5.24.1
+ + triton==3.8.0
+ + typer==0.29.3
+ + typing-extensions==4.16.0
+ + typing-inspect==0.9.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + uvicorn==0.55.0
+ + uvloop==0.21.0
+ + virtualenv==21.15.14
+ + wadler-lindig==0.1.8
+ + wandb==0.31.2
+ + watchfiles==1.3.0
+ + websockets==17.4
+ + wrapt==2.5.2
+ + xxhash==4.1.0
+ + yarl==1.25.1
+ + zstandard==0.25.0
+Using Python 3.12.10 environment at: /home/usr001/CD3-VHH/1_environment/.venv
+Checked 210 packages in 8ms
+All installed packages are compatible
+  [ OK ] 依赖安装完成；rfd4-generate -> /home/usr001/CD3-VHH/1_environment/.venv/bin/rfd4-generate
+
+=== [5/9] 就位 CD3 自有数据/权重/缓存 ===
+  [ OK ] OF3 运行时镜像 硬链接就位: /home/usr001/CD3-VHH/1_environment/data_path/openfold3/runtime
+  [ OK ] OF3 权重 硬链接就位: /home/usr001/CD3-VHH/1_environment/data_path/openfold3/weights
+  [ OK ] OF3 JAX 缓存 硬链接就位: /home/usr001/CD3-VHH/1_environment/data_path/openfold3/jax_cache
+  [ OK ] HF 权重缓存 硬链接就位: /home/usr001/CD3-VHH/1_environment/hf_cache/hub
+  [ OK ] 原生 AF3 权重 硬链接就位: /home/usr001/CD3-VHH/1_environment/models/af3.bin
+  [ OK ] MSA 缓存（一次性迁移播种） 硬链接就位: /home/usr001/CD3-VHH/1_environment/msa_cache
+
+=== [6/9] 写入源码副本 .env.local（运行期兜底配置） ===
+  [ OK ] .env.local 写入: /home/usr001/CD3-VHH/1_environment/src/RFD4-Proteina-main/.env.local
+
+=== [7/9] 运行期校验（源码归属 / 依赖 / CUDA 可见性 / 权重 bundle） ===
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+/home/usr001/CD3-VHH/1_environment/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+  [ OK ] rfproteina -> /home/usr001/CD3-VHH/1_environment/src/RFD4-Proteina-main/src/rfproteina/conditions.py
+  [ OK ] atomworks 3.0.4
+  [ OK ] torch 仅见 4 张卡（4-7 不可见）
+  [info] cuda:0 -> NVIDIA H200 NVL
+  [ OK ] bundle 1.62 GiB（flow/AE 配对）
+
+=== [8/9] skill 官方 preflight（确认 PREFLIGHT PASSED） ===
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+/home/usr001/CD3-VHH/1_environment/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+AtomWorks: /home/usr001/CD3-VHH/1_environment/.venv/lib/python3.12/site-packages/atomworks/__init__.py
+RFProteina: /home/usr001/CD3-VHH/1_environment/src/RFD4-Proteina-main/src/rfproteina/conditions.py
+GPU: NVIDIA H200 NVL
+PASS: /home/usr001/CD3-VHH/1_environment/hf_cache/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502/config.json
+PASS: /home/usr001/CD3-VHH/1_environment/hf_cache/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502/model.safetensors
+PREFLIGHT PASSED
+  [ OK ] PREFLIGHT PASSED
+
+=== [9/9] 最小推理冒烟（RUN_SMOKE=0） ===
+  [info] 已跳过；需要时: RUN_SMOKE=1 bash setup_and_preflight.sh
+
+==============================================================
+CD3-VHH 独立环境就绪: 2026-11-29T19:09:02+08:00
+  激活      : source /home/usr001/CD3-VHH/1_environment/env.sh
+  体检      : bash /home/usr001/CD3-VHH/1_environment/doctor.sh --full
+  生成      : CHECK_ONLY=1 bash /home/usr001/CD3-VHH/generate/run_cd3_vhh.sh 1 1
+  评分      : cd /home/usr001/CD3-VHH/evaluate && ./run_evaluate_candidates_af3_bg.sh eval_af3
+  GPU       : 仅 0-3（4-7 对所有子进程不可见）
+==============================================================

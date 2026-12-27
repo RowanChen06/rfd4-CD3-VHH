@@ -1,0 +1,6 @@
+[2026-12-26T12:13:01+08:00] START GPUs 0: P12/ADI-98218_seed_10086/seed_44_rep0/seed_53 (replicates=200, batch=8, jobs=1, attempt=1, seed=53)
+[2026-12-26T12:13:01+08:00]   job 0 -> GPU 0 (pid 3464678)
+[2026-12-26T13:33:32+08:00] DONE GPUs 0: P12/ADI-98218_seed_10086/seed_44_rep0/seed_53, 200 CIF(s), 4831 s
+[2026-12-26T13:33:32+08:00] START GPUs 0: P12/ADI-98218_seed_10086/seed_44_rep0/seed_57 (replicates=200, batch=8, jobs=1, attempt=1, seed=57)
+[2026-12-26T13:33:32+08:00]   job 0 -> GPU 0 (pid 3508843)
+[2026-12-26T14:53:48+08:00] DONE GPUs 0: P12/ADI-98218_seed_10086/seed_44_rep0/seed_57, 200 CIF(s), 4816 s

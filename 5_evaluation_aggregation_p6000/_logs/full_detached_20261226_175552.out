@@ -1,0 +1,767 @@
+[2026-12-26T17:55:52+08:00] === ARM P12/seed_44_rep0 START ===
+  OK seed_53 ADI-98218_seed_10086/seed_44_rep0/seed_53 reps=0..199 n=200
+  OK seed_54 ADI-98218_seed_10086/seed_44_rep0/seed_54 reps=0..199 n=200
+  OK seed_55 ADI-98218_seed_10086/seed_44_rep0/seed_55 reps=0..199 n=200
+  OK seed_56 ADI-98218_seed_10086/seed_44_rep0/seed_56 reps=0..199 n=200
+  OK seed_57 ADI-98218_seed_10086/seed_44_rep0/seed_57 reps=0..199 n=200
+OK  mode=P12 arm=seed_44_rep0 designs=1000  created_links=0  retargeted_links=0  existing_links=1000
+    framework=ADI-98218_seed_10086  arm=seed_44_rep0  farm=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0
+    manifest=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0/_manifest.tsv  sequence_meta=1000/1000
+    seed 分布={'seed_53': 200, 'seed_54': 200, 'seed_55': 200, 'seed_56': 200, 'seed_57': 200}
+[2026-12-26T17:55:56+08:00] Hydra 解析（零 GPU）→ /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/resolved_evaluate.yaml
+  OK   oracle_ppi.oracle_name = af3_ppi
+  OK   oracle_apo.oracle_name = af3_apo
+  OK   未混入 of3 oracle
+  OK   metrics_tags 解析出 9 个标签（预期 9）
+  OK   标签不含 unconditional_refolding
+  OK   标签不含 motif_scaffold_refolding
+  OK   标签不含 sm_binder_refolding
+  OK   标签不含 ame_refolding
+  OK   标签不含 disco_refolding
+  OK   标签不含 dna_refolding
+  OK   标签不含 developability
+  OK   标签含 design
+  OK   标签含 antibody
+  OK   标签含 ppi_refolding
+  OK   标签含 apo_refolding
+  OK   pre_oracle_filters 已移除
+  OK   delete_failing_pre_oracle = false
+  OK   农场 CIF 计数 1000 == 1000
+  OK   AF3_IMAGE 存在
+  OK   AF3 权重 af3.bin(.zst) 存在
+  OK   FOLDSEEK_EXEC 可执行
+[2026-12-26T17:56:07+08:00] check PASS（mode=P12 arm=seed_44_rep0, GPU 0 1 2 3 4 5 6 7 空闲, /data1 3308 GiB 可用）
+[2026-12-26T17:56:07+08:00] 分片评估：mode=P12 arm=seed_44_rep0 njobs=8 expected=1000 gpus=0 1 2 3 4 5 6 7
+ job   rows ~expected  file
+   0    125       125  OK  per_example_metrics_job0.csv
+   1    125       125  OK  per_example_metrics_job1.csv
+   2    125       125  OK  per_example_metrics_job2.csv
+   3    125       125  OK  per_example_metrics_job3.csv
+   4    125       125  OK  per_example_metrics_job4.csv
+   5    125       125  OK  per_example_metrics_job5.csv
+   6    125       125  OK  per_example_metrics_job6.csv
+   7    125       125  OK  per_example_metrics_job7.csv
+
+合计 job 行数 = 1000 / 1000
+OK  missing_designs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/missing_designs.tsv  missing=0/1000  scored=1000  matched=1000
+[2026-12-26T18:09:03+08:00] 分片评估完成
+[2026-12-26T18:09:03+08:00] 2.1 基础聚合（无聚类，cleanup_chains=False）mode=P12 arm=seed_44_rep0
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[audit] mode=P12 arm=seed_44_rep0 framework=ADI-98218_seed_10086 csv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_metrics/per_example_metrics.csv
+  OK   行数 1000 == 1000
+  OK   example_id 唯一
+  OK   必需列齐全
+  OK   chain_of_interest 全为 H_1（异常 0 行）
+  OK   designed_structure_path 解析后唯一（重复 0）
+  OK   oracle_ppi.overall_plddt 非空率 100.0%
+  OK   oracle_ppi.ptm_coi 非空率 100.0%
+  OK   oracle_ppi.min_ipae_coi 非空率 100.0%
+  OK   refolded_backbone_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_backbone_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_apo_holo_rmsd.apo.rmsd 非空率 100.0%
+  OK   antibody.all_metrics_present==1 比例 100.0%
+  INFO antibody.pass 通过 8/1000
+  OK   ppi.all_metrics_present==1 比例 100.0%
+  INFO ppi.pass 通过 3/1000
+  OK   oracle_ppi.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_ppi.confidence_json_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.confidence_json_path 指向的文件全部存在（缺 0）
+  INFO 审计结果 → /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/completeness_2_1.json
+AUDIT PASS
+OK  missing_designs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/missing_designs.tsv  missing=0/1000  scored=1000  matched=1000
+[2026-12-26T18:09:29+08:00] 2.1 完成：/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_metrics/per_example_metrics.csv
+[2026-12-26T18:09:29+08:00] 2.2 FoldSeek 聚类 TM=0.5（CLI --cluster_with_foldseek）mode=P12 arm=seed_44_rep0
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[audit] mode=P12 arm=seed_44_rep0 framework=ADI-98218_seed_10086 csv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_metrics/per_example_metrics.csv
+  OK   行数 1000 == 1000
+  OK   example_id 唯一
+  OK   必需列齐全
+  OK   chain_of_interest 全为 H_1（异常 0 行）
+  OK   designed_structure_path 解析后唯一（重复 0）
+  OK   oracle_ppi.overall_plddt 非空率 100.0%
+  OK   oracle_ppi.ptm_coi 非空率 100.0%
+  OK   oracle_ppi.min_ipae_coi 非空率 100.0%
+  OK   refolded_backbone_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_backbone_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_apo_holo_rmsd.apo.rmsd 非空率 100.0%
+  OK   antibody.all_metrics_present==1 比例 100.0%
+  INFO antibody.pass 通过 8/1000
+  OK   ppi.all_metrics_present==1 比例 100.0%
+  INFO ppi.pass 通过 3/1000
+  OK   oracle_ppi.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_ppi.confidence_json_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.confidence_json_path 指向的文件全部存在（缺 0）
+  OK   存在 foldseek_cluster_id 列
+  OK   foldseek_cluster_id 非空率 100.0%
+  OK   簇数 1 >= 1
+  OK   簇数 1 <= 设计数 1000
+  WARN 簇数 = 1：全部设计在该 TM 下属单一结构家族（非 foldseek 失败，需在报告中明示）
+  OK   foldseek_input_chains 存在：/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_samples/foldseek_input_chains
+  INFO 审计结果 → /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/completeness_2_2.json
+AUDIT PASS
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P12/ADI-98218_seed_10086/seed_44_rep0/tm0.5/clusters_tm50.tsv  clusters=1
+[2026-12-26T18:10:06+08:00] 2.2 TM0.5 完成
+INFO: 未发现可选文件 /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/foldseek_pairwise_tm.json（pairwise 证据留空）
+OK  per_design_wide=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/per_design_wide.csv  rows=1000
+OK  missing_designs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/missing_designs.tsv  missing=0/1000  scored=1000  matched=1000
+OK  failing_designs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/failing_designs.tsv  failing=999
+OK  per_batch_summary=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/per_batch_summary.csv
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/foldseek_clusters_tm50.tsv  clusters=1
+[report] 复算 TM=0.7 …
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P12/ADI-98218_seed_10086/seed_44_rep0/tm0.7/clusters_tm70.tsv  clusters=1
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/foldseek_clusters_tm70.tsv  clusters=1
+[report] 复算 TM=0.8 …
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P12/ADI-98218_seed_10086/seed_44_rep0/tm0.8/clusters_tm80.tsv  clusters=1
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/foldseek_clusters_tm80.tsv  clusters=1
+[report] 复算 TM=0.95 …
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P12/ADI-98218_seed_10086/seed_44_rep0/tm0.95/clusters_tm95.tsv  clusters=2
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/foldseek_clusters_tm95.tsv  clusters=2
+OK  pass_rate_summary=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/pass_rate_summary.json
+OK  unique_v2_proposal=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/unique_v2_proposal.json
+OK  provenance=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/provenance.json
+OK  evaluation_report=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_report.md
+OK  completeness=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/completeness.json
+[mode] P12 arm=seed_44_rep0 framework=ADI-98218_seed_10086 expected=1000 plan=config/eval_plan_p6000.json
+WARN: metrics 缺少可选辅助列 ['cdr_torsion_naturalness.H1_length', 'cdr_torsion_naturalness.H2_length', 'cdr_torsion_naturalness.H3_length']；对应字段按空处理（p6000 的 all_inline_metrics 不含 cdr_torsion_naturalness.*）
+[tm] tm0.5 簇=1 单例簇=0 passer 簇={'0': 8}
+[tm] tm0.7 簇=1 单例簇=0 passer 簇={'0': 8}
+[tm] tm0.8 簇=1 单例簇=0 passer 簇={'0': 8}
+[tm] tm0.95 簇=2 单例簇=0 passer 簇={'0': 8}
+[stable] 1 个稳定家族
+  rank1 cluster=0 members=1000 passers=8 ipae=1.681±0.174 tm0.7_shared=8 tm0.8_shared=8
+[outliers] 0 个孤立神迹
+[thresholds] ipae_p01=1.754 ipae_mean_minus_2sd=7.776 plddt_p99=88.821 plddt_mean_plus_2sd=85.340 ptm_p99=89.000 ptm_mean_plus_2sd=89.748
+[gpu] total=0.4969 GPU-h jobs=8/8 missing_jobs=[] unallocated=0.0 status_files=8
+WROTE top_families: reports/P12/ADI-98218_seed_10086/seed_44_rep0/top_families.tsv
+WROTE singleton_outliers: reports/P12/ADI-98218_seed_10086/seed_44_rep0/singleton_outliers.tsv
+WROTE family_summary: reports/P12/ADI-98218_seed_10086/seed_44_rep0/family_summary.json
+WROTE per_batch_summary: reports/P12/ADI-98218_seed_10086/seed_44_rep0/per_batch_summary.csv
+WROTE pass_rate_summary: reports/P12/ADI-98218_seed_10086/seed_44_rep0/pass_rate_summary.json
+WROTE unique_v2_proposal: reports/P12/ADI-98218_seed_10086/seed_44_rep0/unique_v2_proposal.json
+WROTE evaluation_report: reports/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_report.md
+[2026-12-26T18:10:38+08:00] 报表完成（含家族分析）：/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0
+[2026-12-26T18:10:38+08:00] === ARM P12/seed_44_rep0 OK ===
+[2026-12-26T18:10:38+08:00] === ARM P123/seed_43_rep0 START ===
+  OK seed_43 h-NbBCII10/seed_43_rep0/seed_43 reps=0..199 n=200
+  OK seed_44 h-NbBCII10/seed_43_rep0/seed_44 reps=0..199 n=200
+  OK seed_45 h-NbBCII10/seed_43_rep0/seed_45 reps=0..199 n=200
+  OK seed_46 h-NbBCII10/seed_43_rep0/seed_46 reps=0..199 n=200
+  OK seed_47 h-NbBCII10/seed_43_rep0/seed_47 reps=0..199 n=200
+OK  mode=P123 arm=seed_43_rep0 designs=1000  created_links=0  retargeted_links=0  existing_links=1000
+    framework=h-NbBCII10  arm=seed_43_rep0  farm=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P123/h-NbBCII10/seed_43_rep0
+    manifest=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P123/h-NbBCII10/seed_43_rep0/_manifest.tsv  sequence_meta=1000/1000
+    seed 分布={'seed_43': 200, 'seed_44': 200, 'seed_45': 200, 'seed_46': 200, 'seed_47': 200}
+[2026-12-26T18:10:42+08:00] Hydra 解析（零 GPU）→ /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/resolved_evaluate.yaml
+  OK   oracle_ppi.oracle_name = af3_ppi
+  OK   oracle_apo.oracle_name = af3_apo
+  OK   未混入 of3 oracle
+  OK   metrics_tags 解析出 9 个标签（预期 9）
+  OK   标签不含 unconditional_refolding
+  OK   标签不含 motif_scaffold_refolding
+  OK   标签不含 sm_binder_refolding
+  OK   标签不含 ame_refolding
+  OK   标签不含 disco_refolding
+  OK   标签不含 dna_refolding
+  OK   标签不含 developability
+  OK   标签含 design
+  OK   标签含 antibody
+  OK   标签含 ppi_refolding
+  OK   标签含 apo_refolding
+  OK   pre_oracle_filters 已移除
+  OK   delete_failing_pre_oracle = false
+  OK   农场 CIF 计数 1000 == 1000
+  OK   AF3_IMAGE 存在
+  OK   AF3 权重 af3.bin(.zst) 存在
+  OK   FOLDSEEK_EXEC 可执行
+[2026-12-26T18:10:52+08:00] check PASS（mode=P123 arm=seed_43_rep0, GPU 0 1 2 3 4 5 6 7 空闲, /data1 3308 GiB 可用）
+[2026-12-26T18:10:52+08:00] 分片评估：mode=P123 arm=seed_43_rep0 njobs=8 expected=1000 gpus=0 1 2 3 4 5 6 7
+ job   rows ~expected  file
+   0    125       125  OK  per_example_metrics_job0.csv
+   1    125       125  OK  per_example_metrics_job1.csv
+   2    125       125  OK  per_example_metrics_job2.csv
+   3    125       125  OK  per_example_metrics_job3.csv
+   4    125       125  OK  per_example_metrics_job4.csv
+   5    125       125  OK  per_example_metrics_job5.csv
+   6    125       125  OK  per_example_metrics_job6.csv
+   7    125       125  OK  per_example_metrics_job7.csv
+
+合计 job 行数 = 1000 / 1000
+OK  missing_designs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/missing_designs.tsv  missing=0/1000  scored=1000  matched=1000
+[2026-12-26T18:38:21+08:00] 分片评估完成
+[2026-12-26T18:38:21+08:00] 2.1 基础聚合（无聚类，cleanup_chains=False）mode=P123 arm=seed_43_rep0
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[audit] mode=P123 arm=seed_43_rep0 framework=h-NbBCII10 csv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_43_rep0/evaluation_metrics/per_example_metrics.csv
+  OK   行数 1000 == 1000
+  OK   example_id 唯一
+  OK   必需列齐全
+  OK   chain_of_interest 全为 H_1（异常 0 行）
+  OK   designed_structure_path 解析后唯一（重复 0）
+  OK   oracle_ppi.overall_plddt 非空率 100.0%
+  OK   oracle_ppi.ptm_coi 非空率 100.0%
+  OK   oracle_ppi.min_ipae_coi 非空率 100.0%
+  OK   refolded_backbone_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_backbone_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_apo_holo_rmsd.apo.rmsd 非空率 100.0%
+  OK   antibody.all_metrics_present==1 比例 100.0%
+  INFO antibody.pass 通过 1/1000
+  OK   ppi.all_metrics_present==1 比例 100.0%
+  INFO ppi.pass 通过 0/1000
+  OK   oracle_ppi.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_ppi.confidence_json_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.confidence_json_path 指向的文件全部存在（缺 0）
+  INFO 审计结果 → /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/completeness_2_1.json
+AUDIT PASS
+OK  missing_designs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/missing_designs.tsv  missing=0/1000  scored=1000  matched=1000
+[2026-12-26T18:38:47+08:00] 2.1 完成：/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_43_rep0/evaluation_metrics/per_example_metrics.csv
+[2026-12-26T18:38:47+08:00] 2.2 FoldSeek 聚类 TM=0.5（CLI --cluster_with_foldseek）mode=P123 arm=seed_43_rep0
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[audit] mode=P123 arm=seed_43_rep0 framework=h-NbBCII10 csv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_43_rep0/evaluation_metrics/per_example_metrics.csv
+  OK   行数 1000 == 1000
+  OK   example_id 唯一
+  OK   必需列齐全
+  OK   chain_of_interest 全为 H_1（异常 0 行）
+  OK   designed_structure_path 解析后唯一（重复 0）
+  OK   oracle_ppi.overall_plddt 非空率 100.0%
+  OK   oracle_ppi.ptm_coi 非空率 100.0%
+  OK   oracle_ppi.min_ipae_coi 非空率 100.0%
+  OK   refolded_backbone_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_backbone_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_apo_holo_rmsd.apo.rmsd 非空率 100.0%
+  OK   antibody.all_metrics_present==1 比例 100.0%
+  INFO antibody.pass 通过 1/1000
+  OK   ppi.all_metrics_present==1 比例 100.0%
+  INFO ppi.pass 通过 0/1000
+  OK   oracle_ppi.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_ppi.confidence_json_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.confidence_json_path 指向的文件全部存在（缺 0）
+  OK   存在 foldseek_cluster_id 列
+  OK   foldseek_cluster_id 非空率 100.0%
+  OK   簇数 1 >= 1
+  OK   簇数 1 <= 设计数 1000
+  WARN 簇数 = 1：全部设计在该 TM 下属单一结构家族（非 foldseek 失败，需在报告中明示）
+  OK   foldseek_input_chains 存在：/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_43_rep0/evaluation_samples/foldseek_input_chains
+  INFO 审计结果 → /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/completeness_2_2.json
+AUDIT PASS
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P123/h-NbBCII10/seed_43_rep0/tm0.5/clusters_tm50.tsv  clusters=1
+[2026-12-26T18:39:24+08:00] 2.2 TM0.5 完成
+INFO: 未发现可选文件 /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/foldseek_pairwise_tm.json（pairwise 证据留空）
+OK  per_design_wide=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/per_design_wide.csv  rows=1000
+OK  missing_designs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/missing_designs.tsv  missing=0/1000  scored=1000  matched=1000
+OK  failing_designs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/failing_designs.tsv  failing=1000
+OK  per_batch_summary=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/per_batch_summary.csv
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/foldseek_clusters_tm50.tsv  clusters=1
+[report] 复算 TM=0.7 …
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P123/h-NbBCII10/seed_43_rep0/tm0.7/clusters_tm70.tsv  clusters=1
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/foldseek_clusters_tm70.tsv  clusters=1
+[report] 复算 TM=0.8 …
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P123/h-NbBCII10/seed_43_rep0/tm0.8/clusters_tm80.tsv  clusters=1
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/foldseek_clusters_tm80.tsv  clusters=1
+[report] 复算 TM=0.95 …
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P123/h-NbBCII10/seed_43_rep0/tm0.95/clusters_tm95.tsv  clusters=10
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/foldseek_clusters_tm95.tsv  clusters=10
+OK  pass_rate_summary=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/pass_rate_summary.json
+OK  unique_v2_proposal=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/unique_v2_proposal.json
+OK  provenance=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/provenance.json
+OK  evaluation_report=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/evaluation_report.md
+OK  completeness=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/completeness.json
+[mode] P123 arm=seed_43_rep0 framework=h-NbBCII10 expected=1000 plan=config/eval_plan_p6000.json
+WARN: metrics 缺少可选辅助列 ['cdr_torsion_naturalness.H1_length', 'cdr_torsion_naturalness.H2_length', 'cdr_torsion_naturalness.H3_length']；对应字段按空处理（p6000 的 all_inline_metrics 不含 cdr_torsion_naturalness.*）
+[tm] tm0.5 簇=1 单例簇=0 passer 簇={'0': 1}
+[tm] tm0.7 簇=1 单例簇=0 passer 簇={'0': 1}
+[tm] tm0.8 簇=1 单例簇=0 passer 簇={'0': 1}
+[tm] tm0.95 簇=10 单例簇=2 passer 簇={'5': 1}
+[stable] 0 个稳定家族
+[outliers] 0 个孤立神迹
+[thresholds] ipae_p01=7.594 ipae_mean_minus_2sd=12.787 plddt_p99=86.470 plddt_mean_plus_2sd=84.343 ptm_p99=91.000 ptm_mean_plus_2sd=91.578
+[gpu] total=2.9236 GPU-h jobs=8/8 missing_jobs=[] unallocated=0.0 status_files=8
+WROTE top_families: reports/P123/h-NbBCII10/seed_43_rep0/top_families.tsv
+WROTE singleton_outliers: reports/P123/h-NbBCII10/seed_43_rep0/singleton_outliers.tsv
+WROTE family_summary: reports/P123/h-NbBCII10/seed_43_rep0/family_summary.json
+WROTE per_batch_summary: reports/P123/h-NbBCII10/seed_43_rep0/per_batch_summary.csv
+WROTE pass_rate_summary: reports/P123/h-NbBCII10/seed_43_rep0/pass_rate_summary.json
+WROTE unique_v2_proposal: reports/P123/h-NbBCII10/seed_43_rep0/unique_v2_proposal.json
+WROTE evaluation_report: reports/P123/h-NbBCII10/seed_43_rep0/evaluation_report.md
+[2026-12-26T18:39:59+08:00] 报表完成（含家族分析）：/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0
+[2026-12-26T18:39:59+08:00] === ARM P123/seed_43_rep0 OK ===
+[2026-12-26T18:39:59+08:00] === ARM P123/seed_45_rep4 START ===
+  OK seed_48 h-NbBCII10/seed_45_rep4/seed_48 reps=0..199 n=200
+  OK seed_49 h-NbBCII10/seed_45_rep4/seed_49 reps=0..199 n=200
+  OK seed_50 h-NbBCII10/seed_45_rep4/seed_50 reps=0..199 n=200
+  OK seed_51 h-NbBCII10/seed_45_rep4/seed_51 reps=0..199 n=200
+  OK seed_52 h-NbBCII10/seed_45_rep4/seed_52 reps=0..199 n=200
+OK  mode=P123 arm=seed_45_rep4 designs=1000  created_links=0  retargeted_links=0  existing_links=1000
+    framework=h-NbBCII10  arm=seed_45_rep4  farm=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P123/h-NbBCII10/seed_45_rep4
+    manifest=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P123/h-NbBCII10/seed_45_rep4/_manifest.tsv  sequence_meta=1000/1000
+    seed 分布={'seed_48': 200, 'seed_49': 200, 'seed_50': 200, 'seed_51': 200, 'seed_52': 200}
+[2026-12-26T18:40:04+08:00] Hydra 解析（零 GPU）→ /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/resolved_evaluate.yaml
+  OK   oracle_ppi.oracle_name = af3_ppi
+  OK   oracle_apo.oracle_name = af3_apo
+  OK   未混入 of3 oracle
+  OK   metrics_tags 解析出 9 个标签（预期 9）
+  OK   标签不含 unconditional_refolding
+  OK   标签不含 motif_scaffold_refolding
+  OK   标签不含 sm_binder_refolding
+  OK   标签不含 ame_refolding
+  OK   标签不含 disco_refolding
+  OK   标签不含 dna_refolding
+  OK   标签不含 developability
+  OK   标签含 design
+  OK   标签含 antibody
+  OK   标签含 ppi_refolding
+  OK   标签含 apo_refolding
+  OK   pre_oracle_filters 已移除
+  OK   delete_failing_pre_oracle = false
+  OK   农场 CIF 计数 1000 == 1000
+  OK   AF3_IMAGE 存在
+  OK   AF3 权重 af3.bin(.zst) 存在
+  OK   FOLDSEEK_EXEC 可执行
+[2026-12-26T18:40:14+08:00] check PASS（mode=P123 arm=seed_45_rep4, GPU 0 1 2 3 4 5 6 7 空闲, /data1 3306 GiB 可用）
+[2026-12-26T18:40:14+08:00] 分片评估：mode=P123 arm=seed_45_rep4 njobs=8 expected=1000 gpus=0 1 2 3 4 5 6 7
+ job   rows ~expected  file
+   0    125       125  OK  per_example_metrics_job0.csv
+   1    125       125  OK  per_example_metrics_job1.csv
+   2    125       125  OK  per_example_metrics_job2.csv
+   3    125       125  OK  per_example_metrics_job3.csv
+   4    125       125  OK  per_example_metrics_job4.csv
+   5    125       125  OK  per_example_metrics_job5.csv
+   6    125       125  OK  per_example_metrics_job6.csv
+   7    125       125  OK  per_example_metrics_job7.csv
+
+合计 job 行数 = 1000 / 1000
+OK  missing_designs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/missing_designs.tsv  missing=0/1000  scored=1000  matched=1000
+[2026-12-26T19:08:23+08:00] 分片评估完成
+[2026-12-26T19:08:23+08:00] 2.1 基础聚合（无聚类，cleanup_chains=False）mode=P123 arm=seed_45_rep4
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[audit] mode=P123 arm=seed_45_rep4 framework=h-NbBCII10 csv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_45_rep4/evaluation_metrics/per_example_metrics.csv
+  OK   行数 1000 == 1000
+  OK   example_id 唯一
+  OK   必需列齐全
+  OK   chain_of_interest 全为 H_1（异常 0 行）
+  OK   designed_structure_path 解析后唯一（重复 0）
+  OK   oracle_ppi.overall_plddt 非空率 100.0%
+  OK   oracle_ppi.ptm_coi 非空率 100.0%
+  OK   oracle_ppi.min_ipae_coi 非空率 100.0%
+  OK   refolded_backbone_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_backbone_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_apo_holo_rmsd.apo.rmsd 非空率 100.0%
+  OK   antibody.all_metrics_present==1 比例 100.0%
+  INFO antibody.pass 通过 1/1000
+  OK   ppi.all_metrics_present==1 比例 100.0%
+  INFO ppi.pass 通过 1/1000
+  OK   oracle_ppi.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_ppi.confidence_json_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.confidence_json_path 指向的文件全部存在（缺 0）
+  INFO 审计结果 → /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/completeness_2_1.json
+AUDIT PASS
+OK  missing_designs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/missing_designs.tsv  missing=0/1000  scored=1000  matched=1000
+[2026-12-26T19:08:49+08:00] 2.1 完成：/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_45_rep4/evaluation_metrics/per_example_metrics.csv
+[2026-12-26T19:08:49+08:00] 2.2 FoldSeek 聚类 TM=0.5（CLI --cluster_with_foldseek）mode=P123 arm=seed_45_rep4
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[audit] mode=P123 arm=seed_45_rep4 framework=h-NbBCII10 csv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_45_rep4/evaluation_metrics/per_example_metrics.csv
+  OK   行数 1000 == 1000
+  OK   example_id 唯一
+  OK   必需列齐全
+  OK   chain_of_interest 全为 H_1（异常 0 行）
+  OK   designed_structure_path 解析后唯一（重复 0）
+  OK   oracle_ppi.overall_plddt 非空率 100.0%
+  OK   oracle_ppi.ptm_coi 非空率 100.0%
+  OK   oracle_ppi.min_ipae_coi 非空率 100.0%
+  OK   refolded_backbone_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_target_backbone_aligned_binder_rmsd.rmsd 非空率 100.0%
+  OK   refolded_apo_holo_rmsd.apo.rmsd 非空率 100.0%
+  OK   antibody.all_metrics_present==1 比例 100.0%
+  INFO antibody.pass 通过 1/1000
+  OK   ppi.all_metrics_present==1 比例 100.0%
+  INFO ppi.pass 通过 1/1000
+  OK   oracle_ppi.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_ppi.confidence_json_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.refolded_structure_path 指向的文件全部存在（缺 0）
+  OK   oracle_apo.apo.confidence_json_path 指向的文件全部存在（缺 0）
+  OK   存在 foldseek_cluster_id 列
+  OK   foldseek_cluster_id 非空率 100.0%
+  OK   簇数 1 >= 1
+  OK   簇数 1 <= 设计数 1000
+  WARN 簇数 = 1：全部设计在该 TM 下属单一结构家族（非 foldseek 失败，需在报告中明示）
+  OK   foldseek_input_chains 存在：/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_45_rep4/evaluation_samples/foldseek_input_chains
+  INFO 审计结果 → /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/completeness_2_2.json
+AUDIT PASS
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P123/h-NbBCII10/seed_45_rep4/tm0.5/clusters_tm50.tsv  clusters=1
+[2026-12-26T19:09:26+08:00] 2.2 TM0.5 完成
+INFO: 未发现可选文件 /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/foldseek_pairwise_tm.json（pairwise 证据留空）
+OK  per_design_wide=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/per_design_wide.csv  rows=1000
+OK  missing_designs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/missing_designs.tsv  missing=0/1000  scored=1000  matched=1000
+OK  failing_designs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/failing_designs.tsv  failing=999
+OK  per_batch_summary=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/per_batch_summary.csv
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/foldseek_clusters_tm50.tsv  clusters=1
+[report] 复算 TM=0.7 …
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P123/h-NbBCII10/seed_45_rep4/tm0.7/clusters_tm70.tsv  clusters=1
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/foldseek_clusters_tm70.tsv  clusters=1
+[report] 复算 TM=0.8 …
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P123/h-NbBCII10/seed_45_rep4/tm0.8/clusters_tm80.tsv  clusters=1
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/foldseek_clusters_tm80.tsv  clusters=1
+[report] 复算 TM=0.95 …
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P123/h-NbBCII10/seed_45_rep4/tm0.95/clusters_tm95.tsv  clusters=8
+OK  clusters_tsv=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/foldseek_clusters_tm95.tsv  clusters=8
+OK  pass_rate_summary=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/pass_rate_summary.json
+OK  unique_v2_proposal=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/unique_v2_proposal.json
+OK  provenance=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/provenance.json
+OK  evaluation_report=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/evaluation_report.md
+OK  completeness=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4/completeness.json
+[mode] P123 arm=seed_45_rep4 framework=h-NbBCII10 expected=1000 plan=config/eval_plan_p6000.json
+WARN: metrics 缺少可选辅助列 ['cdr_torsion_naturalness.H1_length', 'cdr_torsion_naturalness.H2_length', 'cdr_torsion_naturalness.H3_length']；对应字段按空处理（p6000 的 all_inline_metrics 不含 cdr_torsion_naturalness.*）
+[tm] tm0.5 簇=1 单例簇=0 passer 簇={'0': 1}
+[tm] tm0.7 簇=1 单例簇=0 passer 簇={'0': 1}
+[tm] tm0.8 簇=1 单例簇=0 passer 簇={'0': 1}
+[tm] tm0.95 簇=8 单例簇=0 passer 簇={'5': 1}
+[stable] 0 个稳定家族
+[outliers] 0 个孤立神迹
+[thresholds] ipae_p01=6.942 ipae_mean_minus_2sd=12.631 plddt_p99=86.069 plddt_mean_plus_2sd=84.448 ptm_p99=91.000 ptm_mean_plus_2sd=91.874
+[gpu] total=2.9764 GPU-h jobs=8/8 missing_jobs=[] unallocated=0.0 status_files=8
+WROTE top_families: reports/P123/h-NbBCII10/seed_45_rep4/top_families.tsv
+WROTE singleton_outliers: reports/P123/h-NbBCII10/seed_45_rep4/singleton_outliers.tsv
+WROTE family_summary: reports/P123/h-NbBCII10/seed_45_rep4/family_summary.json
+WROTE per_batch_summary: reports/P123/h-NbBCII10/seed_45_rep4/per_batch_summary.csv
+WROTE pass_rate_summary: reports/P123/h-NbBCII10/seed_45_rep4/pass_rate_summary.json
+WROTE unique_v2_proposal: reports/P123/h-NbBCII10/seed_45_rep4/unique_v2_proposal.json
+WROTE evaluation_report: reports/P123/h-NbBCII10/seed_45_rep4/evaluation_report.md
+[2026-12-26T19:09:59+08:00] 报表完成（含家族分析）：/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_45_rep4
+[2026-12-26T19:09:59+08:00] === ARM P123/seed_45_rep4 OK ===
+[2026-12-26T19:09:59+08:00] === MODES COMPARE START ===
+[2026-12-26T19:09:59+08:00] 跨 mode/arm 对比：P12 vs P123（候选 arm 独立报告；判据 cd3vhh-af3dual-v1 + 并行 antibody/ppi）
+OK  读取指标表（per_example_metrics.csv）[P12/seed_44_rep0]：/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_metrics/per_example_metrics.csv  rows=1000
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:651: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[rename.get(c, c)] = aligned[c].to_numpy()
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:651: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[rename.get(c, c)] = aligned[c].to_numpy()
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:651: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[rename.get(c, c)] = aligned[c].to_numpy()
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:651: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[rename.get(c, c)] = aligned[c].to_numpy()
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:657: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out["has_metrics"] = matched_mask.astype(int)
+OK  mode=P12 arm=seed_44_rep0 关联 manifest：matched=1000/1000  unmatched_metrics=0  dup=0
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:2457: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df_a["metrics_source"] = metrics_kind
+OK  读取指标表（per_example_metrics.csv）[P123/seed_43_rep0]：/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_43_rep0/evaluation_metrics/per_example_metrics.csv  rows=1000
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:651: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[rename.get(c, c)] = aligned[c].to_numpy()
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:651: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[rename.get(c, c)] = aligned[c].to_numpy()
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:651: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[rename.get(c, c)] = aligned[c].to_numpy()
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:651: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[rename.get(c, c)] = aligned[c].to_numpy()
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:657: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out["has_metrics"] = matched_mask.astype(int)
+OK  mode=P123 arm=seed_43_rep0 关联 manifest：matched=1000/1000  unmatched_metrics=0  dup=0
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:2457: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df_a["metrics_source"] = metrics_kind
+OK  读取指标表（per_example_metrics.csv）[P123/seed_45_rep4]：/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_45_rep4/evaluation_metrics/per_example_metrics.csv  rows=1000
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:651: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[rename.get(c, c)] = aligned[c].to_numpy()
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:651: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[rename.get(c, c)] = aligned[c].to_numpy()
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:651: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[rename.get(c, c)] = aligned[c].to_numpy()
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:651: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out[rename.get(c, c)] = aligned[c].to_numpy()
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:657: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  out["has_metrics"] = matched_mask.astype(int)
+OK  mode=P123 arm=seed_45_rep4 关联 manifest：matched=1000/1000  unmatched_metrics=0  dup=0
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:2457: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df_a["metrics_source"] = metrics_kind
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:2485: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["_mode_order"] = df["mode"].map(mode_order)
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:2486: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["_arm_order"] = [
+/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/scripts/mode_compare.py:2489: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["_grep"] = pd.to_numeric(df["global_rep"], errors="coerce")
+OK  chain 池：staged=3000 reused=0 retargeted=0 stale_removed=0 pool_files=3000 failed=0  -> /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/modes/mode_chains/pool
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[cluster] TM=0.5: 1 簇 / 3000 链（wall 8.58s，threads=32）
+[cluster] TM=0.7: 1 簇 / 3000 链（wall 11.11s，threads=32）
+[cluster] TM=0.8: 1 簇 / 3000 链（wall 10.61s，threads=32）
+[cluster] TM=0.95: 13 簇 / 3000 链（wall 14.18s，threads=32）
+OK  mode_comparison=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/modes/mode_comparison.csv  rows=22
+OK  mode_designs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/modes/mode_designs.tsv  rows=3000
+OK  mode_passers=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/modes/mode_passers.tsv  rows=12
+OK  mode_top_clusters=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/modes/mode_top_clusters.tsv  rows=5
+OK  mode_comparison=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/modes/mode_comparison.json
+OK  mode_comparison=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/modes/mode_comparison.md
+
+=== 摘要：n_designs=3000（expected 3000，3 arms），decision_tag=interface，verdict=['hold_no_stable_family', 'hold_no_stable_family'] ===
+mode arm  n_attempts  n_scored  n_missing  n_pass_af3dual  n_pass_antibody  n_pass_ppi  n_pass_interface  n_passer_clusters_af3dual  n_passer_clusters_interface  gpu_hours_eval               verdict
+ P12 ALL        1000      1000          0               0                8           3                 1                          0                            1          0.4969 hold_no_stable_family
+P123 ALL        2000      2000          0               0                2           1                 1                          0                            1          5.9000 hold_no_stable_family
+mode          arm  n_attempts  n_scored  n_missing  n_pass_af3dual  n_pass_antibody  n_pass_ppi  n_pass_interface  n_passer_clusters_af3dual  gpu_hours_eval       verdict
+ P12 seed_44_rep0        1000      1000          0               0                8           3                 1                          0          0.4969 informational
+P123 seed_43_rep0        1000      1000          0               0                1           0                 0                          0          2.9236 informational
+P123 seed_45_rep4        1000      1000          0               0                1           1                 1                          0          2.9764 informational
+checks: {"n_designs_equals_expected": true, "design_ids_unique": true, "arms_count": 3, "missing_total": 0, "metrics_all_rows_matched": true, "cluster_primary_ok": true, "cluster_coverage_complete": true, "gpu_hours_complete": true, "gpu_hours_complete_by_arm": {"P12/seed_44_rep0": true, "P123/seed_43_rep0": true, "P123/seed_45_rep4": true}, "n_pool_chains": 3000, "ledger_touched": false}
+[2026-12-26T19:10:54+08:00] 跨 mode 对比完成：reports/modes/mode_comparison.{csv,md,json}
+[2026-12-26T19:10:54+08:00] === MODES COMPARE OK ===
+[2026-12-26T19:10:54+08:00] === DONE ALL OK ===

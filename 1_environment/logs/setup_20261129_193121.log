@@ -1,0 +1,190 @@
+============================================================
+ CD3-VHH 环境搭建  20261129_193121
+ 工具根：/home/usr001/tools/rfd4proteina003  (调用，不复制)
+ 日志  ：/home/usr001/CD3-VHH/1_environment/logs/setup_20261129_193121.log
+============================================================
+
+============================================================
+== 0/7 前置约束：工具完整性 / GPU 白名单 / 磁盘 / 容器运行时
+============================================================
+  [ OK ] RFD4 工具完整（venv / 源码 / OF3 runtime / HF 缓存）
+  [ OK ] GPU 0,1,2,3 可见（4-7 不使用）
+  [ OK ] 磁盘可用 52.6 GiB
+  [ OK ] apptainer 1.5.4
+  [ OK ] MSA 服务在线（172.30.11.14:10001）
+
+============================================================
+== 1/7 清理历史副本（改为调用工具后不再需要）
+============================================================
+  [ OK ] 冗余副本已清理
+
+============================================================
+== 2/7 MSA 缓存解耦（确保与 Protein_pridect 不共享 inode）
+============================================================
+  ... 检测到硬链接（links=2），执行真实复制解耦（约 1.7G）
+  [ OK ] MSA 缓存解耦完成（812 条 a3m，独立 inode）
+
+============================================================
+== 3/7 播种 CD3 自有编译缓存
+============================================================
+  [ OK ] af3_jax 缓存播种（9.6M，硬链接）
+  [ OK ] CD3 缓存目录就绪：/home/usr001/CD3-VHH/1_environment/cache
+
+============================================================
+== 4/7 env.sh 干净环境校验（env -i，隔离当前 shell 残留）
+============================================================
+  [ OK ] VIRTUAL_ENV = /home/usr001/tools/rfd4proteina003/install/venv
+  [ OK ] CUDA_VISIBLE_DEVICES = 0,1,2,3
+  [ OK ] PROJECT_ROOT = /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main
+  [ OK ] python = /home/usr001/tools/rfd4proteina003/install/venv/bin/python
+  [ OK ] AF3_IMAGE 存在
+  [ OK ] AF3_MODEL_DIR/af3.bin 存在
+  [ OK ] AF3_CCD_DIR/components.cif 存在
+  [ OK ] DATA_PATH 存在
+  [ OK ] HF_HOME 存在
+  [ OK ] MSA 缓存可写
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+  [ OK ] rfproteina -> /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/src/rfproteina/__init__.py
+  [ OK ] PATH 无 Protein_pridect
+  [ OK ] PYTHONPATH 为空
+  [ OK ] env.sh 干净环境校验通过
+
+============================================================
+== 5/7 source 环境并复核 GPU / 权重 / AF3 oracle
+============================================================
+RFD4-Proteina 环境已激活
+  python : /home/usr001/tools/rfd4proteina003/install/venv/bin/python (Python 3.12.10)
+  HF_HOME: /home/usr001/tools/rfd4proteina003/install/hf_cache
+  DATA   : /home/usr001/tools/rfd4proteina003/install/data_path
+  oracle : OF3 -> /home/usr001/tools/rfd4proteina003/install/data_path/openfold3/runtime/of3_af3_refolding_env-cuda13.sif (metrics/refolding_oracles=of3)
+  apptainer: apptainer version 1.5.4
+── CD3-VHH ──────────────────────────────────────────────
+  project  : /home/usr001/CD3-VHH
+  tools    : /home/usr001/tools/rfd4proteina003  (调用，不复制)
+  venv     : /home/usr001/tools/rfd4proteina003/install/venv
+  GPU      : CUDA_VISIBLE_DEVICES=0,1,2,3 (4-7 禁止)
+  DATA_PATH: /home/usr001/tools/rfd4proteina003/install/data_path
+  HF_HOME  : /home/usr001/tools/rfd4proteina003/install/hf_cache
+  AF3 权重 : /home/usr001/tools/models/alphafold3-main/af3.bin
+  AF3 CCD  : /home/usr001/tools/models/af3_ccd
+  AF3 镜像 : /home/usr001/tools/rfd4proteina003/install/data_path/openfold3/runtime/of3_af3_refolding_env-cuda13.sif
+  MSA 服务 : http://172.30.11.14:10001
+  MSA 缓存 : /home/usr001/CD3-VHH/1_environment/msa_cache
+  CD3 缓存 : /home/usr001/CD3-VHH/1_environment/cache
+─────────────────────────────────────────────────────────
+  [ OK ] 环境已激活：/home/usr001/tools/rfd4proteina003/install/venv/bin/python
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+  [ OK ] torch 2.14.1+cu132 | cuda 13.2 | 可见 GPU 4
+  [ OK ] cuda:0 bf16 运算通过
+  [ OK ] AF3 权重 /home/usr001/tools/models/alphafold3-main/af3.bin/af3.bin (1.07 GiB)
+  [ OK ] AF3_MODEL_DIR 为原生 AF3 家族
+  [ OK ] AF3 CCD /home/usr001/tools/models/af3_ccd/components.cif（22 个组件）
+  [ OK ] af3_apptainer 命令构建成功（AF3_IMAGE/AF3_MODEL_DIR/AF3_JAX_CACHE_DIR 齐备）
+
+============================================================
+== 6/7 官方 skill preflight
+============================================================
+Environment variable CCD_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+Environment variable PDB_MIRROR_PATH not set. Will not be able to use function requiring this variable. To set it you may:
+  (1) add the line 'export VAR_NAME=path/to/variable' to your .bashrc or .zshrc file
+  (2) set it in your current shell with 'export VAR_NAME=path/to/variable'
+  (3) write it to a .env file in the root of the atomworks.io repository
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+AtomWorks: /home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/atomworks/__init__.py
+RFProteina: /home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/src/rfproteina/conditions.py
+GPU: NVIDIA H200 NVL
+PASS: /home/usr001/tools/rfd4proteina003/install/hf_cache/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502/config.json
+PASS: /home/usr001/tools/rfd4proteina003/install/hf_cache/hub/models--nvidia--RFD4-Proteina/snapshots/a06e2509c7033b010fc43614e9fd840303588502/model.safetensors
+PREFLIGHT PASSED
+  [ OK ] PREFLIGHT PASSED
+
+============================================================
+== 7/7 CD3 体检
+============================================================
+============================================================
+ CD3-VHH 环境体检  2026-11-29 19:31:51
+============================================================
+
+[1/7] 环境解析与项目隔离
+  [ OK ] VIRTUAL_ENV = 工具 venv (/home/usr001/tools/rfd4proteina003/install/venv)
+  [ OK ] python 解析到工具 venv
+  [ OK ] rfd4-generate -> 工具 venv
+  [ OK ] rfd4-evaluate -> 工具 venv
+  [ OK ] PROJECT_ROOT = 工具源码树
+  [ OK ] RFD4_ENV_FILE = CD3 env.sh
+  [ OK ] PATH 无 Protein_pridect 条目
+  [ OK ] PATH 无 1_environment/.venv 残留
+  [ OK ] PYTHONPATH 为空（无跨项目污染）
+
+[2/7] Python / 依赖 / CUDA
+  [ OK ] Python 3.12.10
+  File "<string>", line 6
+    print(f"  [ OK ] torch {d[\"torch\"]} (cuda {d[\"cuda\"]})")
+                               ^
+SyntaxError: unexpected character after line continuation character
+
+[3/7] GPU 资源（白名单 0,1,2,3）
+  [ OK ] CUDA_VISIBLE_DEVICES=0,1,2,3
+  [ OK ] 白名单不含 4-7
+  [ OK ] nvidia-smi -i 0,1,2,3 返回 4 卡
+         gpu[0, 0, 143771] (used,total MiB)
+         gpu[1, 0, 143771] (used,total MiB)
+         gpu[2, 0, 143771] (used,total MiB)
+         gpu[3, 0, 143771] (used,total MiB)
+
+[4/7] 模型权重与 AF3 / OF3 资源
+  [ OK ] HF bundle 完整（autoencoder_config 在 config.json，1 个 safetensors，1.62 GiB）
+  [ OK ] AF3 权重完整：/home/usr001/tools/models/alphafold3-main/af3.bin/af3.bin (1.07 GiB)
+  [ OK ] AF3_MODEL_DIR 为原生 AF3 权重家族（无 OF3 provenance）
+  [ OK ] af3_ccd 可用：components.cif（22 个组件，含 20 种标准氨基酸）
+  [ OK ] LIBCIFPP_DATA_DIR 已指向 af3_ccd
+  [ OK ] AF3 运行镜像完整：3.26 GiB
+  [ OK ] OF3 转换权重 provenance 存在（备用 oracle 可用）
+  [ OK ] MSA 缓存可写：/home/usr001/CD3-VHH/1_environment/msa_cache（812 条 a3m）
+
+[5/7] AF3 refolding oracle 可调用性
+  [ OK ] apptainer 1.5.4
+  [ OK ] SIF 可被 apptainer 解析
+  [ OK ] 容器内可见 AF3 权重（/home/usr001/tools/models/alphafold3-main/af3.bin）
+  [ OK ] 容器内可见 af3_ccd/components.cif
+  [ OK ] af3_apptainer 命令构建成功（三要素齐备）
+
+[6/7] MSA 服务（lyg04）
+  [ OK ] 健康：http://172.30.11.14:10001/api/healthz -> {"ok":true,"service":"msa-search"}
+
+[7/7] 遗留副本与跨项目引用
+  [ OK ] 1_environment 无遗留副本目录
+  [FAIL] CD3 脚本/文档仍引用 Protein_pridect：
+         /home/usr001/CD3-VHH/evaluate/AF3_REFOLDING_SCORING_USAGE.md
+         /home/usr001/CD3-VHH/evaluate/run_evaluate_candidates_af3_bg.sh
+         /home/usr001/CD3-VHH/1_environment/env.sh
+         /home/usr001/CD3-VHH/1_environment/doctor.sh
+         /home/usr001/CD3-VHH/1_environment/setup_and_preflight.sh
+
+============================================================
+ 结果：29 通过 / 1 失败 / 0 警告
+ ENV CHECK FAILED
+============================================================
+[FATAL] doctor 未通过

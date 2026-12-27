@@ -1,0 +1,310 @@
+{
+  "generated_at": "2026-12-26T19:16:35",
+  "stage": "5_evaluation_aggregation_p6000",
+  "plan": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/config/eval_plan_p6000.json",
+  "plan_sha256": "19d47537ab8dd974b219f602494e4107f30e742bb620a4878389b614d66b2eac",
+  "mode": "P12",
+  "arm": "seed_44_rep0",
+  "tag": "P12_seed_44_rep0",
+  "framework": "ADI-98218_seed_10086",
+  "group": "P12",
+  "expected_designs": 1000,
+  "scope": "mode=P12 / arm=seed_44_rep0 / framework=ADI-98218_seed_10086",
+  "resolved_config_sha256": "f05af626c009db93b73eda06ce89094672c936805d1d1515cdb63aed262c908e",
+  "inputs_manifest": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0/_manifest.tsv",
+  "inputs_manifest_sha256": "47cfab652d15393b9827bc8ec7087545d2ec69ffc83d91b3a99dc060185d9bd1",
+  "inputs_manifest_rows": 1000,
+  "inputs_manifest_arm": {
+    "column_present": true,
+    "values": [
+      "seed_44_rep0"
+    ],
+    "matches_expected": true
+  },
+  "metrics_tags": "[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]",
+  "shared_overrides": [
+    "metrics=all_metrics",
+    "metrics/refolding_oracles=af3",
+    "metrics/inline_metrics=all_inline_metrics",
+    "~metrics/pre_oracle_filters"
+  ],
+  "shared_flags": {
+    "delete_failing_pre_oracle": "false",
+    "compress_outputs": "false"
+  },
+  "gen_njobs": 8,
+  "gpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "metrics_dir": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_metrics",
+  "cluster_root": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P12/ADI-98218_seed_10086/seed_44_rep0",
+  "report_root": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0",
+  "foldseek": {
+    "exec": "/data1/lxg/miniconda3/envs/rfd4_py312/bin/foldseek",
+    "version": "11.b853a93",
+    "version_pin": "11.b853a93",
+    "version_matches_pin": true,
+    "sha256": "07c2d2c00b2304c45e3bbcb05c3af07a96ee22c609516294803ff71e4dc31e48",
+    "threads": 32,
+    "alignment_type": 1,
+    "cov_mode": 0,
+    "primary_tm_threshold": 0.5,
+    "tm_thresholds": [
+      0.5,
+      0.7,
+      0.8,
+      0.95
+    ],
+    "sensitivity_tm_thresholds": [
+      0.7,
+      0.8
+    ],
+    "exploratory_tm_thresholds": [
+      0.95
+    ],
+    "timeout_seconds": 3600
+  },
+  "af3": {
+    "oracle": "af3",
+    "oracles": [
+      "af3_ppi",
+      "af3_apo"
+    ],
+    "image": "/data1/lxg/RFD4-Proteina/data_path/openfold3/runtime/of3_af3_refolding_env-cuda13.sif",
+    "model_dir": "/data1/lxg/RFD4-Proteina/data_path/af3/weights",
+    "jax_cache": "/data1/lxg/RFD4-Proteina/data_path/openfold3/jax_cache",
+    "env_file": "scripts/env_eval.sh"
+  },
+  "metric_baseline": {
+    "inline_metrics": "all_inline_metrics",
+    "cdr_torsion_naturalness_columns_present": false,
+    "cdr_torsion_naturalness_columns": [],
+    "note": "all_inline_metrics：本机未安装 CDR torsion 参考数据，无 cdr_torsion_naturalness.* 列"
+  },
+  "rows": 1000,
+  "main_table": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_metrics/per_example_metrics.csv",
+  "main_table_sha256": "63773043a759a771826095266da823343bd6cefceb5a0dc856b06435ff5fe2c4",
+  "commands": {
+    "scope": {
+      "mode": "P12",
+      "arm": "seed_44_rep0",
+      "framework": "ADI-98218_seed_10086",
+      "tag": "P12_seed_44_rep0"
+    },
+    "prep": "python scripts/build_inputs.py --plan /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/config/eval_plan_p6000.json --mode P12 --arm seed_44_rep0",
+    "check_resolve_cmd": "rfd4-evaluate inputs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0 out_dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0 metrics_tags='[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]' metrics=all_metrics metrics/refolding_oracles=af3 metrics/inline_metrics=all_inline_metrics '~metrics/pre_oracle_filters' delete_failing_pre_oracle=false compress_outputs=false --cfg job --resolve > /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/resolved_evaluate.yaml",
+    "evaluate_shard": "CUDA_VISIBLE_DEVICES=<gpu> CUDA_DEVICE_ORDER=PCI_BUS_ID rfd4-evaluate inputs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0 out_dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0 metrics_tags='[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]' metrics=all_metrics metrics/refolding_oracles=af3 metrics/inline_metrics=all_inline_metrics '~metrics/pre_oracle_filters' delete_failing_pre_oracle=false compress_outputs=false job_id=<0..7> gen_njobs=8 hydra.run.dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/hydra/job<N>",
+    "evaluate_shards": {
+      "0": "CUDA_VISIBLE_DEVICES=0 CUDA_DEVICE_ORDER=PCI_BUS_ID rfd4-evaluate inputs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0 out_dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0 metrics_tags='[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]' metrics=all_metrics metrics/refolding_oracles=af3 metrics/inline_metrics=all_inline_metrics '~metrics/pre_oracle_filters' delete_failing_pre_oracle=false compress_outputs=false job_id=0 gen_njobs=8 hydra.run.dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/hydra/job0",
+      "1": "CUDA_VISIBLE_DEVICES=1 CUDA_DEVICE_ORDER=PCI_BUS_ID rfd4-evaluate inputs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0 out_dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0 metrics_tags='[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]' metrics=all_metrics metrics/refolding_oracles=af3 metrics/inline_metrics=all_inline_metrics '~metrics/pre_oracle_filters' delete_failing_pre_oracle=false compress_outputs=false job_id=1 gen_njobs=8 hydra.run.dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/hydra/job1",
+      "2": "CUDA_VISIBLE_DEVICES=2 CUDA_DEVICE_ORDER=PCI_BUS_ID rfd4-evaluate inputs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0 out_dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0 metrics_tags='[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]' metrics=all_metrics metrics/refolding_oracles=af3 metrics/inline_metrics=all_inline_metrics '~metrics/pre_oracle_filters' delete_failing_pre_oracle=false compress_outputs=false job_id=2 gen_njobs=8 hydra.run.dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/hydra/job2",
+      "3": "CUDA_VISIBLE_DEVICES=3 CUDA_DEVICE_ORDER=PCI_BUS_ID rfd4-evaluate inputs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0 out_dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0 metrics_tags='[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]' metrics=all_metrics metrics/refolding_oracles=af3 metrics/inline_metrics=all_inline_metrics '~metrics/pre_oracle_filters' delete_failing_pre_oracle=false compress_outputs=false job_id=3 gen_njobs=8 hydra.run.dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/hydra/job3",
+      "4": "CUDA_VISIBLE_DEVICES=4 CUDA_DEVICE_ORDER=PCI_BUS_ID rfd4-evaluate inputs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0 out_dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0 metrics_tags='[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]' metrics=all_metrics metrics/refolding_oracles=af3 metrics/inline_metrics=all_inline_metrics '~metrics/pre_oracle_filters' delete_failing_pre_oracle=false compress_outputs=false job_id=4 gen_njobs=8 hydra.run.dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/hydra/job4",
+      "5": "CUDA_VISIBLE_DEVICES=5 CUDA_DEVICE_ORDER=PCI_BUS_ID rfd4-evaluate inputs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0 out_dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0 metrics_tags='[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]' metrics=all_metrics metrics/refolding_oracles=af3 metrics/inline_metrics=all_inline_metrics '~metrics/pre_oracle_filters' delete_failing_pre_oracle=false compress_outputs=false job_id=5 gen_njobs=8 hydra.run.dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/hydra/job5",
+      "6": "CUDA_VISIBLE_DEVICES=6 CUDA_DEVICE_ORDER=PCI_BUS_ID rfd4-evaluate inputs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0 out_dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0 metrics_tags='[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]' metrics=all_metrics metrics/refolding_oracles=af3 metrics/inline_metrics=all_inline_metrics '~metrics/pre_oracle_filters' delete_failing_pre_oracle=false compress_outputs=false job_id=6 gen_njobs=8 hydra.run.dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/hydra/job6",
+      "7": "CUDA_VISIBLE_DEVICES=7 CUDA_DEVICE_ORDER=PCI_BUS_ID rfd4-evaluate inputs=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/inputs/P12/ADI-98218_seed_10086/seed_44_rep0 out_dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0 metrics_tags='[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]' metrics=all_metrics metrics/refolding_oracles=af3 metrics/inline_metrics=all_inline_metrics '~metrics/pre_oracle_filters' delete_failing_pre_oracle=false compress_outputs=false job_id=7 gen_njobs=8 hydra.run.dir=/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/hydra/job7"
+    },
+    "shard_gpu_map": {
+      "0": 0,
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "5": 5,
+      "6": 6,
+      "7": 7
+    },
+    "aggregate_2_1": "python -m rfproteina.inference_utils.aggregate_metrics /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_metrics --cleanup_chains=False --foldseek_threads=32 --sequence_probability_workers=32",
+    "cluster_2_2": "python -m rfproteina.inference_utils.aggregate_metrics /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_metrics --cluster_with_foldseek --cleanup=False --cleanup_chains=False --foldseek_threads=32",
+    "recluster_python_api": "add_foldseek_diversity_to_per_example_df(df, tm_threshold=<0.7|0.8|0.95>, threads=32, timeout=3600)",
+    "post_eval_audit": "python scripts/post_eval.py --plan /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/config/eval_plan_p6000.json --mode P12 --arm seed_44_rep0 --audit /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_metrics/per_example_metrics.csv --expected 1000 --require-cluster --json-out /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0/completeness_2_2.json",
+    "post_eval_clusters_tsv": "python scripts/post_eval.py --plan /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/config/eval_plan_p6000.json --mode P12 --arm seed_44_rep0 --clusters-tsv /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_metrics/per_example_metrics.csv --tm 0.5 --out /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P12/ADI-98218_seed_10086/seed_44_rep0/tm0.5/clusters_tm50.tsv",
+    "post_eval_report": "python scripts/post_eval.py --plan /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/config/eval_plan_p6000.json --mode P12 --arm seed_44_rep0 --report /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_metrics/per_example_metrics.csv --tm-sensitivity 0.7,0.8,0.95 --cluster-root /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/clusters/P12/ADI-98218_seed_10086/seed_44_rep0 --report-root /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P12/ADI-98218_seed_10086/seed_44_rep0",
+    "family_analysis": "python scripts/family_analysis.py --plan /data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/config/eval_plan_p6000.json --mode P12 --arm seed_44_rep0",
+    "pairwise_tm_probe": "/data1/lxg/miniconda3/envs/rfd4_py312/bin/foldseek easy-search samples samples out.m8 tmp --alignment-type 1 -e 1000 --max-seqs 500 --threads 32 --format-output query,target,alntmscore,fident,alnlen",
+    "oracle": {
+      "refolding_oracles": "af3",
+      "oracle_names": [
+        "af3_ppi",
+        "af3_apo"
+      ],
+      "env_file": "scripts/env_eval.sh"
+    }
+  },
+  "compute": {
+    "mode": "P12",
+    "arm": "seed_44_rep0",
+    "tag": "P12_seed_44_rep0",
+    "scope": "mode=P12 arm=seed_44_rep0",
+    "source": "run_status",
+    "status_files": [
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P12_seed_44_rep0_job0.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P12_seed_44_rep0_job1.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P12_seed_44_rep0_job2.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P12_seed_44_rep0_job3.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P12_seed_44_rep0_job4.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P12_seed_44_rep0_job5.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P12_seed_44_rep0_job6.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P12_seed_44_rep0_job7.tsv"
+    ],
+    "per_job": [
+      {
+        "job": 0,
+        "arm": "seed_44_rep0",
+        "gpu": "0",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 97.0,
+        "gpu_hours": 0.027,
+        "started": "2026-12-26T17:56:07+08:00",
+        "finished": "2026-12-26T17:57:44+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job0_P12_seed_44_rep0_20261226_175552.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 1,
+        "arm": "seed_44_rep0",
+        "gpu": "1",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 102.0,
+        "gpu_hours": 0.028,
+        "started": "2026-12-26T17:56:52+08:00",
+        "finished": "2026-12-26T17:58:34+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job1_P12_seed_44_rep0_20261226_175552.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 2,
+        "arm": "seed_44_rep0",
+        "gpu": "2",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 97.0,
+        "gpu_hours": 0.027,
+        "started": "2026-12-26T17:57:37+08:00",
+        "finished": "2026-12-26T17:59:14+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job2_P12_seed_44_rep0_20261226_175552.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 3,
+        "arm": "seed_44_rep0",
+        "gpu": "3",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 166.0,
+        "gpu_hours": 0.046,
+        "started": "2026-12-26T17:58:22+08:00",
+        "finished": "2026-12-26T18:01:08+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job3_P12_seed_44_rep0_20261226_175552.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 4,
+        "arm": "seed_44_rep0",
+        "gpu": "4",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 233.0,
+        "gpu_hours": 0.065,
+        "started": "2026-12-26T17:59:07+08:00",
+        "finished": "2026-12-26T18:03:00+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job4_P12_seed_44_rep0_20261226_175552.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 5,
+        "arm": "seed_44_rep0",
+        "gpu": "5",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 282.0,
+        "gpu_hours": 0.078,
+        "started": "2026-12-26T17:59:52+08:00",
+        "finished": "2026-12-26T18:04:34+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job5_P12_seed_44_rep0_20261226_175552.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 6,
+        "arm": "seed_44_rep0",
+        "gpu": "6",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 352.0,
+        "gpu_hours": 0.098,
+        "started": "2026-12-26T18:00:37+08:00",
+        "finished": "2026-12-26T18:06:29+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job6_P12_seed_44_rep0_20261226_175552.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 7,
+        "arm": "seed_44_rep0",
+        "gpu": "7",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 460.0,
+        "gpu_hours": 0.128,
+        "started": "2026-12-26T18:01:22+08:00",
+        "finished": "2026-12-26T18:09:02+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job7_P12_seed_44_rep0_20261226_175552.log",
+        "elapsed_source": "status"
+      }
+    ],
+    "gpu_seconds_total": 1789.0,
+    "gpu_hours_total": 0.497,
+    "n_jobs_expected": 8,
+    "n_jobs_found": 8,
+    "gpu_hours_cap": 40.0,
+    "gpu_hours_used_pct": 1.24,
+    "gpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "gen_njobs": 8,
+    "budget": {
+      "gpu_hours_cap": 40.0,
+      "apo_split_threshold_gpu_hours": 32.0,
+      "note": "旧服务器 500 设计实测 1.945 GPU-h；按此线性外推 3000 设计约 11.7 GPU-h，8 卡墙钟约 1.5-2 h。上限 40 GPU-h 留足余量；冒烟后按实测更新。"
+    },
+    "smoke": {
+      "mode": "P12",
+      "arm": "seed_44_rep0",
+      "smoke_elapsed_seconds": 90,
+      "smoke_rows": 2,
+      "seconds_per_design_single_gpu": 45.0,
+      "expected_designs": 1000,
+      "projected_gpu_hours": 12.5,
+      "projected_wall_hours": 1.56,
+      "gpu_hours_cap": 40.0,
+      "split_threshold": 32.0,
+      "decision": "SINGLE_PASS"
+    }
+  },
+  "clusters": {
+    "n_at_primary": 1,
+    "single_family": true,
+    "by_threshold": {
+      "tm0.5": 1,
+      "tm0.7": 1,
+      "tm0.8": 1,
+      "tm0.95": 2
+    }
+  },
+  "pairwise_tm_evidence": null
+}

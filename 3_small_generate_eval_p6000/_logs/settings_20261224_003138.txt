@@ -1,0 +1,3 @@
+input_root=/data1/cyx/CD3-VHH/2_annotated-cif/inputs
+out_root=/data1/cyx/CD3-VHH/3_small_generate_eval_p6000
+metrics_mode=enabled (af3_ppi+af3_apo)

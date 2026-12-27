@@ -1,0 +1,236 @@
+{
+  "generated_at": "2026-12-25T20:33:04+08:00",
+  "root": "/data1/cyx/CD3-VHH/4_expend_generate_p6000",
+  "candidates": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/pass_candidates_p123_2x5x200.json",
+  "gate": "both",
+  "criteria": {
+    "antibody": {
+      "checks": [
+        [
+          "oracle_ppi.min_ipae_coi",
+          "max",
+          2.0
+        ],
+        [
+          "refolded_target_aligned_binder_rmsd.rmsd",
+          "max",
+          2.0
+        ]
+      ],
+      "column": "antibody.pass"
+    },
+    "ppi": {
+      "checks": [
+        [
+          "oracle_ppi.ptm_coi",
+          "min",
+          80.0
+        ],
+        [
+          "oracle_ppi.min_ipae_coi",
+          "max",
+          1.5
+        ],
+        [
+          "refolded_target_backbone_aligned_binder_rmsd.rmsd",
+          "max",
+          2.5
+        ]
+      ],
+      "column": "ppi.pass"
+    }
+  },
+  "totals": {
+    "rows": 2000,
+    "gate_pass": 2000,
+    "antibody_pass": 2,
+    "ppi_pass": 2,
+    "pass": 1,
+    "review": 2,
+    "exclude": 1997
+  },
+  "tasks": [
+    {
+      "group": "P123",
+      "framework": "h-NbBCII10",
+      "out": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_43_rep0/seed_43",
+      "candidate_slug": "seed_43_rep0__seed_43",
+      "seed": "43",
+      "source_candidates": "/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/h-NbBCII10/seed_43/inference_samples/CD3__h-NbBCII10__P123_rep0/CD3__h-NbBCII10__P123_rep0_generated.cif",
+      "expected": 200,
+      "rows": 200,
+      "gate_pass": 200,
+      "antibody_pass": 0,
+      "ppi_pass": 0,
+      "pass": 0,
+      "review": 0,
+      "exclude": 200,
+      "exit_code": "0",
+      "metrics_csv": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_43_rep0/seed_43/inference_metrics/per_example_metrics.csv"
+    },
+    {
+      "group": "P123",
+      "framework": "h-NbBCII10",
+      "out": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_43_rep0/seed_44",
+      "candidate_slug": "seed_43_rep0__seed_44",
+      "seed": "44",
+      "source_candidates": "/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/h-NbBCII10/seed_43/inference_samples/CD3__h-NbBCII10__P123_rep0/CD3__h-NbBCII10__P123_rep0_generated.cif",
+      "expected": 200,
+      "rows": 200,
+      "gate_pass": 200,
+      "antibody_pass": 1,
+      "ppi_pass": 0,
+      "pass": 0,
+      "review": 1,
+      "exclude": 199,
+      "exit_code": "0",
+      "metrics_csv": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_43_rep0/seed_44/inference_metrics/per_example_metrics.csv"
+    },
+    {
+      "group": "P123",
+      "framework": "h-NbBCII10",
+      "out": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_43_rep0/seed_45",
+      "candidate_slug": "seed_43_rep0__seed_45",
+      "seed": "45",
+      "source_candidates": "/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/h-NbBCII10/seed_43/inference_samples/CD3__h-NbBCII10__P123_rep0/CD3__h-NbBCII10__P123_rep0_generated.cif",
+      "expected": 200,
+      "rows": 200,
+      "gate_pass": 200,
+      "antibody_pass": 1,
+      "ppi_pass": 1,
+      "pass": 1,
+      "review": 0,
+      "exclude": 199,
+      "exit_code": "0",
+      "metrics_csv": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_43_rep0/seed_45/inference_metrics/per_example_metrics.csv"
+    },
+    {
+      "group": "P123",
+      "framework": "h-NbBCII10",
+      "out": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_43_rep0/seed_46",
+      "candidate_slug": "seed_43_rep0__seed_46",
+      "seed": "46",
+      "source_candidates": "/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/h-NbBCII10/seed_43/inference_samples/CD3__h-NbBCII10__P123_rep0/CD3__h-NbBCII10__P123_rep0_generated.cif",
+      "expected": 200,
+      "rows": 200,
+      "gate_pass": 200,
+      "antibody_pass": 0,
+      "ppi_pass": 0,
+      "pass": 0,
+      "review": 0,
+      "exclude": 200,
+      "exit_code": "0",
+      "metrics_csv": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_43_rep0/seed_46/inference_metrics/per_example_metrics.csv"
+    },
+    {
+      "group": "P123",
+      "framework": "h-NbBCII10",
+      "out": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_43_rep0/seed_47",
+      "candidate_slug": "seed_43_rep0__seed_47",
+      "seed": "47",
+      "source_candidates": "/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/h-NbBCII10/seed_43/inference_samples/CD3__h-NbBCII10__P123_rep0/CD3__h-NbBCII10__P123_rep0_generated.cif",
+      "expected": 200,
+      "rows": 200,
+      "gate_pass": 200,
+      "antibody_pass": 0,
+      "ppi_pass": 0,
+      "pass": 0,
+      "review": 0,
+      "exclude": 200,
+      "exit_code": "0",
+      "metrics_csv": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_43_rep0/seed_47/inference_metrics/per_example_metrics.csv"
+    },
+    {
+      "group": "P123",
+      "framework": "h-NbBCII10",
+      "out": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_45_rep4/seed_48",
+      "candidate_slug": "seed_45_rep4__seed_48",
+      "seed": "48",
+      "source_candidates": "/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/h-NbBCII10/seed_45/inference_samples/CD3__h-NbBCII10__P123_rep4/CD3__h-NbBCII10__P123_rep4_generated.cif",
+      "expected": 200,
+      "rows": 200,
+      "gate_pass": 200,
+      "antibody_pass": 0,
+      "ppi_pass": 0,
+      "pass": 0,
+      "review": 0,
+      "exclude": 200,
+      "exit_code": "0",
+      "metrics_csv": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_45_rep4/seed_48/inference_metrics/per_example_metrics.csv"
+    },
+    {
+      "group": "P123",
+      "framework": "h-NbBCII10",
+      "out": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_45_rep4/seed_49",
+      "candidate_slug": "seed_45_rep4__seed_49",
+      "seed": "49",
+      "source_candidates": "/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/h-NbBCII10/seed_45/inference_samples/CD3__h-NbBCII10__P123_rep4/CD3__h-NbBCII10__P123_rep4_generated.cif",
+      "expected": 200,
+      "rows": 200,
+      "gate_pass": 200,
+      "antibody_pass": 0,
+      "ppi_pass": 0,
+      "pass": 0,
+      "review": 0,
+      "exclude": 200,
+      "exit_code": "0",
+      "metrics_csv": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_45_rep4/seed_49/inference_metrics/per_example_metrics.csv"
+    },
+    {
+      "group": "P123",
+      "framework": "h-NbBCII10",
+      "out": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_45_rep4/seed_50",
+      "candidate_slug": "seed_45_rep4__seed_50",
+      "seed": "50",
+      "source_candidates": "/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/h-NbBCII10/seed_45/inference_samples/CD3__h-NbBCII10__P123_rep4/CD3__h-NbBCII10__P123_rep4_generated.cif",
+      "expected": 200,
+      "rows": 200,
+      "gate_pass": 200,
+      "antibody_pass": 0,
+      "ppi_pass": 0,
+      "pass": 0,
+      "review": 0,
+      "exclude": 200,
+      "exit_code": "0",
+      "metrics_csv": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_45_rep4/seed_50/inference_metrics/per_example_metrics.csv"
+    },
+    {
+      "group": "P123",
+      "framework": "h-NbBCII10",
+      "out": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_45_rep4/seed_51",
+      "candidate_slug": "seed_45_rep4__seed_51",
+      "seed": "51",
+      "source_candidates": "/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/h-NbBCII10/seed_45/inference_samples/CD3__h-NbBCII10__P123_rep4/CD3__h-NbBCII10__P123_rep4_generated.cif",
+      "expected": 200,
+      "rows": 200,
+      "gate_pass": 200,
+      "antibody_pass": 0,
+      "ppi_pass": 1,
+      "pass": 0,
+      "review": 1,
+      "exclude": 199,
+      "exit_code": "0",
+      "metrics_csv": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_45_rep4/seed_51/inference_metrics/per_example_metrics.csv"
+    },
+    {
+      "group": "P123",
+      "framework": "h-NbBCII10",
+      "out": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_45_rep4/seed_52",
+      "candidate_slug": "seed_45_rep4__seed_52",
+      "seed": "52",
+      "source_candidates": "/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/h-NbBCII10/seed_45/inference_samples/CD3__h-NbBCII10__P123_rep4/CD3__h-NbBCII10__P123_rep4_generated.cif",
+      "expected": 200,
+      "rows": 200,
+      "gate_pass": 200,
+      "antibody_pass": 0,
+      "ppi_pass": 0,
+      "pass": 0,
+      "review": 0,
+      "exclude": 200,
+      "exit_code": "0",
+      "metrics_csv": "/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_45_rep4/seed_52/inference_metrics/per_example_metrics.csv"
+    }
+  ],
+  "skipped_tasks": [],
+  "problems": []
+}

@@ -1,0 +1,314 @@
+{
+  "generated_at": "2026-12-26T19:16:41",
+  "mode": "P123",
+  "arm": "seed_43_rep0",
+  "tag": "P123_seed_43_rep0",
+  "framework": "h-NbBCII10",
+  "main_table": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/evaluation/P123/h-NbBCII10/seed_43_rep0/evaluation_metrics/per_example_metrics.csv",
+  "expected_designs": 1000,
+  "scored_designs": 1000,
+  "missing_designs": 0,
+  "manifest_missing_designs": 0,
+  "missing_file": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/missing_designs.tsv",
+  "columns": 117,
+  "gates": {
+    "rows_equals_expected": true,
+    "manifest_set_equal": true,
+    "n_manifest": 1000,
+    "manifest_rows_equals_expected": true,
+    "manifest_missing_designs": 0,
+    "missing_designs_file_rows": 0,
+    "scored_rows_matched_to_manifest": 1000,
+    "scored_rows_unmatched": 0,
+    "all_scored_rows_matched": true,
+    "example_id_stems_match_manifest": true,
+    "manifest_global_rep_unique": true,
+    "manifest_global_rep_0_to_n_minus_1": true,
+    "manifest_design_id_unique": true,
+    "manifest_arm_column_present": true,
+    "manifest_arm_all_matches": true,
+    "manifest_mode_all_matches": true,
+    "manifest_framework_all_matches": true,
+    "example_id_unique": true,
+    "chain_of_interest_expected": "H_1",
+    "chain_of_interest_all_H_1": true,
+    "chain_of_interest_all_matches": true,
+    "key_metrics_nonnull_rate": {
+      "oracle_ppi.overall_plddt": 1.0,
+      "oracle_ppi.ptm_coi": 1.0,
+      "oracle_ppi.min_ipae_coi": 1.0,
+      "refolded_backbone_rmsd.rmsd": 1.0,
+      "refolded_target_aligned_binder_rmsd.rmsd": 1.0,
+      "refolded_target_backbone_aligned_binder_rmsd.rmsd": 1.0,
+      "refolded_apo_holo_rmsd.apo.rmsd": 1.0
+    },
+    "all_metrics_present_rate": {
+      "antibody": 1.0,
+      "ppi": 1.0
+    },
+    "foldseek_cluster_id_nonnull": 1.0,
+    "clusters_at_primary": 1,
+    "single_family": true,
+    "foldseek_input_chains_present": true
+  },
+  "criteria": {
+    "antibody": {
+      "pass": 1,
+      "fail": 999,
+      "missing": 0,
+      "rate_of_decided": 0.001,
+      "rate_of_expected": 0.001,
+      "definition": "min_ipae_coi<=2.0 AND refolded_target_aligned_binder_rmsd<=2.0",
+      "all_metrics_present_rate": 1.0
+    },
+    "ppi": {
+      "pass": 0,
+      "fail": 1000,
+      "missing": 0,
+      "rate_of_decided": 0.0,
+      "rate_of_expected": 0.0,
+      "definition": "ptm_coi>=80 AND min_ipae_coi<=1.5 AND refolded_target_backbone_aligned_binder_rmsd<=2.5",
+      "all_metrics_present_rate": 1.0
+    }
+  },
+  "clusters": {
+    "tm0.5": {
+      "n_clusters": 1,
+      "exploratory": false,
+      "clustered_pass_rate": {
+        "antibody": 0.001,
+        "ppi": 0.0
+      },
+      "passing_cluster_fraction": {
+        "antibody": 1.0,
+        "ppi": 0.0
+      }
+    },
+    "tm0.7": {
+      "n_clusters": 1,
+      "exploratory": false,
+      "clustered_pass_rate": {
+        "antibody": 0.001,
+        "ppi": 0.0
+      },
+      "passing_cluster_fraction": {
+        "antibody": 1.0,
+        "ppi": 0.0
+      }
+    },
+    "tm0.8": {
+      "n_clusters": 1,
+      "exploratory": false,
+      "clustered_pass_rate": {
+        "antibody": 0.001,
+        "ppi": 0.0
+      },
+      "passing_cluster_fraction": {
+        "antibody": 1.0,
+        "ppi": 0.0
+      }
+    },
+    "tm0.95": {
+      "n_clusters": 10,
+      "exploratory": true,
+      "clustered_pass_rate": {
+        "antibody": 0.001,
+        "ppi": 0.0
+      },
+      "passing_cluster_fraction": {
+        "antibody": 0.1,
+        "ppi": 0.0
+      }
+    }
+  },
+  "failing_designs": {
+    "n_failing": 1000,
+    "file": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/failing_designs.tsv",
+    "definition": "任一判据 pass==0（missing 不计入）"
+  },
+  "compute_usage": {
+    "mode": "P123",
+    "arm": "seed_43_rep0",
+    "tag": "P123_seed_43_rep0",
+    "scope": "mode=P123 arm=seed_43_rep0",
+    "source": "run_status",
+    "status_files": [
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job0.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job1.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job2.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job3.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job4.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job5.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job6.tsv",
+      "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/run_status_P123_seed_43_rep0_job7.tsv"
+    ],
+    "per_job": [
+      {
+        "job": 0,
+        "arm": "seed_43_rep0",
+        "gpu": "0",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1342.0,
+        "gpu_hours": 0.373,
+        "started": "2026-12-26T18:10:52+08:00",
+        "finished": "2026-12-26T18:33:14+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job0_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 1,
+        "arm": "seed_43_rep0",
+        "gpu": "1",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1326.0,
+        "gpu_hours": 0.368,
+        "started": "2026-12-26T18:11:37+08:00",
+        "finished": "2026-12-26T18:33:43+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job1_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 2,
+        "arm": "seed_43_rep0",
+        "gpu": "2",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1352.0,
+        "gpu_hours": 0.376,
+        "started": "2026-12-26T18:12:22+08:00",
+        "finished": "2026-12-26T18:34:54+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job2_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 3,
+        "arm": "seed_43_rep0",
+        "gpu": "3",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1286.0,
+        "gpu_hours": 0.357,
+        "started": "2026-12-26T18:13:07+08:00",
+        "finished": "2026-12-26T18:34:33+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job3_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 4,
+        "arm": "seed_43_rep0",
+        "gpu": "4",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1276.0,
+        "gpu_hours": 0.354,
+        "started": "2026-12-26T18:13:52+08:00",
+        "finished": "2026-12-26T18:35:08+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job4_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 5,
+        "arm": "seed_43_rep0",
+        "gpu": "5",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1306.0,
+        "gpu_hours": 0.363,
+        "started": "2026-12-26T18:14:37+08:00",
+        "finished": "2026-12-26T18:36:23+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job5_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 6,
+        "arm": "seed_43_rep0",
+        "gpu": "6",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1304.0,
+        "gpu_hours": 0.362,
+        "started": "2026-12-26T18:15:22+08:00",
+        "finished": "2026-12-26T18:37:06+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job6_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      },
+      {
+        "job": 7,
+        "arm": "seed_43_rep0",
+        "gpu": "7",
+        "rows": 125,
+        "exit_code": 0,
+        "elapsed_seconds": 1333.0,
+        "gpu_hours": 0.37,
+        "started": "2026-12-26T18:16:07+08:00",
+        "finished": "2026-12-26T18:38:20+08:00",
+        "log": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/_logs/job7_P123_seed_43_rep0_20261226_181038.log",
+        "elapsed_source": "status"
+      }
+    ],
+    "gpu_seconds_total": 10525.0,
+    "gpu_hours_total": 2.924,
+    "n_jobs_expected": 8,
+    "n_jobs_found": 8
+  },
+  "artifacts": {
+    "per_design_wide.csv": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/per_design_wide.csv",
+      "exists": true
+    },
+    "missing_designs.tsv": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/missing_designs.tsv",
+      "exists": true
+    },
+    "failing_designs.tsv": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/failing_designs.tsv",
+      "exists": true
+    },
+    "per_batch_summary.csv": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/per_batch_summary.csv",
+      "exists": true
+    },
+    "pass_rate_summary.json": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/pass_rate_summary.json",
+      "exists": true
+    },
+    "foldseek_clusters_tm50.tsv": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/foldseek_clusters_tm50.tsv",
+      "exists": true
+    },
+    "foldseek_clusters_tm70.tsv": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/foldseek_clusters_tm70.tsv",
+      "exists": true
+    },
+    "foldseek_clusters_tm80.tsv": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/foldseek_clusters_tm80.tsv",
+      "exists": true
+    },
+    "foldseek_clusters_tm95.tsv": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/foldseek_clusters_tm95.tsv",
+      "exists": true
+    },
+    "unique_v2_proposal.json": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/unique_v2_proposal.json",
+      "exists": true
+    },
+    "provenance.json": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/provenance.json",
+      "exists": true
+    },
+    "evaluation_report.md": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/evaluation_report.md",
+      "exists": true
+    },
+    "expected_columns.txt": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/expected_columns.txt",
+      "exists": true
+    },
+    "completeness.json": {
+      "path": "/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/P123/h-NbBCII10/seed_43_rep0/completeness.json",
+      "exists": true
+    }
+  }
+}

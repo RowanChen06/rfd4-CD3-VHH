@@ -1,0 +1,281 @@
+{
+  "version": "eval_plan_p6000_v2",
+  "status": "FROZEN",
+  "frozen_at": "2026-12-26T17:46:00+08:00",
+  "stage": "5_evaluation_aggregation_p6000",
+  "scope": "campaign_cd3vhh_vhh_v1 / 4_expend_generate_p6000：P12 (ADI-98218_seed_10086, arm seed_44_rep0) 与 P123 (h-NbBCII10, arms seed_43_rep0 与 seed_45_rep4) 两个模式、3 个候选 arm、共 3000 个 canonical 生成设计的事后 AF3 双 oracle 评估与聚合",
+  "layout_note": "p6000 生成输出按 <mode>/<framework>/<candidate_dir>/seed_<S>/inference_samples 组织；4_expend run_info 里的 candidate_slug 是任务级（如 seed_44_rep0__seed_53），而用户/目录层面的候选组是 candidate_dir（如 seed_44_rep0）。每个 candidate_dir 是一个独立评估 arm（P12: seed_44_rep0；P123: seed_43_rep0 与 seed_45_rep4），各含 5 个 seed 任务 × 200 reps = 1000 个设计。阶段 5 的 inputs/evaluation/clusters/reports 均按 <mode>/<framework>/<arm>/ 建子文件夹，不合并不同候选。",
+  "modes_order": [
+    "P12",
+    "P123"
+  ],
+  "scale": {
+    "root": "4_expend_generate_p6000"
+  },
+  "modes": {
+    "P12": {
+      "group": "P12",
+      "framework": "ADI-98218_seed_10086",
+      "expected_designs": 1000,
+      "arms": [
+        {
+          "arm": "seed_44_rep0",
+          "candidate_dir": "seed_44_rep0",
+          "expected_designs": 1000,
+          "sources": [
+            {
+              "batch": "seed_53",
+              "task": "seed_44_rep0/seed_53",
+              "seed": 53,
+              "candidate_slug": "seed_44_rep0__seed_53",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P12_ADI-98218_seed_10086_seed53",
+              "arm": "seed_44_rep0"
+            },
+            {
+              "batch": "seed_54",
+              "task": "seed_44_rep0/seed_54",
+              "seed": 54,
+              "candidate_slug": "seed_44_rep0__seed_54",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P12_ADI-98218_seed_10086_seed54",
+              "arm": "seed_44_rep0"
+            },
+            {
+              "batch": "seed_55",
+              "task": "seed_44_rep0/seed_55",
+              "seed": 55,
+              "candidate_slug": "seed_44_rep0__seed_55",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P12_ADI-98218_seed_10086_seed55",
+              "arm": "seed_44_rep0"
+            },
+            {
+              "batch": "seed_56",
+              "task": "seed_44_rep0/seed_56",
+              "seed": 56,
+              "candidate_slug": "seed_44_rep0__seed_56",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P12_ADI-98218_seed_10086_seed56",
+              "arm": "seed_44_rep0"
+            },
+            {
+              "batch": "seed_57",
+              "task": "seed_44_rep0/seed_57",
+              "seed": 57,
+              "candidate_slug": "seed_44_rep0__seed_57",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P12_ADI-98218_seed_10086_seed57",
+              "arm": "seed_44_rep0"
+            }
+          ]
+        }
+      ]
+    },
+    "P123": {
+      "group": "P123",
+      "framework": "h-NbBCII10",
+      "expected_designs": 2000,
+      "arms": [
+        {
+          "arm": "seed_43_rep0",
+          "candidate_dir": "seed_43_rep0",
+          "expected_designs": 1000,
+          "sources": [
+            {
+              "batch": "seed_43",
+              "task": "seed_43_rep0/seed_43",
+              "seed": 43,
+              "candidate_slug": "seed_43_rep0__seed_43",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P123_h-NbBCII10_seed43",
+              "arm": "seed_43_rep0"
+            },
+            {
+              "batch": "seed_44",
+              "task": "seed_43_rep0/seed_44",
+              "seed": 44,
+              "candidate_slug": "seed_43_rep0__seed_44",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P123_h-NbBCII10_seed44",
+              "arm": "seed_43_rep0"
+            },
+            {
+              "batch": "seed_45",
+              "task": "seed_43_rep0/seed_45",
+              "seed": 45,
+              "candidate_slug": "seed_43_rep0__seed_45",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P123_h-NbBCII10_seed45",
+              "arm": "seed_43_rep0"
+            },
+            {
+              "batch": "seed_46",
+              "task": "seed_43_rep0/seed_46",
+              "seed": 46,
+              "candidate_slug": "seed_43_rep0__seed_46",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P123_h-NbBCII10_seed46",
+              "arm": "seed_43_rep0"
+            },
+            {
+              "batch": "seed_47",
+              "task": "seed_43_rep0/seed_47",
+              "seed": 47,
+              "candidate_slug": "seed_43_rep0__seed_47",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P123_h-NbBCII10_seed47",
+              "arm": "seed_43_rep0"
+            }
+          ]
+        },
+        {
+          "arm": "seed_45_rep4",
+          "candidate_dir": "seed_45_rep4",
+          "expected_designs": 1000,
+          "sources": [
+            {
+              "batch": "seed_48",
+              "task": "seed_45_rep4/seed_48",
+              "seed": 48,
+              "candidate_slug": "seed_45_rep4__seed_48",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P123_h-NbBCII10_seed48",
+              "arm": "seed_45_rep4"
+            },
+            {
+              "batch": "seed_49",
+              "task": "seed_45_rep4/seed_49",
+              "seed": 49,
+              "candidate_slug": "seed_45_rep4__seed_49",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P123_h-NbBCII10_seed49",
+              "arm": "seed_45_rep4"
+            },
+            {
+              "batch": "seed_50",
+              "task": "seed_45_rep4/seed_50",
+              "seed": 50,
+              "candidate_slug": "seed_45_rep4__seed_50",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P123_h-NbBCII10_seed50",
+              "arm": "seed_45_rep4"
+            },
+            {
+              "batch": "seed_51",
+              "task": "seed_45_rep4/seed_51",
+              "seed": 51,
+              "candidate_slug": "seed_45_rep4__seed_51",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P123_h-NbBCII10_seed51",
+              "arm": "seed_45_rep4"
+            },
+            {
+              "batch": "seed_52",
+              "task": "seed_45_rep4/seed_52",
+              "seed": 52,
+              "candidate_slug": "seed_45_rep4__seed_52",
+              "rep_start": 0,
+              "rep_end": 199,
+              "run_id": "run_p6000_P123_h-NbBCII10_seed52",
+              "arm": "seed_45_rep4"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "chain_of_interest": "H_1",
+  "criteria_set_id": "cd3vhh-antibody-v1",
+  "criteria_af3dual_path": "config/criteria_af3dual_v1.json",
+  "unique_set_id": "unique_v2_PROVISIONAL",
+  "gpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "gen_njobs": 8,
+  "eval_stagger_seconds": 45,
+  "metrics_tags": "[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]",
+  "shared_overrides": [
+    "metrics=all_metrics",
+    "metrics/refolding_oracles=af3",
+    "metrics/inline_metrics=all_inline_metrics",
+    "~metrics/pre_oracle_filters"
+  ],
+  "shared_flags": {
+    "delete_failing_pre_oracle": "false",
+    "compress_outputs": "false"
+  },
+  "protocol_notes": [
+    "严格使用 AF3 作为 refolding oracle：metrics/refolding_oracles=af3 → af3_ppi + af3_apo；check 硬断言 oracle_name 含 af3_ppi/af3_apo 且不含 of3。",
+    "metrics_tags 与 4_expend_generate_p6000 / 3_small_generate_eval_p6000 逐字一致（9 项），与旧 5_evaluation_aggregation 的基线可比。",
+    "不再使用 metrics/inline_metrics=all_inline_metrics_with_cdr_torsion：本机 RFD4-Proteina 未安装 CDR torsion 参考数据（metrics/cdr_torsion_data 缺失），强行启用会缺列；因此显式使用 all_inline_metrics。",
+    "不使用 msa_dir=null：本机 RFD4-Proteina 0.0.3 的 evaluate.yaml 已无 msa_dir 键，传入会触发 Hydra struct 错误。",
+    "禁止追加 unconditional_refolding / motif_* / sm_* / ame_* / disco_* / dna_*：会引入第二个未变换 refold，使 refold.untransformed 歧义。",
+    "禁止启用 developability：无 PYROSETTA_CONTAINER 时 rosetta_developability raise OSError，且 raise_errors=True 会连带丢弃该设计全部 design 指标。",
+    "AF3 运行镜像与权重来自 RFD4-Proteina/.env.local：AF3_IMAGE=.../of3_af3_refolding_env-cuda13.sif，AF3_MODEL_DIR=.../af3/weights，AF3_JAX_CACHE_DIR=.../openfold3/jax_cache；由 scripts/env_eval.sh 加载。",
+    "8 GPU（0-7）可用；每个 mode 分 8 个分片并行（job_id=0..7, gen_njobs=8），每分片独占 1 张 GPU；两个 mode 顺序执行。",
+    "同一 mode 下有多个候选组（P123 的 seed_43_rep0 与 seed_45_rep4）时，各候选组分别成为独立评估 arm 并落在各自子文件夹；不得合并成单一评估单元。P12 只有 1 个候选 arm（seed_44_rep0），同样按 arm 子文件夹组织。"
+  ],
+  "paths": {
+    "inputs_root": "inputs",
+    "evaluation_root": "evaluation",
+    "cluster_root": "clusters",
+    "reports_root": "reports",
+    "mode_reports": "reports/modes",
+    "smoke_inputs_root": "inputs_smoke",
+    "smoke_root": "smoke",
+    "log_root": "_logs"
+  },
+  "foldseek": {
+    "exec": "/data1/lxg/miniconda3/envs/rfd4_py312/bin/foldseek",
+    "version_pin": "11.b853a93",
+    "alignment_type": 1,
+    "cov_mode": 0,
+    "primary_tm_threshold": 0.5,
+    "sensitivity_tm_thresholds": [
+      0.7,
+      0.8
+    ],
+    "exploratory_tm_thresholds": [
+      0.95
+    ],
+    "exploratory_note": "Pro 6000 上 FoldSeek 版本为 11.b853a93（旧服务器为 10-941cd33）；阈值沿用旧计划，仅版本不同。0.95 为探索档位。",
+    "threads": 32,
+    "timeout_seconds": 3600
+  },
+  "budget": {
+    "gpu_hours_cap": 40.0,
+    "apo_split_threshold_gpu_hours": 32.0,
+    "note": "旧服务器 500 设计实测 1.945 GPU-h；按此线性外推 3000 设计约 11.7 GPU-h，8 卡墙钟约 1.5-2 h。上限 40 GPU-h 留足余量；冒烟后按实测更新。"
+  },
+  "prohibitions": [
+    "不得把 inputs 指向 4_expend_generate_p6000 根或 inference_samples 根（会重复计数/混入非 generated 文件）",
+    "不得在开跑后改名/删除 inputs/ 下链接（example_id 依赖相对路径，AF3 缓存全部失效）",
+    "不得对同一 out_dir 省略 job_id 跑 rfd4-evaluate（会覆盖 per_example_metrics.csv）",
+    "不得在敏感性复算前让 cleanup_chains 生效（会删除唯一的 foldseek_input_chains/）",
+    "不得设置 delete_failing_pre_oracle=true（会删除 canonical 生成产物）",
+    "不得把 oracle 换成 of3；不得关闭 AF3 refolding oracle",
+    "不得改写 0_campaign_ledger 的 SQLite 与 config（p6000 不在旧账本体系内）"
+  ]
+}
