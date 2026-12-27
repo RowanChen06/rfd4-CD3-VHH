@@ -16,17 +16,14 @@ Thumbs.db
 1_environment/cache/
 1_environment/msa_cache/
 1_environment/smoke/
-# legacy server stage 3/4 (removed from the repo and from Git history)
+# legacy server stage 3/4/5 (removed from the repo and from Git history)
 3_small_generate_eval/
 3_small_generate_eval_490/P12/
 3_small_generate_eval_490/P123/
 3_small_generate_eval_p6000/runs/
 4_expend_generate/
 4_expend_generate_p6000/runs/
-5_evaluation_aggregation/inputs/
-5_evaluation_aggregation/evaluation/
-5_evaluation_aggregation/smoke/
-5_evaluation_aggregation/inputs_smoke/
+5_evaluation_aggregation/
 6_refine_eval/refine_inputs/
 6_refine_eval/refine_output/
 6_refine_eval/eval_inputs/

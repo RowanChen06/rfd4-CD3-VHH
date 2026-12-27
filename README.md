@@ -4,7 +4,7 @@
 **RFD4-Proteina** 从头设计 **VHH 单域抗体**（只重设计 CDR1–3，框架与靶点保持不动），再用 **AlphaFold3 双 oracle**
 （on-target 重折叠 + apo 重折叠）筛选，最后对通过者做 **partial diffusion** 局部精修与重打分。
 
-> 源目录 `/data1/cyx/CD3-VHH` 共约 **24 GB / 6.3 万个文件**。本仓库收录其中约 **15 GB**（40,554 个文件 + 12,021 个相对软链接）：
+> 源目录 `/data1/cyx/CD3-VHH` 共约 **24 GB / 6.3 万个文件**。本仓库收录其中约 **15 GB**（39,947 个文件 + 12,021 个相对软链接）：
 > 全部代码、配置、文档、报告与输入结构，`3_small_generate_eval_p6000`、`4_expend_generate_p6000`、
 > `5_evaluation_aggregation_p6000` 三个目录的完整生成/重折叠结构，以及 `highlights/` 中的通过设计子集。
 > Git 压缩后 `.git` 约 **1.2 GiB**；未纳入的旧阶段原始产出（约 9 GB）见文末「仓库范围与未纳入数据」。
@@ -60,7 +60,6 @@ CD3-VHH/
 ├── 3_small_generate_eval_490/         阶段 3 另一轮 490 设计初筛（0 通过；仅日志与候选）
 ├── 3_small_generate_eval_p6000/       阶段 3 PRO 6000 初筛：完整生成结构、AF3 重折叠、590 份 resolved config、汇总
 ├── 4_expend_generate_p6000/           阶段 4 PRO 6000 扩产（3000 设计）：完整生成/重折叠结构、脚本、汇总
-├── 5_evaluation_aggregation/          阶段 5 评估（旧服务器，500 设计）：脚本、报告、聚类
 ├── 5_evaluation_aggregation_p6000/    阶段 5 评估（PRO 6000，3000 设计）：完整评估样本、重折叠结构、聚类链、报告、清单
 ├── 6_refine_eval/                     阶段 6 partial diffusion 精修：脚本、报告、评估指标（不含结构输出）
 ├── reports/                           全流程复盘、作业手册、汇报、序列/框架审计与 5 张统计图
@@ -76,14 +75,13 @@ CD3-VHH/
 - 全流程复盘：[`reports/CD3-VHH_全流程复盘_v1.md`](reports/CD3-VHH_全流程复盘_v1.md)（配 5 张图 + 参数速查 + 复现命令）
 - 作业手册：[`reports/CD3-VHH_作业手册_v1.md`](reports/CD3-VHH_作业手册_v1.md)
 - 账本说明：[`0_campaign_ledger/README.md`](0_campaign_ledger/README.md)
-- 旧服务器阶段 5：[`5_evaluation_aggregation/README.md`](5_evaluation_aggregation/README.md)
 - PRO 6000 阶段 5：[`5_evaluation_aggregation_p6000/README_p6000.md`](5_evaluation_aggregation_p6000/README_p6000.md)
 - 阶段 6 汇总：[`6_refine_eval/reports/summary.md`](6_refine_eval/reports/summary.md)
 - 通过设计结构说明：[`highlights/README.md`](highlights/README.md)
 
 ## 仓库范围与未纳入数据
 
-源目录总计约 **24 GB / 6.3 万个文件**；本仓库现收录约 **15 GB**（40,554 个常规文件 + 12,021 个软链接；
+源目录总计约 **24 GB / 6.3 万个文件**；本仓库现收录约 **15 GB**（39,947 个常规文件 + 12,021 个软链接；
 Git 压缩后 `.git` 约 **1.2 GiB**）。三个 `*_p6000` 目录（`3_small_generate_eval_p6000`、
 `4_expend_generate_p6000`、`5_evaluation_aggregation_p6000`）已**完整纳入**，包括：
 
@@ -100,12 +98,13 @@ Git 压缩后 `.git` 约 **1.2 GiB**）。三个 `*_p6000` 目录（`3_small_gen
 | `3_small_generate_eval/` | 旧服务器阶段 3 全部内容（脚本/日志/生成结构，按要求不公开） | ~350 MB |
 | `3_small_generate_eval_490/{P12,P123}/` | 490 设计初筛生成结构 | 1.2 GB |
 | `4_expend_generate/` | 旧服务器阶段 4 全部内容（脚本/日志/生成结构，按要求不公开） | ~1.3 GB |
-| `5_evaluation_aggregation/{inputs,evaluation,smoke,inputs_smoke}/` | 旧服务器 AF3 输入与重折叠结构 | 1.8 GB |
+| `5_evaluation_aggregation/` | 旧服务器阶段 5 全部内容（脚本/报告/生成与评估结构，按要求不公开） | ~1.8 GB |
 | `6_refine_eval/{refine_inputs,refine_output,eval_inputs,eval_output/evaluation_samples,smoke}/` | 精修输入/输出与重折叠结构 | 2.1 GB |
 
 说明：
 
-- **旧服务器阶段 3/4 已移除**：`3_small_generate_eval/` 与 `4_expend_generate/` 已从仓库和 Git 历史中清除；
+- **旧服务器阶段 3/4/5 已移除**：`3_small_generate_eval/`、`4_expend_generate/` 与 `5_evaluation_aggregation/`
+  已从仓库和 Git 历史中清除；
   `reports/` 等文档中出现的相关路径与命令仅作为旧服务器运行记录保留，脚本与原始数据请到服务器
   `/data1/cyx/CD3-VHH/` 获取。
 - **软链接处理**：源目录中 12,021 个指向 `/data1/cyx/CD3-VHH/...` 的绝对软链接已全部改写为相对链接；
