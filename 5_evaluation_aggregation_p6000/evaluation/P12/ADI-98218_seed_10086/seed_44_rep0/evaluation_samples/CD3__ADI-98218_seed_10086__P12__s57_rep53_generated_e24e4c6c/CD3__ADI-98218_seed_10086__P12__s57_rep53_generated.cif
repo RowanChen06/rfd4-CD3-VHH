@@ -1,0 +1,1 @@
+../../../../../../inputs/P12/ADI-98218_seed_10086/seed_44_rep0/CD3__ADI-98218_seed_10086__P12__s57_rep53_generated.cif
