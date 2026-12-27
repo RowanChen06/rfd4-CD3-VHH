@@ -4,7 +4,7 @@
 **RFD4-Proteina** 从头设计 **VHH 单域抗体**（只重设计 CDR1–3，框架与靶点保持不动），再用 **AlphaFold3 双 oracle**
 （on-target 重折叠 + apo 重折叠）筛选，最后对通过者做 **partial diffusion** 局部精修与重打分。
 
-> 源目录 `/data1/cyx/CD3-VHH` 共约 **24 GB / 6.3 万个文件**。本仓库收录其中约 **15 GB**（39,947 个文件 + 12,021 个相对软链接）：
+> 源目录 `/data1/cyx/CD3-VHH` 共约 **24 GB / 6.3 万个文件**。本仓库收录其中约 **15 GB**（39,782 个文件 + 12,021 个相对软链接）：
 > 全部代码、配置、文档、报告与输入结构，`3_small_generate_eval_p6000`、`4_expend_generate_p6000`、
 > `5_evaluation_aggregation_p6000` 三个目录的完整生成/重折叠结构，以及 `highlights/` 中的通过设计子集。
 > Git 压缩后 `.git` 约 **1.2 GiB**；未纳入的旧阶段原始产出（约 9 GB）见文末「仓库范围与未纳入数据」。
@@ -61,7 +61,6 @@ CD3-VHH/
 ├── 3_small_generate_eval_p6000/       阶段 3 PRO 6000 初筛：完整生成结构、AF3 重折叠、590 份 resolved config、汇总
 ├── 4_expend_generate_p6000/           阶段 4 PRO 6000 扩产（3000 设计）：完整生成/重折叠结构、脚本、汇总
 ├── 5_evaluation_aggregation_p6000/    阶段 5 评估（PRO 6000，3000 设计）：完整评估样本、重折叠结构、聚类链、报告、清单
-├── 6_refine_eval/                     阶段 6 partial diffusion 精修：脚本、报告、评估指标（不含结构输出）
 ├── reports/                           全流程复盘、作业手册、汇报、序列/框架审计与 5 张统计图
 ├── canvases/                          阶段 5/6 可视化画布
 ├── _report_work/                      报告图表生成脚本与中间数据
@@ -76,12 +75,11 @@ CD3-VHH/
 - 作业手册：[`reports/CD3-VHH_作业手册_v1.md`](reports/CD3-VHH_作业手册_v1.md)
 - 账本说明：[`0_campaign_ledger/README.md`](0_campaign_ledger/README.md)
 - PRO 6000 阶段 5：[`5_evaluation_aggregation_p6000/README_p6000.md`](5_evaluation_aggregation_p6000/README_p6000.md)
-- 阶段 6 汇总：[`6_refine_eval/reports/summary.md`](6_refine_eval/reports/summary.md)
 - 通过设计结构说明：[`highlights/README.md`](highlights/README.md)
 
 ## 仓库范围与未纳入数据
 
-源目录总计约 **24 GB / 6.3 万个文件**；本仓库现收录约 **15 GB**（39,947 个常规文件 + 12,021 个软链接；
+源目录总计约 **24 GB / 6.3 万个文件**；本仓库现收录约 **15 GB**（39,782 个常规文件 + 12,021 个软链接；
 Git 压缩后 `.git` 约 **1.2 GiB**）。三个 `*_p6000` 目录（`3_small_generate_eval_p6000`、
 `4_expend_generate_p6000`、`5_evaluation_aggregation_p6000`）已**完整纳入**，包括：
 
@@ -99,12 +97,12 @@ Git 压缩后 `.git` 约 **1.2 GiB**）。三个 `*_p6000` 目录（`3_small_gen
 | `3_small_generate_eval_490/{P12,P123}/` | 490 设计初筛生成结构 | 1.2 GB |
 | `4_expend_generate/` | 旧服务器阶段 4 全部内容（脚本/日志/生成结构，按要求不公开） | ~1.3 GB |
 | `5_evaluation_aggregation/` | 旧服务器阶段 5 全部内容（脚本/报告/生成与评估结构，按要求不公开） | ~1.8 GB |
-| `6_refine_eval/{refine_inputs,refine_output,eval_inputs,eval_output/evaluation_samples,smoke}/` | 精修输入/输出与重折叠结构 | 2.1 GB |
+| `6_refine_eval/` | 旧服务器阶段 6 全部内容（脚本/报告/评估指标/精修输入输出等，按要求不公开） | ~2.1 GB |
 
 说明：
 
-- **旧服务器阶段 3/4/5 已移除**：`3_small_generate_eval/`、`4_expend_generate/` 与 `5_evaluation_aggregation/`
-  已从仓库和 Git 历史中清除；
+- **旧服务器阶段 3/4/5/6 已移除**：`3_small_generate_eval/`、`4_expend_generate/`、`5_evaluation_aggregation/`
+  与 `6_refine_eval/` 已从仓库和 Git 历史中清除；
   `reports/` 等文档中出现的相关路径与命令仅作为旧服务器运行记录保留，脚本与原始数据请到服务器
   `/data1/cyx/CD3-VHH/` 获取。
 - **软链接处理**：源目录中 12,021 个指向 `/data1/cyx/CD3-VHH/...` 的绝对软链接已全部改写为相对链接；
@@ -141,8 +139,8 @@ git sparse-checkout set reports 0_campaign_ledger highlights \
 - 各阶段 README 给出 FROZEN 配置、`--check` / smoke / 生产运行命令与 GPU 分片说明。
 - **口径提醒**：p6000 阶段 5 使用单序列（`msa_dir=null`），绝对置信度低于注入 MSA 的 pilot 管线，
   仅用于排序与相对比较；完整口径声明见 [`5_evaluation_aggregation_p6000/README_p6000.md`](5_evaluation_aggregation_p6000/README_p6000.md)。
-- 阶段 6 精修与阶段 0–5 旧管线属于同一套旧服务器闭环；`6_refine_eval/` 的汇总与指标表已收录，
-  但其 432 个子代结构文件未纳入本仓库。
+- 旧服务器阶段 3/4/5/6 目录已按要求不公开；完整的流程、参数与结果记录仍保留在 `reports/`
+  （全流程复盘、作业手册）等文档中，原始数据在服务器 `/data1/cyx/CD3-VHH/`。
 
 ## 引用与许可
 
