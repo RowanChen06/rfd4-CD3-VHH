@@ -1,0 +1,9 @@
+physical_gpu=7
+group=P123
+framework=ADI-98214_seed_42
+input=/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98214_seed_42/CD3__ADI-98214_seed_42__P123.cif
+num_replicates=7
+batch_size=1
+seed=47
+metrics_mode=enabled (af3_ppi+af3_apo; all refolding oracles AF3)
+command=rfd4-generate inputs=/data1/cyx/CD3-VHH/2_annotated-cif/inputs/P123/ADI-98214_seed_42/CD3__ADI-98214_seed_42__P123.cif num_replicates=7 out_dir=/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/ADI-98214_seed_42/seed_47 batch_size=1 seed=47 hf_ckpt_path=/data1/lxg/RFD4-Proteina/checkpoint recycle_strategy=high/front_loaded ++generation.dataset.sampling_transforms=null prevalidate_inputs=true compile_lengths=null num_workers=0 hardware.ngpus_per_node_=1 hardware.nnodes_=1 skip_existing=true compress_outputs=false metrics=all_metrics metrics/refolding_oracles=af3 metrics/inline_metrics=all_inline_metrics metrics_tags=\[design\,hotspot_conditioning\,3d_coordinate_conditioning\,internal_coordinate_conditioning\,interchain_interactions\,cms\,antibody\,ppi_refolding\,apo_refolding\] \~metrics/pre_oracle_filters delete_failing_pre_oracle=false hydra.run.dir=/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P123/ADI-98214_seed_42/seed_47/hydra 

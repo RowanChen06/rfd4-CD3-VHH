@@ -1,0 +1,5 @@
+started	2026-12-24T00:50:53+08:00
+finished	2026-12-24T00:55:17+08:00
+exit_code	0
+elapsed_seconds	264
+metrics_csv	/data1/cyx/CD3-VHH/3_small_generate_eval_p6000/P12/117G03_seed_101/seed_47/inference_metrics/per_example_metrics.csv
