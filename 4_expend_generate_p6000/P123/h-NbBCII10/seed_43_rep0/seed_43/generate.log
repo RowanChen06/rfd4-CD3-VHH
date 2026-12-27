@@ -1,0 +1,855 @@
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[2026-12-25 16:19:25,813][rfproteina.proteina][WARNING] - [rank: 0] Multiple oracle metrics (oracle_ppi, oracle_apo) apply to dataset with tags {'cms', '3d_coordinate_conditioning', 'interchain_interactions', 'design', 'internal_coordinate_conditioning', 'apo_refolding', 'antibody', 'hotspot_conditioning', 'ppi_refolding'}. This is intentional for some inference configs but may indicate a mistake.
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:434: The 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=127` in the `DataLoader` to improve performance.
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data1/lxg/miniconda3/envs/rfd4_py312/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Filtering 1 long bonds. Found 1 bonds exceeding distance thresholds (CHNO: 1.7A, CHNOPS: 2.4A, other: 3.6A)
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+[rank: 0] The alignment mask "sa_mask('SA_CRDSRC')" selected no atoms with finite coordinates (ground truth: 0, predicted: 0). No metrics will be returned for this comparison.
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[2026-12-25 17:23:41,317][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:41,611][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:41,901][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:42,195][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:42,488][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:42,778][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:43,067][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:43,356][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:43,646][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:43,935][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:44,225][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:44,515][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:44,803][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:45,092][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:45,383][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:45,673][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:45,963][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:46,252][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:46,547][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:46,841][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:47,137][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:47,426][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:47,716][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:48,005][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:48,293][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:48,586][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:48,877][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:49,167][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:49,457][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:49,748][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:50,039][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:50,329][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:50,619][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:50,910][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:51,211][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:51,505][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:51,803][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:52,104][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:52,402][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:52,717][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:53,017][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:53,313][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:53,609][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:53,902][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:54,193][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:54,482][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:54,774][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:55,066][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:55,357][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:55,647][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:55,938][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:56,228][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:56,518][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:56,807][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:57,097][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:57,391][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:57,681][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:57,968][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:58,258][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:58,549][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:58,837][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:59,126][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:59,419][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:23:59,711][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:00,004][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:00,294][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:00,584][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:00,874][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:01,164][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:01,459][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:01,754][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:02,045][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:02,339][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:02,634][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:02,925][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:03,214][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:03,502][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:03,792][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:04,082][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:04,373][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:04,667][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:04,969][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:05,265][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:05,559][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:05,853][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:06,147][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:06,445][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:06,741][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:07,033][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:07,330][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:07,626][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:07,921][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:08,215][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:08,509][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:08,802][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:09,092][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:09,383][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:09,674][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:09,969][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:10,265][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:10,559][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:10,851][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:11,142][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:11,433][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:11,730][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:12,021][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:12,312][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:12,605][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:12,897][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:13,192][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:13,486][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:13,777][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:14,072][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:14,368][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:14,661][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:14,958][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:15,253][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:15,548][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:15,844][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:16,138][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:16,433][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:16,727][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:17,025][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:17,324][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:17,617][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:17,909][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:18,202][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:18,495][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:18,788][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:19,079][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:19,370][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:19,662][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:19,952][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:20,241][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:20,532][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:20,827][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:21,120][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:21,410][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:21,702][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:21,994][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:22,285][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:22,575][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:22,865][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:23,153][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:23,444][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:23,736][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:24,032][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:24,326][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:24,613][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:24,907][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:25,201][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:25,494][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:25,789][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:26,083][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:26,373][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:26,661][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:26,953][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:27,244][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:27,532][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:27,819][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:28,109][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:28,397][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:28,687][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:28,978][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:29,269][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:29,560][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:29,850][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:30,141][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:30,432][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:30,722][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:31,013][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:31,304][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:31,594][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:31,883][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:32,170][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:32,459][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:32,747][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:33,039][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:33,330][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:33,620][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:33,911][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:34,198][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:34,484][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:34,774][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:35,066][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:35,358][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:35,649][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:35,939][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:36,226][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:36,512][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:36,799][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:37,086][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:37,373][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:37,660][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:37,949][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:38,239][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:38,528][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:38,818][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:39,106][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+[2026-12-25 17:24:39,394][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+sizzling... 🔥 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 25/25 1:04:10 • 0:00:00 0.00it/s 
+[2026-12-25 17:43:37,672][rfproteina.generate][INFO] - [rank: 0] ✓ Generation complete! Results saved to /data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_43_rep0/seed_43
