@@ -1,0 +1,18 @@
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 234.55it/s]
+[2026-11-29 20:28:30,796][rfproteina.proteina][WARNING] - [rank: 0] Multiple oracle metrics (oracle_ppi, oracle_apo) apply to dataset with tags {'3d_coordinate_conditioning', 'hotspot_conditioning', 'interchain_interactions', 'antibody', 'ppi_refolding', 'internal_coordinate_conditioning', 'apo_refolding', 'cms', 'design'}. This is intentional for some inference configs but may indicate a mistake.
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:434: The 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=191` in the `DataLoader` to improve performance.
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 483.38it/s]
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 508.45it/s]
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+Last output converted to chothia 
+
+[2026-11-29 20:29:28,359][rfproteina.metrics.oracles.af3_oracle][WARNING] - [rank: 0] Some residues on chain H are partially templated. AF3 structural templating only applies to full residues; any partially-templated residue will be fully templated.
+sizzling... 🔥 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/1 0:00:22 • 0:00:00 0.00it/s 
+[2026-11-29 20:30:48,569][rfproteina.generate][INFO] - [rank: 0] ✓ Generation complete! Results saved to /home/usr001/CD3-VHH/3_small_generate_eval/P123/ADI-98226

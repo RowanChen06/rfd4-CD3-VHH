@@ -1,0 +1,37 @@
+{
+  "id": "cd3vhh-ppi-v1",
+  "name": "CD3-VHH ppi pass criteria v1 (RFD4-Proteina 0.0.3 official)",
+  "source_config": "/home/usr001/tools/rfd4proteina003/src/RFD4-Proteina-main/configs/metrics/pass_criteria/all_pass_criteria.yaml#ppi",
+  "definition_note": "官方 ppi 判据（比 antibody 更严）：ptm_coi >= 80，min_ipae_coi <= 1.5，target 骨架对齐后 VHH 全原子 RMSD <= 2.5 A。作为副闸门记录，不替代主闸门。",
+  "role": "secondary",
+  "frozen_at": "2026-11-29",
+  "criteria": [
+    {
+      "id": "cd3vhh-ppi-v1:c1",
+      "label": "oracle_ppi.ptm_coi >= 80",
+      "metric": "oracle_ppi.ptm_coi",
+      "oracle_role": "on-target",
+      "operator": ">=",
+      "threshold": 80.0,
+      "missing": "fail"
+    },
+    {
+      "id": "cd3vhh-ppi-v1:c2",
+      "label": "oracle_ppi.min_ipae_coi <= 1.5",
+      "metric": "oracle_ppi.min_ipae_coi",
+      "oracle_role": "on-target",
+      "operator": "<=",
+      "threshold": 1.5,
+      "missing": "fail"
+    },
+    {
+      "id": "cd3vhh-ppi-v1:c3",
+      "label": "refolded_target_backbone_aligned_binder_rmsd.rmsd <= 2.5",
+      "metric": "refolded_target_backbone_aligned_binder_rmsd.rmsd",
+      "oracle_role": "on-target",
+      "operator": "<=",
+      "threshold": 2.5,
+      "missing": "fail"
+    }
+  ]
+}

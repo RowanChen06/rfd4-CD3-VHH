@@ -1,0 +1,11 @@
+started	2026-11-30T00:11:27+08:00
+finished	2026-11-30T00:17:54+08:00
+exit_code	0
+elapsed_seconds	387
+generated_cifs	100
+metrics_csv	/home/usr001/CD3-VHH/4_expend_generate/scale/batch01/P12/ADI-98218/inference_metrics/per_example_metrics.csv
+hotspot_audit	/home/usr001/CD3-VHH/4_expend_generate/scale/batch01/P12/ADI-98218/hotspot_sampling.jsonl
+physical_gpus	0,1,2,3
+njobs	1
+merged_from_jobs	4
+shard_exit_codes	0,0,0,0

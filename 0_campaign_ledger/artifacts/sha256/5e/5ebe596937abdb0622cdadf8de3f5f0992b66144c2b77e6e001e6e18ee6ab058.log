@@ -1,0 +1,36 @@
+===== shard job0 =====
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 187.22it/s]
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:434: The 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=191` in the `DataLoader` to improve performance.
+sizzling... 🔥 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/1 0:05:38 • 0:00:00 0.00it/s 
+[2026-11-30 00:28:01,264][rfproteina.generate][INFO] - [rank: 0] ✓ Generation complete! Results saved to /home/usr001/CD3-VHH/4_expend_generate/scale/batch02/P12/ADI-98218
+===== shard job1 =====
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 186.22it/s]
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:434: The 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=191` in the `DataLoader` to improve performance.
+sizzling... 🔥 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/1 0:05:36 • 0:00:00 0.00it/s 
+[2026-11-30 00:27:58,310][rfproteina.generate][INFO] - [rank: 0] ✓ Generation complete! Results saved to /home/usr001/CD3-VHH/4_expend_generate/scale/batch02/P12/ADI-98218
+===== shard job2 =====
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 200.51it/s]
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:434: The 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=191` in the `DataLoader` to improve performance.
+sizzling... 🔥 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/1 0:05:36 • 0:00:00 0.00it/s 
+[2026-11-30 00:27:58,369][rfproteina.generate][INFO] - [rank: 0] ✓ Generation complete! Results saved to /home/usr001/CD3-VHH/4_expend_generate/scale/batch02/P12/ADI-98218
+===== shard job3 =====
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 181.65it/s]
+/home/usr001/tools/rfd4proteina003/install/venv/lib/python3.12/site-packages/lightning/pytorch/trainer/connectors/data_connector.py:434: The 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=191` in the `DataLoader` to improve performance.
+sizzling... 🔥 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1/1 0:05:36 • 0:00:00 0.00it/s 
+[2026-11-30 00:27:58,238][rfproteina.generate][INFO] - [rank: 0] ✓ Generation complete! Results saved to /home/usr001/CD3-VHH/4_expend_generate/scale/batch02/P12/ADI-98218

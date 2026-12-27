@@ -1,0 +1,11 @@
+physical_gpu=0
+group=P12
+framework=h-NbBCII10
+input=/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/h-NbBCII10/CD3__h-NbBCII10__P12.cif
+num_replicates=1
+batch_size=1
+seed=42
+metrics_tags=[design,hotspot_conditioning,3d_coordinate_conditioning,internal_coordinate_conditioning,interchain_interactions,cms,antibody,ppi_refolding,apo_refolding]
+af3_model_dir=/home/usr001/tools/models/alphafold3-main/af3.bin
+af3_image=/home/usr001/tools/rfd4proteina003/install/data_path/openfold3/runtime/of3_af3_refolding_env-cuda13.sif
+command=rfd4-generate inputs=/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/h-NbBCII10/CD3__h-NbBCII10__P12.cif num_replicates=1 out_dir=/home/usr001/CD3-VHH/3_small_generate_eval/P12/h-NbBCII10 batch_size=1 seed=42 recycle_strategy=high/front_loaded ++generation.dataset.sampling_transforms=\[\{_target_:cd3_hotspot_sampling.ResampleP3Hotspot\,min_atom_sasa:1.0\,min_distance:5.0\}\] prevalidate_inputs=true compile_lengths=null num_workers=0 hardware.ngpus_per_node_=1 hardware.nnodes_=1 skip_existing=true compress_outputs=false metrics=all_metrics metrics/refolding_oracles=af3 metrics/inline_metrics=all_inline_metrics_with_cdr_torsion metrics_tags=\[design\,hotspot_conditioning\,3d_coordinate_conditioning\,internal_coordinate_conditioning\,interchain_interactions\,cms\,antibody\,ppi_refolding\,apo_refolding\] \~metrics/pre_oracle_filters delete_failing_pre_oracle=false hydra.run.dir=/home/usr001/CD3-VHH/3_small_generate_eval/P12/h-NbBCII10/hydra 

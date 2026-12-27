@@ -1,0 +1,22 @@
+group=P12
+framework=ADI-98218
+input=/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218/CD3__ADI-98218__P12.cif
+input_sha256=c8fd0da4a4ddeeb352c060625b46f81290afe86f88a2360a1b7d4d5fe808902f
+num_replicates=100
+batch_size=25
+seed=46
+rep_offset=100
+chain_of_interest=H_1
+njobs=1
+physical_gpus=0,1,2,3
+job_seeds=46 47 48 49 
+layout=canonical
+merged_from_jobs=4
+canonicalized_at=2026-11-30T00:28:04+08:00
+metrics_mode=none
+metrics_tags=[design,hotspot_conditioning,3d_coordinate_conditioning,interchain_interactions,internal_coordinate_conditioning]
+sampler_sha256=cc2e5a0163594d66901658f7db910498474db126dbaf17f41e5c031ef4745e17
+command_job0=rfd4-generate inputs=/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218/CD3__ADI-98218__P12.cif num_replicates=100 out_dir=/home/usr001/CD3-VHH/4_expend_generate/scale/batch02/P12/ADI-98218 batch_size=25 seed=46 recycle_strategy=high/front_loaded ++generation.dataset.sampling_transforms=\[\{_target_:cd3_hotspot_sampling.ResampleP3Hotspot\,min_atom_sasa:1.0\,min_distance:5.0\}\] prevalidate_inputs=true compile_lengths=null num_workers=0 hardware.ngpus_per_node_=1 hardware.nnodes_=1 skip_existing=true compress_outputs=false \~metrics delete_failing_pre_oracle=false gen_njobs=4 job_id=0 hydra.run.dir=/home/usr001/CD3-VHH/4_expend_generate/scale/batch02/P12/ADI-98218/hydra_job0 
+command_job1=rfd4-generate inputs=/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218/CD3__ADI-98218__P12.cif num_replicates=100 out_dir=/home/usr001/CD3-VHH/4_expend_generate/scale/batch02/P12/ADI-98218 batch_size=25 seed=46 recycle_strategy=high/front_loaded ++generation.dataset.sampling_transforms=\[\{_target_:cd3_hotspot_sampling.ResampleP3Hotspot\,min_atom_sasa:1.0\,min_distance:5.0\}\] prevalidate_inputs=true compile_lengths=null num_workers=0 hardware.ngpus_per_node_=1 hardware.nnodes_=1 skip_existing=true compress_outputs=false \~metrics delete_failing_pre_oracle=false gen_njobs=4 job_id=1 hydra.run.dir=/home/usr001/CD3-VHH/4_expend_generate/scale/batch02/P12/ADI-98218/hydra_job1 
+command_job2=rfd4-generate inputs=/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218/CD3__ADI-98218__P12.cif num_replicates=100 out_dir=/home/usr001/CD3-VHH/4_expend_generate/scale/batch02/P12/ADI-98218 batch_size=25 seed=46 recycle_strategy=high/front_loaded ++generation.dataset.sampling_transforms=\[\{_target_:cd3_hotspot_sampling.ResampleP3Hotspot\,min_atom_sasa:1.0\,min_distance:5.0\}\] prevalidate_inputs=true compile_lengths=null num_workers=0 hardware.ngpus_per_node_=1 hardware.nnodes_=1 skip_existing=true compress_outputs=false \~metrics delete_failing_pre_oracle=false gen_njobs=4 job_id=2 hydra.run.dir=/home/usr001/CD3-VHH/4_expend_generate/scale/batch02/P12/ADI-98218/hydra_job2 
+command_job3=rfd4-generate inputs=/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218/CD3__ADI-98218__P12.cif num_replicates=100 out_dir=/home/usr001/CD3-VHH/4_expend_generate/scale/batch02/P12/ADI-98218 batch_size=25 seed=46 recycle_strategy=high/front_loaded ++generation.dataset.sampling_transforms=\[\{_target_:cd3_hotspot_sampling.ResampleP3Hotspot\,min_atom_sasa:1.0\,min_distance:5.0\}\] prevalidate_inputs=true compile_lengths=null num_workers=0 hardware.ngpus_per_node_=1 hardware.nnodes_=1 skip_existing=true compress_outputs=false \~metrics delete_failing_pre_oracle=false gen_njobs=4 job_id=3 hydra.run.dir=/home/usr001/CD3-VHH/4_expend_generate/scale/batch02/P12/ADI-98218/hydra_job3 

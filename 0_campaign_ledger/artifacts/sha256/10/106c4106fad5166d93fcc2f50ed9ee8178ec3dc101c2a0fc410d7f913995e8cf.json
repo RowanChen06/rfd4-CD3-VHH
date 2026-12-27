@@ -1,0 +1,81 @@
+{
+  "campaign_id": "campaign_cd3vhh_vhh_v1",
+  "name": "CD3-VHH RFD4-Proteina VHH design campaign",
+  "objective": "在固定 CD3δ/ε 胞外域表位（P1/P2 ± P3）上重设计 VHH 的 CDR1/CDR2/CDR3，以 AF3 重折叠 oracle 的官方 antibody 判据为主闸门，最大化每 GPU-hour 的唯一通过设计数。",
+  "target": {
+    "complex": "CD3δ/CD3ε 胞外域 (D22-105 / E23-126) + VHH",
+    "epitope_patches": {
+      "P1": "E 50-58 (GLU56:OE2)",
+      "P2": "E 76-84 (GLU79:OE1)",
+      "P3": "E 100-105 (ARG101:NH2)"
+    },
+    "framework_panel": [
+      "60E11",
+      "ADI-98218",
+      "ADI-98226",
+      "caplacizumab",
+      "h-NbBCII10",
+      "ozoralizumab",
+      "vobarilizumab"
+    ],
+    "hotspot_strategies": {
+      "P12": "固定 P1(E56)/P2(E79)，每个候选在 P3 区(E100-105)重采样 1 个热点",
+      "P123": "固定 P1/P2/P3(E101)，不做热点重采样"
+    }
+  },
+  "gates": {
+    "primary": {
+      "criteria_set_id": "cd3vhh-antibody-v1",
+      "definition": "oracle_ppi.min_ipae_coi <= 2.0 且 refolded_target_aligned_binder_rmsd.rmsd <= 2.0（官方 antibody 判据，见项目流程文档 §6）"
+    },
+    "secondary": {
+      "criteria_set_id": "cd3vhh-ppi-v1",
+      "definition": "oracle_ppi.ptm_coi >= 80 且 oracle_ppi.min_ipae_coi <= 1.5 且 refolded_target_backbone_aligned_binder_rmsd.rmsd <= 2.5（官方 ppi 判据，更严，作为对照记录）"
+    },
+    "ranking_only": [
+      "contact_molecular_surface.contact_ms",
+      "antibody_contacts.cdr_contact_fraction",
+      "hotspot_obedience.hotspot_obedience",
+      "sequence_adherence.n_violations"
+    ]
+  },
+  "uniqueness": {
+    "status": "UNFROZEN",
+    "note": "唯一性定义（聚类方法与代表规则）尚未冻结；在 Refine 阶段选父本前必须注册唯一的 uniqueness 版本。当前报告不得声称 unique passers。"
+  },
+  "compute": {
+    "scheduler": "local workstation, 4 张物理 GPU（0-3），每 worker 绑定 1 张卡",
+    "pilot_budget": "14 个 arm x 1 replicate（pilot 规定量，非最优分配）",
+    "scale_budget": "UNSET",
+    "stop_condition": "UNSET"
+  },
+  "stages": {
+    "initialization": {
+      "status": "COMPLETE",
+      "scope": "注册 14 个 annotated CIF 输入、14 份 resolved config、14 个 planned run 与项目级文档"
+    },
+    "discover": {
+      "status": "COMPLETE",
+      "scope": "pilot 产物全量摄取：14 个设计、28 次 AF3 oracle 评估、28 个预测结构/置信度、全部指标与通过/拒绝证据"
+    },
+    "compare_and_scale": {
+      "status": "PREPARED_NOT_LAUNCHED",
+      "scope": "查询工具与协议已就绪（campaign_query.py arm-stats + docs/02）；大规模生成未提交，预算/停止条件未决"
+    },
+    "refine": {
+      "status": "PREPARED_NOT_LAUNCHED",
+      "scope": "父本追溯工具与协议已就绪（campaign_query.py refine-parents + docs/03）；partial diffusion 未提交，唯一性未冻结"
+    }
+  },
+  "open_items": [
+    "唯一性/聚类定义未冻结（Refine 前必须完成）",
+    "大规模生成的算力预算与停止条件未设定（Compare & Scale 前必须完成）",
+    "CD3_VHH_8_inputs/design_spec.json 仅覆盖 4 个框架；7 框架输入的实际作者脚本为 2_annotated-cif/prepare_inputs.py",
+    "legacy 目录 runs/ 与 evaluate/ 属于 4 框架旧 pilot，不在本账本范围内（见 README 范围声明）"
+  ],
+  "scope_exclusions": [
+    "runs/：8 输入（4 框架）旧 pilot 生成产物，输入已被 2_annotated-cif 取代",
+    "evaluate/：上述旧 pilot 的 AF3 独立评分批次",
+    "VHH/：框架源结构只读目录（已作为输入谱系记录在 sidecar JSON 中）"
+  ]
+}

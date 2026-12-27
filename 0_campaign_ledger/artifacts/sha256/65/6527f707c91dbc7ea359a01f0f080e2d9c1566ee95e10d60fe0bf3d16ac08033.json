@@ -1,0 +1,76 @@
+{
+  "version": "scale_plan_v1",
+  "status": "FROZEN",
+  "frozen_at": "2026-11-30T00:20:00+08:00",
+  "decision_id": "dec_20261129_scale_P12_ADI-98218_01",
+  "parent_run_id": "run_pilot_P12_ADI-98218",
+  "group": "P12",
+  "framework": "ADI-98218",
+  "input": "/home/usr001/CD3-VHH/2_annotated-cif/inputs/P12/ADI-98218/CD3__ADI-98218__P12.cif",
+  "input_id": "input_P12_ADI-98218",
+  "num_batches": 5,
+  "num_replicates_per_batch": 100,
+  "total_designs": 500,
+  "njobs": 4,
+  "gpus": "0,1,2,3",
+  "metrics_mode": "none",
+  "chain_of_interest": "H_1",
+  "batch_size": 25,
+  "batch_size_status": "FROZEN_AFTER_PROBE",
+  "batch_size_note": "探针（1 卡 25 rep、batch_size=25、~metrics）：峰值显存 33.5 GiB（23%），375 s/25 rep（含 ~40 s 加载），无 OOM；25 整除 25 rep/job，无尾部 padding 浪费。基线 4 卡 batch_size=8 为 403 s/100 rep（含 design metrics）。",
+  "probe_evidence": {
+    "metrics_off_integration": "_probes/integration8：4 job x 2 rep、~metrics、offset 910，canonicalize/verify PASS；CSV 仍写出（仅身份+generation 列）",
+    "batch_size_25": "_probes/bs25：1 卡 25 rep、峰值 33.5 GiB、375 s、verify PASS"
+  },
+  "seed_blocks": {
+    "policy": "每批 4 个 job 使用连续 seed 块（base..base+3），5 批共 20 个互不重叠的 RNG 流；采样噪声由进程级 seed 决定，同 seed 会重复设计",
+    "seeds": [42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61]
+  },
+  "criteria_set_id": "cd3vhh-antibody-v1",
+  "unique_set_id": "unique_v1",
+  "budget_gpu_hours": 6.0,
+  "stop_condition": "完成 5 批共 500 个设计；或 generation 累计 >=6.0 GPU-h；任一批 verify/reconcile 失败即暂停，修复前不追加下一批；连续 2 批 CIF 完整率 <100% 即停止",
+  "evaluate_passers": "FORBIDDEN_DURING_SCALE",
+  "batches": [
+    {
+      "id": "b01",
+      "seed": 42,
+      "rep_offset": 0,
+      "run_id": "run_scale_P12_ADI-98218_b01",
+      "root": "/home/usr001/CD3-VHH/4_expend_generate/scale/batch01",
+      "out_dir": "/home/usr001/CD3-VHH/4_expend_generate/scale/batch01/P12/ADI-98218"
+    },
+    {
+      "id": "b02",
+      "seed": 46,
+      "rep_offset": 100,
+      "run_id": "run_scale_P12_ADI-98218_b02",
+      "root": "/home/usr001/CD3-VHH/4_expend_generate/scale/batch02",
+      "out_dir": "/home/usr001/CD3-VHH/4_expend_generate/scale/batch02/P12/ADI-98218"
+    },
+    {
+      "id": "b03",
+      "seed": 50,
+      "rep_offset": 200,
+      "run_id": "run_scale_P12_ADI-98218_b03",
+      "root": "/home/usr001/CD3-VHH/4_expend_generate/scale/batch03",
+      "out_dir": "/home/usr001/CD3-VHH/4_expend_generate/scale/batch03/P12/ADI-98218"
+    },
+    {
+      "id": "b04",
+      "seed": 54,
+      "rep_offset": 300,
+      "run_id": "run_scale_P12_ADI-98218_b04",
+      "root": "/home/usr001/CD3-VHH/4_expend_generate/scale/batch04",
+      "out_dir": "/home/usr001/CD3-VHH/4_expend_generate/scale/batch04/P12/ADI-98218"
+    },
+    {
+      "id": "b05",
+      "seed": 58,
+      "rep_offset": 400,
+      "run_id": "run_scale_P12_ADI-98218_b05",
+      "root": "/home/usr001/CD3-VHH/4_expend_generate/scale/batch05",
+      "out_dir": "/home/usr001/CD3-VHH/4_expend_generate/scale/batch05/P12/ADI-98218"
+    }
+  ]
+}

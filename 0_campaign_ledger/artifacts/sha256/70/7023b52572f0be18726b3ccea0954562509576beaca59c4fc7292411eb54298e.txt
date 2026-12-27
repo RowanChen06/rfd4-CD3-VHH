@@ -1,0 +1,11 @@
+batch=b05
+metrics_mode=none
+cli_removed_group=metrics
+resolved_config=/home/usr001/CD3-VHH/4_expend_generate/scale/batch05/config/P12_ADI-98218_job0.yaml
+resolved_config_sha256=72376b45cdfda67060181f420a5b4dd2668a606ec599d034b2258f440fff75e9
+resolved_metrics_null=true
+resolved_metrics_tags=[]
+csv_columns=43
+csv_non_identity_columns=0
+csv_has_design_or_af3_columns=false
+note=run_info.txt 的 metrics_tags 字段由 runner 旧模板写入（已修复）；权威配置以 resolved_config 为准（metrics: null, metrics_tags: []）
