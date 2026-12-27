@@ -82,34 +82,56 @@
 - `P123/seed_43_rep0`：无稳定家族（top_families 为空）
 - `P123/seed_45_rep4`：无稳定家族（top_families 为空）
 
-## 跨模式/候选对比（reports/modes）
+## 跨模式 / 候选对比
 
-- 文件：`/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/modes/mode_comparison.csv`；`/data1/cyx/CD3-VHH/5_evaluation_aggregation_p6000/reports/modes/mode_comparison.md`
-- 设计总数：3000；缺失：{'P12': 0, 'P123': 0}
-- mode 判定：{'P12': 'hold_no_stable_family', 'P123': 'hold_no_stable_family'}
-- arm 判定：{'seed_44_rep0': 'informational', 'seed_43_rep0': 'informational', 'seed_45_rep4': 'informational'}
+来源：[mode_comparison.csv](reports/modes/mode_comparison.csv) · [mode_comparison.md](reports/modes/mode_comparison.md)（完整明细见这两个文件）。
 
-| scope | mode | framework | arm | n_attempts | n_missing | gpu_hours_eval | af3dual pass | antibody pass | ppi pass | interface pass | clusters(TM.5) | stable(antibody) | verdict |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| mode | P12 | ADI-98218_seed_10086 | ALL | 1000 | 0 | 0.4969 | 0 | 8 | 3 | 1 | 1 | 1 | hold_no_stable_family |
-| mode | P123 | h-NbBCII10 | ALL | 2000 | 0 | 5.9 | 0 | 2 | 1 | 1 | 1 | 0 | hold_no_stable_family |
-| framework | P12 | ADI-98218_seed_10086 | ALL | 1000 | 0 | 0.4969 | 0 | 8 | 3 | 1 | 1 | 1 | hold_no_stable_family |
-| framework | P123 | h-NbBCII10 | ALL | 2000 | 0 | 5.9 | 0 | 2 | 1 | 1 | 1 | 0 | hold_no_stable_family |
-| arm | P12 | ADI-98218_seed_10086 | seed_44_rep0 | 1000 | 0 | 0.4969 | 0 | 8 | 3 | 1 | 1 | 1 | informational |
-| arm | P123 | h-NbBCII10 | seed_43_rep0 | 1000 | 0 | 2.9236 | 0 | 1 | 0 | 0 | 1 | 0 | informational |
-| arm | P123 | h-NbBCII10 | seed_45_rep4 | 1000 | 0 | 2.9764 | 0 | 1 | 1 | 1 | 1 | 0 | informational |
-| batch | P12 | ADI-98218_seed_10086 | seed_44_rep0 | 200 | 0 | 0.0994 | 0 | 3 | 1 | 0 | 1 | 1 | informational |
-| batch | P12 | ADI-98218_seed_10086 | seed_44_rep0 | 200 | 0 | 0.0994 | 0 | 3 | 1 | 1 | 1 | 1 | informational |
-| batch | P12 | ADI-98218_seed_10086 | seed_44_rep0 | 200 | 0 | 0.0994 | 0 | 1 | 1 | 0 | 1 | 0 | informational |
-| batch | P12 | ADI-98218_seed_10086 | seed_44_rep0 | 200 | 0 | 0.0994 | 0 | 1 | 0 | 0 | 1 | 0 | informational |
-| batch | P12 | ADI-98218_seed_10086 | seed_44_rep0 | 200 | 0 | 0.0994 | 0 | 0 | 0 | 0 | 1 | 0 | informational |
-| batch | P123 | h-NbBCII10 | seed_43_rep0 | 200 | 0 | 0.5847 | 0 | 0 | 0 | 0 | 1 | 0 | informational |
-| batch | P123 | h-NbBCII10 | seed_43_rep0 | 200 | 0 | 0.5847 | 0 | 0 | 0 | 0 | 1 | 0 | informational |
-| batch | P123 | h-NbBCII10 | seed_43_rep0 | 200 | 0 | 0.5847 | 0 | 1 | 0 | 0 | 1 | 0 | informational |
-| batch | P123 | h-NbBCII10 | seed_43_rep0 | 200 | 0 | 0.5847 | 0 | 0 | 0 | 0 | 1 | 0 | informational |
-| batch | P123 | h-NbBCII10 | seed_43_rep0 | 200 | 0 | 0.5847 | 0 | 0 | 0 | 0 | 1 | 0 | informational |
-| batch | P123 | h-NbBCII10 | seed_45_rep4 | 200 | 0 | 0.5953 | 0 | 0 | 0 | 0 | 1 | 0 | informational |
-| batch | P123 | h-NbBCII10 | seed_45_rep4 | 200 | 0 | 0.5953 | 0 | 0 | 0 | 0 | 1 | 0 | informational |
-| batch | P123 | h-NbBCII10 | seed_45_rep4 | 200 | 0 | 0.5953 | 0 | 0 | 0 | 0 | 1 | 0 | informational |
-| batch | P123 | h-NbBCII10 | seed_45_rep4 | 200 | 0 | 0.5953 | 0 | 1 | 1 | 1 | 1 | 0 | informational |
-| batch | P123 | h-NbBCII10 | seed_45_rep4 | 200 | 0 | 0.5953 | 0 | 0 | 0 | 0 | 1 | 0 | informational |
+### 模式层（合并该 mode 的全部 arm）
+
+| 模式 | 设计数 | AF3 dual pass | antibody pass | ppi pass | 两者都 pass | 稳定家族 | GPU-h | 判定 |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| P12 | 1000 | 0 | 8 | 3 | 1 | 1 | 0.497 | 暂缓判定（`hold_no_stable_family`） |
+| P123 | 2000 | 0 | 2 | 1 | 1 | 0 | 5.900 | 暂缓判定（`hold_no_stable_family`） |
+
+- 两个 mode 均 0 缺失；TM0.5 下均为 1 个簇。
+- 「两者都 pass」= antibody ∩ ppi（interface）；`AF3 dual pass` 为主判据，本批 0 通过。
+- `稳定家族` 指主阈值簇内 antibody passer ≥3 的家族数。若只看 antibody 判据：P12 的 8 个 passer 集中在 1 个稳定家族；P123 的两个 arm 各只有 1 个 antibody passer，未形成稳定家族。
+- `hold_no_stable_family` 表示存在 interface 通过者但未形成稳定家族，当前不作淘汰/保留结论，不等于“通过”。
+
+### 候选 arm 层
+
+各 arm 的设计数、通过数、稳定家族与 GPU-h 见上文「各候选 arm」表；arm 判定均为 `informational`（仅作候选组明细，不参与 mode 判定）。
+
+### seed 批次层（每批 200 设计）
+
+> 各批次均为 0 缺失；TM0.5 下均为 1 个簇、0 个稳定家族；判定均为 `informational`。
+
+**P12 / `seed_44_rep0`**
+
+| 批次 | antibody pass | ppi pass | 两者都 pass |
+|---|---:|---:|---:|
+| seed_53 | 3 | 1 | 0 |
+| seed_54 | 3 | 1 | 1 |
+| seed_55 | 1 | 1 | 0 |
+| seed_56 | 1 | 0 | 0 |
+| seed_57 | 0 | 0 | 0 |
+
+**P123 / `seed_43_rep0`**
+
+| 批次 | antibody pass | ppi pass | 两者都 pass |
+|---|---:|---:|---:|
+| seed_43 | 0 | 0 | 0 |
+| seed_44 | 0 | 0 | 0 |
+| seed_45 | 1 | 0 | 0 |
+| seed_46 | 0 | 0 | 0 |
+| seed_47 | 0 | 0 | 0 |
+
+**P123 / `seed_45_rep4`**
+
+| 批次 | antibody pass | ppi pass | 两者都 pass |
+|---|---:|---:|---:|
+| seed_48 | 0 | 0 | 0 |
+| seed_49 | 0 | 0 | 0 |
+| seed_50 | 0 | 0 | 0 |
+| seed_51 | 1 | 1 | 1 |
+| seed_52 | 0 | 0 | 0 |

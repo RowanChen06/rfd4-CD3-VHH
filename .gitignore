@@ -6,16 +6,15 @@ Thumbs.db
 *.pid
 *.lock
 
-# Full contents of 3_small_generate_eval_p6000 / 4_expend_generate_p6000 /
-# 5_evaluation_aggregation_p6000 / 6_refine_eval_p6000 ARE tracked in this repo
-# (added in full). Only runtime litter (*.pid, *.lock, __pycache__, *.pyc) is ignored for them.
+# Full contents of 0_campaign_ledger, 1_environment, 2_annotated-cif,
+# 3_small_generate_eval_p6000, 4_expend_generate_p6000,
+# 5_evaluation_aggregation_p6000, 6_refine_eval_p6000 and VHH are tracked in
+# this repo. Runtime litter generated later (*.pid, *.lock, __pycache__, *.pyc)
+# is still ignored by the patterns above; remnants present in the source
+# snapshot were force-added for completeness.
 
-# Large raw / derived data intentionally NOT tracked in this repo.
+# Legacy server stage dirs intentionally NOT tracked in this repo.
 # See README.md, section "仓库范围与未纳入数据".
-0_campaign_ledger/artifacts/
-1_environment/cache/
-1_environment/msa_cache/
-1_environment/smoke/
 # legacy server stage 3/4/5/6 (removed from the repo and from Git history)
 3_small_generate_eval/
 3_small_generate_eval_490/P12/
