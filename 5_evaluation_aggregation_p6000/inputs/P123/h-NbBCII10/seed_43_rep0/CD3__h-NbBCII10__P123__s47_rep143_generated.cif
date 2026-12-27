@@ -1,0 +1,1 @@
+../../../../../4_expend_generate_p6000/P123/h-NbBCII10/seed_43_rep0/seed_47/inference_samples/CD3__h-NbBCII10__P123_rep143/CD3__h-NbBCII10__P123_rep143_generated.cif

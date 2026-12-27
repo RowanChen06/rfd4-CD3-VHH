@@ -6,6 +6,10 @@ Thumbs.db
 *.pid
 *.lock
 
+# Full contents of 3_small_generate_eval_p6000 / 4_expend_generate_p6000 /
+# 5_evaluation_aggregation_p6000 ARE tracked in this repo (added in full).
+# Only runtime litter (*.pid, *.lock, __pycache__, *.pyc) is ignored for them.
+
 # Large raw / derived data intentionally NOT tracked in this repo.
 # See README.md, section "仓库范围与未纳入数据".
 0_campaign_ledger/artifacts/
@@ -18,24 +22,16 @@ Thumbs.db
 3_small_generate_eval/runs/
 3_small_generate_eval_490/P12/
 3_small_generate_eval_490/P123/
-3_small_generate_eval_p6000/P12/
-3_small_generate_eval_p6000/P123/
 3_small_generate_eval_p6000/runs/
 4_expend_generate/scale/
 4_expend_generate/_archive/
 4_expend_generate/_probes/
 4_expend_generate/runs/
-4_expend_generate_p6000/P12/
-4_expend_generate_p6000/P123/
 4_expend_generate_p6000/runs/
 5_evaluation_aggregation/inputs/
 5_evaluation_aggregation/evaluation/
 5_evaluation_aggregation/smoke/
 5_evaluation_aggregation/inputs_smoke/
-5_evaluation_aggregation_p6000/evaluation/
-5_evaluation_aggregation_p6000/smoke/
-5_evaluation_aggregation_p6000/inputs_smoke/
-5_evaluation_aggregation_p6000/_probes/
 6_refine_eval/refine_inputs/
 6_refine_eval/refine_output/
 6_refine_eval/eval_inputs/

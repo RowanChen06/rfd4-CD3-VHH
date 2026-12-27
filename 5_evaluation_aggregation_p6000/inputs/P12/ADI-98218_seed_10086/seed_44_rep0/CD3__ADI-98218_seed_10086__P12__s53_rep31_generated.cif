@@ -1,0 +1,1 @@
+../../../../../4_expend_generate_p6000/P12/ADI-98218_seed_10086/seed_44_rep0/seed_53/inference_samples/CD3__ADI-98218_seed_10086__P12_rep31/CD3__ADI-98218_seed_10086__P12_rep31_generated.cif

@@ -1,0 +1,1 @@
+../../../../evaluation/P123/h-NbBCII10/seed_45_rep4/evaluation_samples/foldseek_input_chains/a0140404/all/CD3__h-NbBCII10__P123__s52_rep108_generated_52dd2a42_chain.cif

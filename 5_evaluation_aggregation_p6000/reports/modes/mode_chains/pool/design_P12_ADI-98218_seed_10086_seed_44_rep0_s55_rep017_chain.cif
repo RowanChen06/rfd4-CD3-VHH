@@ -1,0 +1,1 @@
+../../../../evaluation/P12/ADI-98218_seed_10086/seed_44_rep0/evaluation_samples/foldseek_input_chains/e5b67eb1/all/CD3__ADI-98218_seed_10086__P12__s55_rep17_generated_eae2e58d_chain.cif
