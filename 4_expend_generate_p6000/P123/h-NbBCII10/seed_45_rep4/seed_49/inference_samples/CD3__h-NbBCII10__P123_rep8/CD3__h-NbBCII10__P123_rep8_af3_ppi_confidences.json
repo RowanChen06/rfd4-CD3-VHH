@@ -1,0 +1,22 @@
+{
+  "overall_plddt": 82.83,
+  "overall_pae": 14.933,
+  "overall_ptm": 56.99999999999999,
+  "overall_iptm": 45.0,
+  "ranking_score": 0.53,
+  "fraction_disordered": 0.11,
+  "has_clash": 0.0,
+  "min_ipae_D_1_E_1": 0.9450000000000001,
+  "min_ipae_D_1_H_1": 19.585,
+  "min_ipae_E_1_H_1": 11.805,
+  "iptm_D_1_E_1": 83.0,
+  "iptm_D_1_H_1": 11.0,
+  "iptm_E_1_H_1": 33.0,
+  "plddt_coi": 86.19,
+  "ptm_coi": 90.0,
+  "pae_coi": 2.4522,
+  "ipae_coi": 25.118075,
+  "min_ipae_coi": 11.805,
+  "iptm_coi": 22.0,
+  "chain_of_interest": "H_1"
+}

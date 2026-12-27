@@ -1,0 +1,13 @@
+started	2026-12-25T19:08:19+08:00
+attempt	1
+physical_gpus	0
+njobs	1
+batch_size	8
+finished	2026-12-25T20:32:32+08:00
+exit_code	0
+elapsed_seconds	5053
+generated_cifs	200
+metrics_csv	/data1/cyx/CD3-VHH/4_expend_generate_p6000/P123/h-NbBCII10/seed_45_rep4/seed_51/inference_metrics/per_example_metrics.csv
+hotspot_audit	
+job_exit_codes	0
+job_gpus	0
